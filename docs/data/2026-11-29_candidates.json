@@ -1,0 +1,4982 @@
+{
+  "stats": {
+    "articles": 955,
+    "issues": 122,
+    "feeds": 27,
+    "feeds_ok": 24
+  },
+  "health": [
+    {
+      "source": "금융위원회",
+      "label": "보도자료",
+      "url": "http://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111",
+      "kind": "rss",
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+    },
+    {
+      "source": "금융위원회",
+      "label": "보도설명",
+      "url": "http://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0112",
+      "kind": "rss",
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0112"
+    },
+    {
+      "source": "재정경제부",
+      "label": "보도·참고자료",
+      "url": "https://mofe.go.kr/com/detailRssTagService.do?bbsId=MOSFBBS_000000000028",
+      "kind": "rss",
+      "ok": true,
+      "entries": 40,
+      "kept": 0
+    },
+    {
+      "source": "재정경제부",
+      "label": "설명·반박자료",
+      "url": "https://mofe.go.kr/com/detailRssTagService.do?bbsId=MOSFBBS_000000000029",
+      "kind": "rss",
+      "ok": true,
+      "entries": 40,
+      "kept": 0
+    },
+    {
+      "source": "재정경제부",
+      "label": "최근경제동향",
+      "url": "https://mofe.go.kr/com/detailRssTagService.do?bbsId=MOSFBBS_000000000044",
+      "kind": "rss",
+      "ok": true,
+      "entries": 40,
+      "kept": 0
+    },
+    {
+      "source": "한국은행",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:bok.or.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 5,
+      "kept": 2
+    },
+    {
+      "source": "한국경제",
+      "label": "경제",
+      "url": "https://www.hankyung.com/feed/economy",
+      "kind": "rss",
+      "ok": true,
+      "entries": 50,
+      "kept": 16
+    },
+    {
+      "source": "한국경제",
+      "label": "증권",
+      "url": "https://www.hankyung.com/feed/finance",
+      "kind": "rss",
+      "ok": true,
+      "entries": 50,
+      "kept": 16
+    },
+    {
+      "source": "한국경제",
+      "label": "부동산",
+      "url": "https://www.hankyung.com/feed/realestate",
+      "kind": "rss",
+      "ok": true,
+      "entries": 50,
+      "kept": 2
+    },
+    {
+      "source": "연합뉴스",
+      "label": "경제",
+      "url": "https://www.yna.co.kr/rss/economy.xml",
+      "kind": "rss",
+      "ok": true,
+      "entries": 120,
+      "kept": 54
+    },
+    {
+      "source": "연합뉴스",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:yna.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "연합인포맥스",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:news.einfomax.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 26,
+      "kept": 26
+    },
+    {
+      "source": "서울경제",
+      "label": "금융",
+      "url": "https://www.sedaily.com/rss/finance",
+      "kind": "rss",
+      "ok": true,
+      "entries": 50,
+      "kept": 1
+    },
+    {
+      "source": "서울경제",
+      "label": "경제",
+      "url": "https://www.sedaily.com/rss/economy",
+      "kind": "rss",
+      "ok": true,
+      "entries": 50,
+      "kept": 7
+    },
+    {
+      "source": "서울경제",
+      "label": "부동산",
+      "url": "https://www.sedaily.com/rss/realestate",
+      "kind": "rss",
+      "ok": true,
+      "entries": 50,
+      "kept": 2
+    },
+    {
+      "source": "매일경제",
+      "label": "경제",
+      "url": "https://www.mk.co.kr/rss/30100041/",
+      "kind": "rss",
+      "ok": true,
+      "entries": 50,
+      "kept": 7
+    },
+    {
+      "source": "매일경제",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:mk.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "머니투데이",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:mt.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "이데일리",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:edaily.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 99,
+      "kept": 99
+    },
+    {
+      "source": "SBS",
+      "label": "경제",
+      "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=02&plink=RSSREADER",
+      "kind": "rss",
+      "ok": true,
+      "entries": 29,
+      "kept": 13
+    },
+    {
+      "source": "뉴스1",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:news1.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:news1.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko"
+    },
+    {
+      "source": "뉴시스",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:newsis.com+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:fnnews.com+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 99,
+      "kept": 99
+    },
+    {
+      "source": "조선비즈",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:biz.chosun.com+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "헤럴드경제",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:biz.heraldcorp.com+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "대한금융신문",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:kbanker.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 3,
+      "kept": 2
+    },
+    {
+      "source": "한국금융신문",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:fntimes.com+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 9,
+      "kept": 9
+    }
+  ],
+  "candidates": [
+    {
+      "title": "5대 은행 가계대출 두달째 증가…주담대도 8개월째 늘어",
+      "category": "bank",
+      "score": 62,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 15,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 15,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치",
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "5대 은행 가계대출 두달째 증가…주담대도 8개월째 늘어",
+          "summary": "(서울=연합뉴스) 이도흔 기자 = 5대 시중은행의 가계대출이 11월 들어 2조4천억원 넘게 늘어나며 두 달 연속 증가세를 이어갔다.",
+          "link": "https://www.yna.co.kr/view/AKR20261128051200002",
+          "published": "2026-11-29T06:23:01+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "5대 은행 가계대출 이달 2.4조원 늘어… 신용대출 9000억원 육박",
+          "summary": "5대 은행 가계대출 이달 2.4조원 늘어… 신용대출 9000억원 육박 Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHFCZ0wyQ2p0QmVQb2ZnckM0R3B1Z2NPOWozcVozNmo4dFNiWG1udVhtanJOTmJrbERMME9GNFhncG1MTHJ0ZWVCQUVjWFVfUllpUW9qcGJVYWRTd0NOZFV4b1hyZXdrZ3pwNDZVOW5tVjI4MkozRG9qZVBqd2U1adIBlAFBVV95cUxPclROX19UbEp5SElkWEhpa1poaUtjd2dBVDBJMzBaVDJGd2xnejJqVHdRTExsY3lsWjUxbzBxc2RnZHRxcDRvY0djMUk4S1RmWGVJUm1XYTV1Wms4MzQ3Vm1mRmhLUE43MzlkbHJNUTZwUU9zU3ByeC01ZFEzSk9fSUNwUnhLZGh3RlduQmItWElOOVZN?oc=5",
+          "published": "2026-11-29T09:35:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ],
+      "picked": true
+    },
+    {
+      "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+      "category": "market",
+      "score": 57,
+      "detail": {
+        "보도량": 15,
+        "기관 연결": 0,
+        "키워드": 9,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 3,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "hankyung",
+          "source": "한국경제",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+          "summary": "",
+          "link": "https://www.hankyung.com/article/2026112964327",
+          "published": "2026-11-29T07:35:41+09:00",
+          "feed": "증권"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "10조원대 증안펀드 가동 채비…공매도 금지엔 당국 난색",
+          "summary": "(서울=연합뉴스) 배영경 강수련 김지연 기자 = 금융권이 10조원대 증권시장안정펀드(증안펀드)의 출자금 납입 문제를 논의하기 위해 주말에 투자관...",
+          "link": "https://www.yna.co.kr/view/AKR20261128040600002",
+          "published": "2026-11-29T05:34:01+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "sbs",
+          "source": "SBS",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "10조 원대 증안펀드 가동 채비…공매도 금지엔 당국 난색",
+          "summary": "▲ 지난 27일 서울 중구 하나은행 딜링룸 현황판에 코스피와 코스닥지수 등이 표시되고 있다.금융권이 10조 원대 증권시장안정펀드의 출…",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868403&plink=RSSLINK&cooper=RSSREADER",
+          "published": "2026-11-29T09:20:00+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "sbs",
+          "source": "SBS",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "10조 원대 증안펀드 약정사 오늘 회동…출자 여력 점검",
+          "summary": "▲ 지난 27일 서울 중구 하나은행 딜링룸 현황판에 코스피와 삼성전자, SK하이닉스 주가가 표시되고 있다. 금융권이 오늘 10조 원대…",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868391&plink=RSSLINK&cooper=RSSREADER",
+          "published": "2026-11-29T09:08:00+09:00",
+          "feed": "경제"
+        }
+      ],
+      "picked": true
+    },
+    {
+      "title": "10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
+      "category": "rate",
+      "score": 56,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 15,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
+          "summary": "(서울=연합뉴스) 배영경 강수련 기자 = 금융당국이 은행권의 10년 고정금리 주택담보대출 상품 출시를 촉진하기 위해 고정금리 목표비율 산정방식을...",
+          "link": "https://www.yna.co.kr/view/AKR20261128052500002",
+          "published": "2026-11-29T06:23:02+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
+          "summary": "10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44UFFicGdoSzRZZVQ3ZVBGazZrc1A4M1c3NFlkdkpUbFB1WEdEZm1WVnBzeklZbFd4empHT1FldjdTZ3pUbDAwM3M3eXRPUmNqVldKdkJQQlMzdU3SAWBBVV95cUxQa0pVUm42UWJUc3B3U0hpV3dQS1FRRjdvSWY1eURHOVF1dVEtUGh3RDY2UHp1LVg2cEswYVpoRm1qY19sMVpYMDFabzcxWjIzWjNNcF9tcGZfTmVnYTBidTI?oc=5",
+          "published": "2026-11-29T06:23:02+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "10년 고정금리 주담대 속도…금융당국, 총량규제 제외 검토",
+          "summary": "10년 고정금리 주담대 속도…금융당국, 총량규제 제외 검토 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGhBdFkyRmxqLVRjUjdITXhyczdNTUVFZkF3Q2lESmtKQ2hiYWJhdE9Yd2Zhc0NUa05XQkJfZVRkdTlSeGVXb0VPWDVpbVNoWHVoMURwUDBBV0ROQmRzb1llR2syWTVHRl9aQVFPaERfdkhpb1BjVXBHTmpTdTNsRg?oc=5",
+          "published": "2026-11-29T10:35:22+09:00",
+          "feed": "구글뉴스"
+        }
+      ],
+      "picked": true
+    },
+    {
+      "title": "가상자산 거래계정 1천만 시대…\"공정 유지 속 세계 경쟁력도\"",
+      "category": "rate",
+      "score": 54,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 8,
+        "키워드": 15,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "가상자산 거래계정 1천만 시대…\"공정 유지 속 세계 경쟁력도\"",
+          "summary": "(서울=연합뉴스) 한상용 기자 = 금융위원회가 스테이블코인 발행 인가제 등을 담은 디지털자산 법안을 발표하자, 업계에서는 국내 기업이 글로벌...",
+          "link": "https://www.yna.co.kr/view/AKR20261128034200017",
+          "published": "2026-11-29T08:30:00+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "가상자산 거래계정 1천만 시대…\"공정 유지 속 세계 경쟁력도\"",
+          "summary": "가상자산 거래계정 1천만 시대…\"공정 유지 속 세계 경쟁력도\" 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVFA4M2xoTG51MFI3Nk80ZGFveDBEZEZWQTBsTjdUZmxaZ2ZlQ2JFdkI5dWxxZ2VWWGVaMkdZeThZU0xlM042VzZieXAtOFFCUlhOdXVYMlZFNEk?oc=5",
+          "published": "2026-11-29T08:30:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "수출·물가·가계 자산 성적표 나온다…美 고용도 촉각 [한동훈의 위클리 전망대]",
+      "category": "rate",
+      "score": 50,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 14,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "수출·물가·가계 자산 성적표 나온다…美 고용도 촉각 [한동훈의 위클리 전망대]",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20120200",
+          "published": "2026-11-29T10:00:14+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "금리 인상 뒤 첫 물가 성적표…가계 자산·부채 통계도 나온다[재경부·기획처 주간예보]",
+          "summary": "금리 인상 뒤 첫 물가 성적표…가계 자산·부채 통계도 나온다[재경부·기획처 주간예보] 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVHhqTWZlN2FiZ0tVTUdWcmNPVDVEbkc2VlJ1eXdUYTFUZGlXNTA1WGhWZWpEQUlLNHRkX3AwMUVWSVdDNzJtWVphRk1NNk91RDFPcDhncnlSNHdkeURkUms1RkhzT1BzMzF3ZkoxV3M5dlFKTHhvQmR3eWxDamxkeg?oc=5",
+          "published": "2026-11-29T06:00:03+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "서울 대치동 아파트 화재…70대 부부 사망·아들 2명 부상 - 머니투데이",
+      "category": "estate",
+      "score": 50,
+      "detail": {
+        "보도량": 25,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 5,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "서울 대치동 아파트 화재…70대 부부 사망·아들 2명 부상 - 머니투데이",
+          "summary": "서울 대치동 아파트 화재…70대 부부 사망·아들 2명 부상 - 머니투데이 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00R2UyRjVuSjJhY3R3SVI4cVQ1elJCV2hSYmZwSTVFY19NOVpZTnhOb0sxS2pvZFQ3LXhGcEs2aFJhejRheS1vTDBra0JzY1ZPejB0clpjQ29MZnZlVUtqTWFtek5KWjQzNmVrUlZfSkxwRjlnc2VXWNIBfkFVX3lxTFByaHR2ZWdqYjdzOWtsZDhCeHUyV05tcnY0aXBQdzZlTDF3VzZ0ekcxOXVVQ1I5WmZuWVRiSWhiWFdWNTVrVjlQS3hTSkhQcGxaRS0weXdqRUtoaHFjRVhBZDZnWnJUOXlRZk1IMC1MQlB2QU5RREV1d2dYczlTUQ?oc=5",
+          "published": "2026-11-29T09:17:57+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "강남 대치동 아파트 1층서 불…2명 심정지 상태로 이송",
+          "summary": "강남 대치동 아파트 1층서 불…2명 심정지 상태로 이송 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa2NiY2VSZF9keHNfU2pjWm9PR2t1b3JFcWxVNGt6V0FVVDlJVTBSZnZnMVRFOG04V2llb041SkFyYVQyaHZLR3JtYi01TmFLc1VZWHpXbHUxYVFQem90aUxWREVFYzBnbXdvTkNLNHF1TU9Td1ozUW5TeHo5c2RVZw?oc=5",
+          "published": "2026-11-29T10:31:39+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "서울 대치동 아파트 1층서 불…70대 부부 숨져",
+          "summary": "서울 대치동 아파트 1층서 불…70대 부부 숨져 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HSTlDRUlrQkxnQW1ZRF9uOFJvY3k5V2t3enpCbGxkdUJfRjdQMk1GeVVnendDMjlhTkpKUmZvcGFUVFBTalZpWDZUWWx2czd3N3Rhd003WWNuZkFGM0FUTg?oc=5",
+          "published": "2026-11-29T09:18:10+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "대치동 아파트서 불...2명 심정지 이송",
+          "summary": "대치동 아파트서 불...2명 심정지 이송 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kY1dOOXFwUElmdERRTUJDaWxrb2ROQTRMVEpjZTdNcGhlXzhHaVJLS21tQXFjSENhaVEzNjlpUHdENmVIUmFUSjhjVHNaV3FFanBCNnVENEt5QQ?oc=5",
+          "published": "2026-11-29T09:34:39+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "대치동 아파트 1층서 불…70대 부부 숨지고 40대 아들 2명 다쳐",
+          "summary": "대치동 아파트 1층서 불…70대 부부 숨지고 40대 아들 2명 다쳐 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80R0piOWs4a2kwVzRXSm9sbnowc3hNTEpjZ2htOF9VSEVnTldXUFhHREgzT2dOaGhqeXpXRDJvWUMtbjlrX192QWpybk5iQU1Dank2bFNR?oc=5",
+          "published": "2026-11-29T09:19:07+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "은행장 인선 '슈퍼위크'…이번 주 4대 은행장 윤곽",
+      "category": "bank",
+      "score": 49,
+      "detail": {
+        "보도량": 15,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 3,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "은행장 인선 '슈퍼위크'…이번 주 4대 은행장 윤곽",
+          "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 내년 주요 시중은행을 이끌 사령탑 진용이 이번 주 윤곽을 드러낸다.",
+          "link": "https://www.yna.co.kr/view/AKR20261128044500002",
+          "published": "2026-11-29T06:33:00+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "은행장 인선 이번주 본격화…KB·신한·하나 잇달아 최종 후보 발표 - 머니투데이",
+          "summary": "은행장 인선 이번주 본격화…KB·신한·하나 잇달아 최종 후보 발표 - 머니투데이 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tZTN0QTBGU2dGNks4bWNhVG01ZWlHWWlsRWpnaUtJOGZDaE9TVU10WF9nNlFGMHE1UWhBbjB4REh2WUNiUUtqN0l5T3FtdFNFb2dZQUR6OGsxSDdlUzVDVF8tZGhITFlEakFLbUtMbGlDb2c5Qi1uS9IBfkFVX3lxTE9kOTZ5S2lha3NBOXFxdnpyVGUtVTJGcUpwWk1Ld2l6RFp2LS1pczNEazE3R3ZQQ2dIb0F4YWhyZFprYm5GU0pNUTM5Wm11eVQycFVsdjJMTFBlT216TDFkSjFmemJWZVBtZFN5U18tWUpCaHg4cEpXTnR0eGNsUQ?oc=5",
+          "published": "2026-11-29T06:00:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "차기 4대 은행장 이번주 윤곽…KB·신한·하나 최종후보 발표",
+          "summary": "차기 4대 은행장 이번주 윤곽…KB·신한·하나 최종후보 발표 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaE9qUmU1NExSa2lsQ2VFS0NSVk40R0ZwOGFNUkt3S0x1UXdSdW1jWV90eVBrZFFBMnJJbDFwa2h2RWgydVlrcmNXZzh1c2tFemhmRjhuN1BoY3NZR3VaYkk3WDRkV0JDeFAtWVZ6eHBPLWJ2cXNaTm5XSExqRl9sYw?oc=5",
+          "published": "2026-11-29T10:06:27+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "개미 10명 중 7명 손실 봤는데…고개 드는 '코스피 바닥론'",
+      "category": "market",
+      "score": 48,
+      "detail": {
+        "보도량": 15,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 3,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "hankyung",
+          "source": "한국경제",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "개미 10명 중 7명 손실 봤는데…고개 드는 '코스피 바닥론'",
+          "summary": "",
+          "link": "https://www.hankyung.com/article/2026112862667",
+          "published": "2026-11-28T21:51:04+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "\"계좌 녹아\" 개미 10명 중 7명 물렸지만…\"곧 오를 것\" 희망회로 켰다 - 머니투데이",
+          "summary": "\"계좌 녹아\" 개미 10명 중 7명 물렸지만…\"곧 오를 것\" 희망회로 켰다 - 머니투데이 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hTUpkOFRFcUNPTW1XNFUxbElTOUUtZy0yb2tldGt4NnUyNVNZZGo2aDZ2RXp5SmFmN29YOUwtTmpjaUNNaW1PTW5yUTdTMUtER0lPWlA4eXVFVEVuZE41d2oxMUhxeGxhb3Mw0gFwQVVfeXFMTXNjVzRZWWxnQlVmVHFyX1JxSzV2Y3pKbVhKUU93OXB4VDRvRlp1QlhYalB0Q1ZBMDdQTXJlNDNyTEdIYlZuVnRMVlpHSkYtN1lfTFJ0SlVnT0ZJS0lmZEVOQ2RrdzJnSkRreWVGcnpCUA?oc=5",
+          "published": "2026-11-29T09:22:52+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "개미 10명 중 7명 '피눈물'…코스피 전망 물었더니 '의외의 결과'",
+          "summary": "개미 10명 중 7명 '피눈물'…코스피 전망 물었더니 '의외의 결과' 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZzVlMlBaUGl2THBEYmJNb0NSUWRjYmRlZklnaUMzOFlaLTVvRXlwUnhWbHBOWnhTNmc1NmROR0piYks0OEFjaHM3d1QtYnhTSGVwRFV3Y2lKNmF0eGZJNTM0a1p2ekpuVW9JbTgyUkFWRktJTHFaQWhpcUpOblJESA?oc=5",
+          "published": "2026-11-28T23:11:16+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+      "category": "market",
+      "score": 47,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 4,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+          "summary": "(서울=연합뉴스) 임성호 기자 = 올해 전 세계 메모리 반도체 시장 규모가 글로벌 인공지능(AI) 인프라 투자 급증에 힘입어 전년 대비 4배 넘...",
+          "link": "https://www.yna.co.kr/view/AKR20261127140200003",
+          "published": "2026-11-29T07:07:01+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+          "summary": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PRjBseGtfUTF3QjRUOVl4djB5VXBZdFd1YlhEajVnUWZYVFdNSWRNaHFlQkJISmFhTVg4blRIZEtVeTNQcTVBOTQ1eUZwbUJZZW5TTG9IV01BQUnSAWBBVV95cUxPX1p1WlZ5dXk3Y2M5U1kzcllMcXNfdzhCem5xeFdIS2Y5Y09pVzFHY3M1bFdnbUktQmNKeVhJZHJiM2x1M2tKTldwZE1VQmVhM09oMzEwakNJZUs4OWM3Zk8?oc=5",
+          "published": "2026-11-29T07:07:01+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박",
+          "summary": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14SU43X2lyYUlOaU1fMWFZOU1fc2MtR2I0blhPUzdZMWthMmtVNWlEazNuRURPWnYwd1V5Zlp6LW1QNFVza2p5MlZSamRrNjExa3ZjMEN6MXhvZw?oc=5",
+          "published": "2026-11-29T08:38:53+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "임광현 \"李대통령, 자본시장대전환위 공동위원장안 단박에 '노'\"",
+      "category": "rate",
+      "score": 47,
+      "detail": {
+        "보도량": 20,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 4,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "임광현 \"李대통령, 자본시장대전환위 공동위원장안 단박에 '노'\"",
+          "summary": "임광현 \"李대통령, 자본시장대전환위 공동위원장안 단박에 '노'\" 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rYVFYSmZGdV9JYmRYVk12Znhidkxwa3FOaU1ta2FWYVpMemtvbk96T0I1SktZbzctekJZamd1Vzl6OEJmWDRtblJpN3NvY1RXSzVGWGNtVGtyTG9PNGNGZdIBYEFVX3lxTE9rYVFYSmZGdV9JYmRYVk12Znhidkxwa3FOaU1ta2FWYVpMemtvbk96T0I1SktZbzctekJZamd1Vzl6OEJmWDRtblJpN3NvY1RXSzVGWGNtVGtyTG9PNGNGZQ?oc=5",
+          "published": "2026-11-29T09:43:09+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "李대통령, 자본시장 개혁 공동위원장案 거부…'김용범 원톱' 직접 지시",
+          "summary": "李대통령, 자본시장 개혁 공동위원장案 거부…'김용범 원톱' 직접 지시 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zZkZMNkNKN2J0TEFWdHlOUEZ6ZzNpQ1N4MnlhM013SkZQOGR4LVFPZDh2RkxTcTlneUtlOUx6X3hsak81dTY2SXRoNHBBSmVneGM2LW9BeDFRQ0xkdW1xT3J0UE1JSEJDYnRRVE81VlQ?oc=5",
+          "published": "2026-11-29T08:52:22+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "임광현 \"李대통령, 금융위 공동위원장안 NO…김용범 원톱 지시\"",
+          "summary": "임광현 \"李대통령, 금융위 공동위원장안 NO…김용범 원톱 지시\" 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4MFFnT1NHOUdNOEg2QmRXOU1COTJQWGZXcm1rZzlSSnk3dndmSklDUm1oZ0VoNlExVUV6dFZxVTJZNDJWaW8zcmNtb2UyYjBFUWtFZUVGR1pvQQ?oc=5",
+          "published": "2026-11-29T09:02:43+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "임광현 \"李대통령, 금융위 공동위원장안 NO…김용범 원톱 지시\"",
+          "summary": "임광현 \"李대통령, 금융위 공동위원장안 NO…김용범 원톱 지시\" 부산파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VX3VFNkNnc3gyTXdiNjhHR1BOQlVUTjZLRlRPQlhvV1g3WTdTTnVFNHJUTUx2d0RrMW5LdDE4R3M3bF9FQkNhdGVlSlNpWDRabThPanNiTHJzckFm?oc=5",
+          "published": "2026-11-29T09:02:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "임광현 비서실장 “李, 자본시장대전환위 ‘공동위원장안’에 NO…김용범 원톱 지시”",
+          "summary": "임광현 비서실장 “李, 자본시장대전환위 ‘공동위원장안’에 NO…김용범 원톱 지시” Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa0lZS2hCVVRGNms1d0VMQWVDNVE2dm0xcnM5SmZjcUpab2hfdU0wVzllZHJzX3dDbmJxY2ViLUp4ODVneVNYN1c1eExBb1MzSTRPZ1NqX1Y4dVgydUpLTlZLQTB0Sl9yUDlNVzV4MWpqbzJPWmN2MURUMGllOU9kbW5qRFpuV2xCcjJDbGVQOVpWLXpoWkxaMk1pRm02b3p5VzJQOHdsYXhIZV9CVFHSAa4BQVVfeXFMUGtJWUtoQlVURjZrNXdFTEFlQzVRNnZtMXJzOUpmY3FKWm9oX3VNMFc5ZWRyc193Q25icWNlYi1KeDg1Z3lTWDdXNXhMQW9TM0k0T2dTal9WOHVYMnVKS05WS0EwdEpfclA5TVc1eDFqam8yT1pjdjFEVDBpZTlPZG1uakRabldsQnIyQ2xlUDlaVi16aFpMWjJNaUZtNm96eVcyUDh3bGF4SGVfQlRR?oc=5",
+          "published": "2026-11-29T09:27:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "공시가 올해만큼 오르면 원베일리 84㎡ 내년 보유세 4천544만원",
+      "category": "estate",
+      "score": 43,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "공시가 올해만큼 오르면 원베일리 84㎡ 내년 보유세 4천544만원",
+          "summary": "(세종=연합뉴스) 이대희 송정은 기자 = 정부의 종합부동산세 완화 방안이 그대로 국회를 통과하더라도 내년 공시가격이 올해와 같은 비율로 오르면,...",
+          "link": "https://www.yna.co.kr/view/AKR20261128034000002",
+          "published": "2026-11-29T06:13:02+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "내년 공시가 오르면 보유세 최대 2배..원베일리 4544만원 추산",
+          "summary": "내년 공시가 오르면 보유세 최대 2배..원베일리 4544만원 추산 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LWWdlclBuOGRYd1pFMjc1Yko2SldOS2o3Sk5nSkVESmM3OGZ1RXI5N1BlMXBrbWk1d3lNQ0lrTEpmTE5TeWxfbDZlVWZTOUJmZ1hOeWtVR0U1QQ?oc=5",
+          "published": "2026-11-29T08:38:07+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "농협은행, 내년 경영전략 확정…AI 은행·슈퍼플랫폼 추진",
+      "category": "bank",
+      "score": 42,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 7,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "농협은행, 내년 경영전략 확정…AI 은행·슈퍼플랫폼 추진",
+          "summary": "(서울=연합뉴스) 채새롬 기자 = NH농협은행은 '초지능·초금융·초격차'를 비전으로 하는 2027년 경영전략을 수립했다고 29일 밝혔다.",
+          "link": "https://www.yna.co.kr/view/AKR20261128051400002",
+          "published": "2026-11-29T09:00:02+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "트럼프 ‘301조 관세’ 강행…고물가·금리인상 공포 재점화",
+      "category": "rate",
+      "score": 42,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "트럼프 ‘301조 관세’ 강행…고물가·금리인상 공포 재점화",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20120181",
+          "published": "2026-11-29T07:31:55+09:00",
+          "feed": "금융"
+        }
+      ]
+    },
+    {
+      "title": "“후~ 한숨만 나와, 안그래도 살림살이 빡빡한데”…택시비·가스비·수도료 인상",
+      "category": "rate",
+      "score": 42,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“후~ 한숨만 나와, 안그래도 살림살이 빡빡한데”…택시비·가스비·수도료 인상",
+          "summary": "택시 기본요금 최대 700원 인상 상하수도·도시가스·주차요금도 ‘들썩’ 누적 적자에 요금 현실화 불가피중동 전쟁으로 인한 물가 불안과 경기 침체 등으로 한동안 인상을 미뤄왔던 지방..",
+          "link": "https://www.mk.co.kr/news/economy/12220831",
+          "published": "2026-11-29T09:26:53+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“후~ 한숨만 나와, 안그래도 살림살이 빡빡한데”…택시비·가스비·수도료 인상",
+          "summary": "“후~ 한숨만 나와, 안그래도 살림살이 빡빡한데”…택시비·가스비·수도료 인상 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82YjVNQjY0RC1GVXI1Y1dlVTdOREhQR3FYMkxiN05WRW5QMzg4XzdpYnljN3VzWmR0eUh4dlhfR3Y0QW1wdlRvSzNQdFNnVDczZUE?oc=5",
+          "published": "2026-11-29T09:26:53+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“홍콩 ELS사태 이후 확 뒤집혔다”…증권사 점유율 60% 육박한 이 시장",
+      "category": "bank",
+      "score": 42,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“홍콩 ELS사태 이후 확 뒤집혔다”…증권사 점유율 60% 육박한 이 시장",
+          "summary": "주가연계신탁 시장 주도권 넘어가 은행 수탁액 급감…증권사는 증가 시장 위축 속 업권별 흐름 엇갈려 은행은 주식형 신탁서 입지 확대홍콩 H지수 주가연계증권(ELS) 대규모 손실 사태..",
+          "link": "https://www.mk.co.kr/news/economy/12220801",
+          "published": "2026-11-29T06:04:24+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“홍콩 ELS사태 이후 확 뒤집혔다”…증권사 점유율 60% 육박한 이 시장",
+          "summary": "“홍콩 ELS사태 이후 확 뒤집혔다”…증권사 점유율 60% 육박한 이 시장 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RRV8yUGJKWjJfT01GVTN5RDFBR3FQdzFZcXo1SU00NC1WZS1aa3FYVHZVbkNibzk2NnBad1RLelFOVlhWOTRHTlBlTXJZajdPdkZFNw?oc=5",
+          "published": "2026-11-29T06:04:24+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "폭풍도 물가도 ‘블프 쇼핑’ 못막았다…온라인에서만 17조 역대급 매출",
+      "category": "rate",
+      "score": 42,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "폭풍도 물가도 ‘블프 쇼핑’ 못막았다…온라인에서만 17조 역대급 매출",
+          "summary": "폭풍도 물가도 ‘블프 쇼핑’ 못막았다…온라인에서만 17조 역대급 매출 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YYXpDWmtUMWRldEdWRzF1ZDREeUxxTG9HLXJwaEZPT1dpcTV1dE5FZldOWFNjbUVuRGtNbW5aQ1dZTVVzNnY4dFBHWE51V0p2ZFE?oc=5",
+          "published": "2026-11-29T10:15:28+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“집값 여기도 떨어졌네, 우리는 어떻게?”…물가에 짓눌려 中·캐나다 7% ‘뚝’",
+      "category": "rate",
+      "score": 42,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 12,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“집값 여기도 떨어졌네, 우리는 어떻게?”…물가에 짓눌려 中·캐나다 7% ‘뚝’",
+          "summary": "“집값 여기도 떨어졌네, 우리는 어떻게?”…물가에 짓눌려 中·캐나다 7% ‘뚝’ 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwMkt2VTlGVFBHRVFWakZBWXFZV1ZNMmlaY0daSXVkMUxnMG1oaGx5Z2ZoTUJzaWFrQ0tjRUJBWkRmQTYycEhqTFFaX1JyUzk3NXc?oc=5",
+          "published": "2026-11-28T18:27:14+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "박홍근 \"법사위가 상원처럼 군림\"…서영교 \"장관은 겸손해야\"",
+      "category": "rate",
+      "score": 41,
+      "detail": {
+        "보도량": 20,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 4,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "박홍근 \"법사위가 상원처럼 군림\"…서영교 \"장관은 겸손해야\"",
+          "summary": "박홍근 \"법사위가 상원처럼 군림\"…서영교 \"장관은 겸손해야\" 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qUnJobWJMdEp6TkhOLXFFY2hURTNFa0tGaVdPRkI5clJNOTVGdTlXMUYzcmNLZ1hqS3hWTU1UTC15aHlENHlrY1J2alAwR1F3NS1vUTBCUFNxSEZHSTBBYtIBYEFVX3lxTE1qUnJobWJMdEp6TkhOLXFFY2hURTNFa0tGaVdPRkI5clJNOTVGdTlXMUYzcmNLZ1hqS3hWTU1UTC15aHlENHlrY1J2alAwR1F3NS1vUTBCUFNxSEZHSTBBYg?oc=5",
+          "published": "2026-11-28T19:17:42+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“법사위 상원처럼 군림” vs “장관은 겸손”…박홍근·서영교 SNS서 충돌",
+          "summary": "“법사위 상원처럼 군림” vs “장관은 겸손”…박홍근·서영교 SNS서 충돌 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TdnA0OG5nZXhWX3BJV2loVjBlOTJMemZCWlpGbmVkTWg0NzZ5UHp2LXFjaERfekhzc2FRb0ZOYmlfb3BjT3VnR3JPaGVNWVA5Y1c4VjRR?oc=5",
+          "published": "2026-11-28T20:37:32+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "박홍근 \"법사위가 상원처럼 군림…하루이틀 문제 아니다\"",
+          "summary": "박홍근 \"법사위가 상원처럼 군림…하루이틀 문제 아니다\" 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fWl9fMjVoWWtGSnBCcUdTb0hPeXZrTXF1LVZsU0x6V1VFVjgtbWFzVElIckdkOVdRVHFaenBWRC1KQm8wVWxSMDVwTWdXeEViNEMtOWZuSks0SUlPUjE5Wm9TdVNIdjJrdmswNFVkdzFhWUE5RENfRdIBeEFVX3lxTE5fWl9fMjVoWWtGSnBCcUdTb0hPeXZrTXF1LVZsU0x6V1VFVjgtbWFzVElIckdkOVdRVHFaenBWRC1KQm8wVWxSMDVwTWdXeEViNEMtOWZuSks0SUlPUjE5Wm9TdVNIdjJrdmswNFVkdzFhWUE5RENfRQ?oc=5",
+          "published": "2026-11-28T15:48:24+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "박홍근·서영교, 법사위 이어 SNS서도 충돌…‘예산 질의’ 공방",
+          "summary": "박홍근·서영교, 법사위 이어 SNS서도 충돌…‘예산 질의’ 공방 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Qcm9mbWEwdjE0UElyeDFYY1hJQk9ab0wzQWZWUllGLWt4QlNhZEd5X3VMam1GZ2ZjbnhJT2pMSEdPNkdxQ0JGNkR4cXFpeU1fMkNGSmZB?oc=5",
+          "published": "2026-11-28T19:48:22+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“AI 개발 곡선 기하급수적 성장, 신중할 필요”…英 중앙은행 총재의 경고",
+      "category": "bank",
+      "score": 41,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 7,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“AI 개발 곡선 기하급수적 성장, 신중할 필요”…英 중앙은행 총재의 경고",
+          "summary": "“AI 개발 곡선 기하급수적 성장, 신중할 필요”…英 중앙은행 총재의 경고 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YaGQ1MXdEbk56YVNBekQ3SmE0aUNhNEpjRDJOTEp3V3RTaUtMUElpQVBUTzFpWXd5YlRoMU13OUM5ZUtvMVpHc0dwZFBjYlE5NkE?oc=5",
+          "published": "2026-11-29T08:52:37+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "美 블랙프라이데이, 고물가에도 17.5조원 썼다…예상 웃돌아",
+      "category": "rate",
+      "score": 41,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "美 블랙프라이데이, 고물가에도 17.5조원 썼다…예상 웃돌아",
+          "summary": "美 블랙프라이데이, 고물가에도 17.5조원 썼다…예상 웃돌아 이데일리TV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8ya0N5a1NXZjVkM3pxaWNmd3hubVpwdlNSdE1vekFoWVZtbGRtQVpLblluRnhwc3ZDT0d3RzAzSDlMakU1YVRHeUJoX3A0RWdZa0xzZk1PZUxwYXM1Z2NKeW9LM21Bb2ozOFJ2WkdyZVBkUi1ld1E2aU05WQ?oc=5",
+          "published": "2026-11-29T08:24:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "코스피 116% 폭등→반토막…\"이런 사례 드물어\" 외신도 깜짝",
+      "category": "market",
+      "score": 41,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "코스피 116% 폭등→반토막…\"이런 사례 드물어\" 외신도 깜짝",
+          "summary": "코스피 116% 폭등→반토막…\"이런 사례 드물어\" 외신도 깜짝 이데일리TV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QZDFQUG1hMXh1emtrV0xoZnF3aDR3b0xwSk11blpIMTgzU1NvZHB2ekpfanZrVllNNG1zZE5uaG03aGVGeVBsZVZtY3lOWkFzMXhNZk5PQVE2blBoN1NtY0JfeEg2VDQxQUVsREZubTdIUGY2NjhaTnpiMA?oc=5",
+          "published": "2026-11-29T09:46:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "고점 전후 89조 쏟아부은 개미…반토막 코스피에 줄어든 '매수 실탄'",
+      "category": "market",
+      "score": 41,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "고점 전후 89조 쏟아부은 개미…반토막 코스피에 줄어든 '매수 실탄'",
+          "summary": "고점 전후 89조 쏟아부은 개미…반토막 코스피에 줄어든 '매수 실탄' 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rTGpvME5wUjl0TER3ZERqYWxLVTJkdldZYjlmV2pOOFNYcWNoZ1VhVUhZTnh2RC15TEtfemF1dnFRUmpjVkpsS0FUWF9TX3Nrd2VvNlNTYlJ3UQ?oc=5",
+          "published": "2026-11-29T09:20:19+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "전남광주 통합지원금 투자 밑그림 정부에 미리 제시…왜?",
+      "category": "rate",
+      "score": 40,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "전남광주 통합지원금 투자 밑그림 정부에 미리 제시…왜?",
+          "summary": "(전남광주=연합뉴스) 박철홍 기자 = 전남광주통합특별시가 통합지원금 활용 기본구상을 정부에 제시해 국회 예산안 심사와 특별법 개정 과정에서 국고...",
+          "link": "https://www.yna.co.kr/view/AKR20261127121800054",
+          "published": "2026-11-29T09:01:03+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "李대통령 \"전세계 AI 경쟁서 선도국가 되도록 모든 역량 동원\"",
+      "category": "estate",
+      "score": 40,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 9,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "李대통령 \"전세계 AI 경쟁서 선도국가 되도록 모든 역량 동원\"",
+          "summary": "李대통령 \"전세계 AI 경쟁서 선도국가 되도록 모든 역량 동원\" 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yYVFENFRjeFNXUWp4ZDYxRngzTGtZNEYyX3RFYV9FTTNyRENXUTBkRFRSRG0tcXVDcGpOOTlPRFEydEFPSnlDSHE0SE1mbnVPMDg4V20tQWs0VVo5NHRMZdIBYEFVX3lxTE9yYVFENFRjeFNXUWp4ZDYxRngzTGtZNEYyX3RFYV9FTTNyRENXUTBkRFRSRG0tcXVDcGpOOTlPRFEydEFPSnlDSHE0SE1mbnVPMDg4V20tQWs0VVo5NHRMZQ?oc=5",
+          "published": "2026-11-28T12:02:01+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "李대통령 “전세계 AI 총성없는 전쟁…선도국 되도록 모든 역량 동원”",
+          "summary": "李대통령 “전세계 AI 총성없는 전쟁…선도국 되도록 모든 역량 동원” 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wT0dya1N5NWtwMi1xWHhMYXlyNEVvR0RySWJuYjVCQzE2bmZBVjVLOTJqSzFDUWs2eTRPN1BRVUw2UFYxMjVBX09wWVcxZw?oc=5",
+          "published": "2026-11-28T13:39:22+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
+      "category": "market",
+      "score": 40,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 15,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치",
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
+          "summary": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RZ2RHQXRwOWxGTTI2WnhWUnQ3dHgyaE5oN2VPOHBLdnAtc1VpV2lQV2FFdGpFeUV6WDk0c2RLYnNyRnhtUVkxMGxqWW5UZGFZclE?oc=5",
+          "published": "2026-11-28T17:39:46+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
+          "summary": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtelVnUmZPU2NJYTBWbkVuR182ZDRyb0VvM2Y5OFlGYk83Qk12ZkhpbFpUZWg4NV9XS3BjdmVXcXlJdE80ZEhFU0tYV2huSGN6aEE?oc=5",
+          "published": "2026-11-28T17:39:46+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "소득 5% 늘 때 이자 두 배…저소득 청년가구 이자 부담 7년 반 만에 최고",
+      "category": "youth",
+      "score": 40,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "소득 5% 늘 때 이자 두 배…저소득 청년가구 이자 부담 7년 반 만에 최고",
+          "summary": "소득 5% 늘 때 이자 두 배…저소득 청년가구 이자 부담 7년 반 만에 최고 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zaDFGUnUyZjU5WnFKblREbTJsQk5GaFlLYlRTek9wQlQyZmdnNDc0eGRLT2xORXkyY0ZqQW1mRGN1VkRDZFpxUkl0WHZvN0l0dktNX2ZMajlSWkpvaV9qVW95RzNDNkJxT2RFYUc4WThLWmZocmZ4Y9IBeEFVX3lxTE9zaDFGUnUyZjU5WnFKblREbTJsQk5GaFlLYlRTek9wQlQyZmdnNDc0eGRLT2xORXkyY0ZqQW1mRGN1VkRDZFpxUkl0WHZvN0l0dktNX2ZMajlSWkpvaV9qVW95RzNDNkJxT2RFYUc4WThLWmZocmZ4Yw?oc=5",
+          "published": "2026-11-29T08:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "NH농협은행, 2027년 5대 추진전략 마련...AI 경영혁신",
+      "category": "bank",
+      "score": 40,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 7,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "NH농협은행, 2027년 5대 추진전략 마련...AI 경영혁신",
+          "summary": "NH농협은행, 2027년 5대 추진전략 마련...AI 경영혁신 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qMnFhTmJFQVc5YWZ4cFpPcjN2dndJTnVneUZzeFZySDZUSDk3NlZlR2pNNERyVGVVUTJDUWVxcmh1ZlAyeTBaaE5oY2NNSkZSZVNTM1hzRzF5Zw?oc=5",
+          "published": "2026-11-29T10:25:30+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "국민銀 \"내년 평균 환율 1,320원…상고하저에 1,200원대도\"",
+      "category": "market",
+      "score": 39,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 8,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "국민銀 \"내년 평균 환율 1,320원…상고하저에 1,200원대도\"",
+          "summary": "국민銀 \"내년 평균 환율 1,320원…상고하저에 1,200원대도\" 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSHRfLW9tNFdIUnAtNkRLMXJ5bWt4Q1VVSktQdW5wMWMtRmFMSTlKVGdETEh3ZVNuNFZfcGVreUlNY21oU2NLMXVRbFc5cVZic2ZUSUpXN0owQ0FCVGZJQmhHdnVsT2M2M2dycjY4Unc?oc=5",
+          "published": "2026-11-28T13:56:48+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "- bok.or.kr",
+      "category": null,
+      "score": 38,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 15,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 7,
+        "기사 품질": 0,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": true,
+      "articles": [
+        {
+          "source_id": "bok",
+          "source": "한국은행",
+          "tier": "S",
+          "source_score": 80,
+          "official": true,
+          "title": "- bok.or.kr",
+          "summary": "bok.or.kr",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXExLVdnZE1CTXl1dTV3bmU4LUNTMHpmaHJtV0tDd2dEZmdSVTZ0YzZ4OFBTTVBvYzVBSVhNSG13M3doNXFwUE8xcW5KT2NXT3ZMaGtfb2tmUDRBb2FHQ2dxSVRlQkpyN2lzZWM1b1hwYkRCZ21FekhRRDd3c2JNVThSMV8yMVY2d3U2anRfc3hiY2NUVHdqMzJwR0FFaW9BWjRIXzZkWUxvMFo2?oc=5",
+          "published": "2026-11-28T12:37:47+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "bok",
+          "source": "한국은행",
+          "tier": "S",
+          "source_score": 80,
+          "official": true,
+          "title": "- bok.or.kr",
+          "summary": "bok.or.kr",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTk9nU2Fkbm1VQzdSbkRHYndDUWZSRzNOUmwxUGUzYVYwTjJtSlJRUFM4dEV1dEctQUlnMm9NWk5JcWZJNlZJOTVZZ2kybDV1VTl3ZGlMQTZnUHNXU2NWQjFQOXppYW5lb3VTd3dUVXVvOWxSSTJyTkx2dmVkT3VocUYzdE1IRDZXLVJYMW1jdXdxQU80eU5KTmFkbExlOERibTZVZHdraVRaeHFidFcwbGNwZXZXWlplNTZUTlQ1UDRyVktQN0pRZFhwMDF2N00tMEZCeW05ZVJQeERqbVROYjVoRU8wVHJ2aTVsbmwzWWg?oc=5",
+          "published": "2026-11-28T23:33:22+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "장발장은행 찾은 美 석학 \"불공정한 빚에 예속되지 않게 해야\"",
+      "category": "bank",
+      "score": 38,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "장발장은행 찾은 美 석학 \"불공정한 빚에 예속되지 않게 해야\"",
+          "summary": "(서울=연합뉴스) 이의진 기자 = \"재무적으로든, 물리적으로든 불공정한 부채에 예속되지 않을 권리가 있어야 합니다.\"",
+          "link": "https://www.yna.co.kr/view/AKR20261127160800004",
+          "published": "2026-11-29T08:00:03+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "집값 올랐는데 생활비는 줄었다…은퇴자의 딜레마[연금술사]",
+      "category": "estate",
+      "score": 38,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 9,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "집값 올랐는데 생활비는 줄었다…은퇴자의 딜레마[연금술사]",
+          "summary": "집값 올랐는데 생활비는 줄었다…은퇴자의 딜레마[연금술사] 이데일리TV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96bDFsb3p2bjRtM2ZoQ19VZjJBbzJtbklGMzdxTDFDdnRwaHlRY2xIOHdqMHFZTkVLN1lfdTl5OG95TC1XZDdIeWZWYmh0RENuRXdlbUFGR2lwcmttWHNxMzQ1U2ZmM1BaVzVqZDl4OXpKZlc2ZG1OV1Rrbw?oc=5",
+          "published": "2026-11-29T07:07:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "‘증안펀드’로 버틴 코스피…11월 韓 수출·美 고용 ‘촉각’[주간증시전망]",
+      "category": "market",
+      "score": 38,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 9,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "‘증안펀드’로 버틴 코스피…11월 韓 수출·美 고용 ‘촉각’[주간증시전망]",
+          "summary": "‘증안펀드’로 버틴 코스피…11월 韓 수출·美 고용 ‘촉각’[주간증시전망] 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUxQSUVROFFqM3FRbHplY2UySDg3aF9CMENNVWVPYWZZTU9Zb0FDTHFBU1FXdHlUVW9uQ215OERUT3hTUjNBODBva0dLcVF1QlY5cS1SZm9jWkNCU3JRVHdLSkc2UjN3WG9KQmp3aHM3cmw1SWNUbmVpMy13Q2MwUA?oc=5",
+          "published": "2026-11-29T08:29:28+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "경기도, 내년 지역화폐 예산 194억 감액…시군마다 대책 강구",
+      "category": "rate",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "경기도, 내년 지역화폐 예산 194억 감액…시군마다 대책 강구",
+          "summary": "(수원=연합뉴스) 최찬흥 기자 = 경기도가 재정난으로 내년 지역화폐 예산을 194억원 감액함에 따라 시군마다 충전 한도나 인센티브(할인율) 축소...",
+          "link": "https://www.yna.co.kr/view/AKR20261127123400061",
+          "published": "2026-11-29T09:01:03+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "택시·수도·가스·종량제봉투까지 요금 줄줄이 오른다",
+      "category": "rate",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "택시·수도·가스·종량제봉투까지 요금 줄줄이 오른다",
+          "summary": "(전국종합=연합뉴스) 중동발 물가 불안과 경기 부진 등으로 한동안 인상을 억제해왔던 지방 공공요금이 연말에 줄줄이 오른다.",
+          "link": "https://www.yna.co.kr/view/AKR20261127117500054",
+          "published": "2026-11-29T08:01:00+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "수은, 두산에너빌리티 SMR 전용공장에 7천억원 지원",
+      "category": "bank",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "수은, 두산에너빌리티 SMR 전용공장에 7천억원 지원",
+          "summary": "(서울=연합뉴스) 채새롬 기자 = 한국수출입은행은 두산에너빌리티[034020]가 추진하는 '소형모듈원자로(SMR) 생산공장 신설 사업'에 총 7...",
+          "link": "https://www.yna.co.kr/view/AKR20261128051500002",
+          "published": "2026-11-29T08:00:02+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "수은, 두산에너빌리티 SMR 전용공장에 7천억원 지원",
+          "summary": "수은, 두산에너빌리티 SMR 전용공장에 7천억원 지원 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Fd1BPWmZ1eVRON3ljYjNveFBfYWVabFNKaXRRTTRkSGpsRmR5WUl5TFRyRHVUSU92VUJaR2RxVUdlSFVtSEgtdDRtTjJ2X0N6cThqYjM4anVFSkhDLUJOYtIBYEFVX3lxTE9Fd1BPWmZ1eVRON3ljYjNveFBfYWVabFNKaXRRTTRkSGpsRmR5WUl5TFRyRHVUSU92VUJaR2RxVUdlSFVtSEgtdDRtTjJ2X0N6cThqYjM4anVFSkhDLUJOYg?oc=5",
+          "published": "2026-11-29T08:00:02+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "코스피 이달 이틀에 한번꼴로 '전강후약'…얕은 수급환경이 원인",
+      "category": "market",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "코스피 이달 이틀에 한번꼴로 '전강후약'…얕은 수급환경이 원인",
+          "summary": "(서울=연합뉴스) 곽윤아 기자 = 코스피 지수가 이달 들어 이틀에 한 번꼴로 뒷심이 부족한 '전강후약'의 흐름을 보였다.",
+          "link": "https://www.yna.co.kr/view/AKR20261128037200008",
+          "published": "2026-11-29T06:05:01+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "규제에 탈서울?…서울 거주자 경기 아파트 매수 4년만에 최대",
+      "category": "rate",
+      "score": 37,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "규제에 탈서울?…서울 거주자 경기 아파트 매수 4년만에 최대",
+          "summary": "(서울=연합뉴스) 서미숙 기자 = 지난해 10·15대책으로 규제지역 및 토지거래허가구역이 서울 전역으로 확대되면서 외지인의 서울 아파트 매수 비...",
+          "link": "https://www.yna.co.kr/view/AKR20261128050100003",
+          "published": "2026-11-29T06:01:01+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "sbs",
+          "source": "SBS",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "규제에 탈서울?…서울 거주자 경기 아파트 매수 4년 만에 최대",
+          "summary": "▲ 서울 남산에서 바라본 한강변 아파트 모습지난해 10·15 대책으로 규제지역 및 토지거래허가구역이 서울 전역으로 확대되면서 외지인의…",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868419&plink=RSSLINK&cooper=RSSREADER",
+          "published": "2026-11-29T09:48:00+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
+      "category": "market",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
+          "summary": "(서울=연합뉴스) 황철환 기자 = 지난 한 주 글로벌 증시는 젠슨 황 엔비디아 최고경영자(CEO)의 불륜 스캔들이 촉발한 기술주 급락의 여진이 ...",
+          "link": "https://www.yna.co.kr/view/AKR20261128025800008",
+          "published": "2026-11-29T06:00:03+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "[부고] 임문택(IBK연금보험 사장)씨 모친상",
+      "category": "bank",
+      "score": 37,
+      "detail": {
+        "보도량": 15,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": -8
+      },
+      "quality_reasons": [],
+      "flags": [
+        "인사·부고"
+      ],
+      "outlet_count": 3,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[부고] 임문택(IBK연금보험 사장)씨 모친상",
+          "summary": "▲ 한정자씨(향년 100세) 별세, 임윤택·임문택(IBK연금보험 사장)·임수복·임연례·임양례·임미례씨 모친상, 정윤숙·배인숙·이영애씨 시모상, ...",
+          "link": "https://www.yna.co.kr/view/AKR20261128027400002",
+          "published": "2026-11-28T11:17:08+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[부고] 심석태(전 SBS 보도본부장)씨 모친상",
+          "summary": "[부고] 심석태(전 SBS 보도본부장)씨 모친상 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kUW5MMDROaXFIWmdmSFF2b0pWSkp4MjhVQ1FvdkhnM0xaQThibTVUSEdsT1VQd0U3Y2JsMWVhUzhIaGtreU4zU1hia0dpRFVrU1JMNFZLYkRTR2PSAWBBVV95cUxPNW0xVDlBcUgxam55eDNkN2VBdHZlaTVuU1FHa1dfMW5QUGFUNDhXYWJ0SFYxc1FxWTlUWXlNSXlyMldoYXFnYXRCMTZad3RrTXhTb1JfNXNVZWJ6VDZVb0s?oc=5",
+          "published": "2026-11-29T09:38:38+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "[부고] 심석태씨(법무법인 세종 고문·전 SBS 보도본부장) 모친상 - 머니투데이",
+          "summary": "[부고] 심석태씨(법무법인 세종 고문·전 SBS 보도본부장) 모친상 - 머니투데이 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGdjItNWNoS1k3eU9UbUp5ZWVEZjhpTnY2T3hTNWxPcmNObFRrdEJIamJfNWdmVEpNcW54TG96NGtpRjgtaU5VUnJISGotcDJKX2tPNTBwX2NWRDJ4ZWVoREwteUFhR1FaMi00YUd3aldYTGt1R25XQdIBfkFVX3lxTE9jWGJBUER1QXQyMmxKU3NsdmhGNWdUeXBBcnozMmQ1RTg0X3paNUh1VTVHVHhlZzF1c19teFVDZDY0Q0ZhN2pBd2dWbm14VG9GdnV3eVZMT0FhRTFjMXM4UjFBRUZMTmxpWlZHQkV2cXhvMkVZTnFMYjhsVHhpUQ?oc=5",
+          "published": "2026-11-29T09:51:37+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "[부고] 길영준(휴이노 대표)씨 모친상",
+          "summary": "[부고] 길영준(휴이노 대표)씨 모친상 팜이데일리",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJMFZtNFV1V3d5c3JVVWh6UEs3YVdQbC0ydm8yeS1DcmF0S0FqWHJCeFM3dDhmMTA1QnFYNmc3LWRsSFRMVm5aenhhTHJJMHFZN1dmYm1oUXJVelV6WE1jY1ZlNEdzcm5XbTFORDFB?oc=5",
+          "published": "2026-11-29T09:46:07+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "[부고] 길영준(휴이노 대표)씨 모친상",
+          "summary": "[부고] 길영준(휴이노 대표)씨 모친상 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVW91bzA5R0NVYW1fSzFVRktCR3Z0LXg0a0dObTdMSGlmTi0weXFOclBpQW1mRjJNNEJ2OHdLempzYzFmdFlBeng2LVVBaktYY2o4ZUtESnkyYmFxRnNOTkJ5dlZ0Z2RUNlJRM3pIcnJLR205MjJIeW9RbWgtUUduaA?oc=5",
+          "published": "2026-11-29T09:47:01+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "[부고]심석태(前 SBS 보도본부장)씨 모친상",
+          "summary": "[부고]심석태(前 SBS 보도본부장)씨 모친상 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnBnYlF6RVF4T2N0dmJqNnhORngtMFdIejhzOUpzY1lFbDVrMWR0MlRubWMtVFZTQXU3WHhaMFM2ZUNveEU4dGlibWp2RFRnZWEwZmZtZDNjczVYQTBzZkVBdGFBU3ZaZUtQQ0R4WjJCaFF4blgwY1lVRlRqWm5sTg?oc=5",
+          "published": "2026-11-29T09:23:21+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "IBK 생산적금융펀드 1호, GP 10곳 선정…350억 배정",
+      "category": "bank",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "IBK 생산적금융펀드 1호, GP 10곳 선정…350억 배정",
+          "summary": "IBK 생산적금융펀드 1호, GP 10곳 선정…350억 배정 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pdHpYN0hfWnVnR09qSm9scVJub2lSQ3Y4ZTF0MDBQQmpuOHQ2NHdDZFFEVzliZzlnNmhIOE1leGVjeXBXcm4wMHFKZU1BeDZBSlJyTERLTGNzUU9RYVV0YjhBVFBrWHMyU1JXV3F3MTI?oc=5",
+          "published": "2026-11-29T09:30:32+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "종부세 내는 개인 7%가 세액 절반 부담…내년 고가주택 과세 강화",
+      "category": "estate",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "종부세 내는 개인 7%가 세액 절반 부담…내년 고가주택 과세 강화",
+          "summary": "종부세 내는 개인 7%가 세액 절반 부담…내년 고가주택 과세 강화 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jaTBvazhzckgxeXJQb2FzVTBmZXkxYnRhdjkzdHpwVmI2QWNfUzFtamkzZ2NFZVd6OTJheU9tNDhSeTBweGExTm1sU196ZFJLUTlHYlFtVHFDbTBYVHNmRWtIMHJIcmM4cEVaMW92RS0?oc=5",
+          "published": "2026-11-29T07:35:01+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "세 부담·금리 인상에 서울 집값 휘청…상승장 막 내리나",
+      "category": "rate",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 11,
+        "출처 품질": 10,
+        "신선도": 7,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "세 부담·금리 인상에 서울 집값 휘청…상승장 막 내리나",
+          "summary": "세 부담·금리 인상에 서울 집값 휘청…상승장 막 내리나 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RczZJVzJaV01zVTRUNDROb2RXMGhwMEFiX19haEhtcFZHRVF2VTZIVDhRcVB1ejRoWUdVd01oMUlaX2hSNHByb1JkVTV3SGpyX1FPLVo3RkctcmtIY1Fha9IBeEFVX3lxTFBZM1ZzMVdHck9XbUxBSFo5SlJ3ZFhwRUt5VGdlZFlUcFdibTg1UkdYTE9OQkQ2RjFNdnVvWWpzMkFNaTByMTFqQUh6Z0FwWGJ4czBXVDdMWTBaSHd0RUJOMXJyMS1XZUNkdzRmNmJJWDZTdEF6NndFSw?oc=5",
+          "published": "2026-11-29T04:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“3억 맡기면 월 109만원” 전월세안심신탁 내달 1호 계약자 나온다 [부동산360]",
+      "category": "estate",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "“3억 맡기면 월 109만원” 전월세안심신탁 내달 1호 계약자 나온다 [부동산360]",
+          "summary": "“3억 맡기면 월 109만원” 전월세안심신탁 내달 1호 계약자 나온다 [부동산360] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DT0lYeW1ZMlBGeE0yTFRqRlBVOFQ1YS1HM0VoODRNU0NlMGpnblB0MGJEbTB3VnpfaUJiY2JMRWpwTnZuaklLcWt5U2trOU5hYmVHcEN3?oc=5",
+          "published": "2026-11-29T07:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "'안전자산' 금의 배신…금리 인상 공포에 고점 대비 33% 급락",
+      "category": "rate",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "hankyung",
+          "source": "한국경제",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "'안전자산' 금의 배신…금리 인상 공포에 고점 대비 33% 급락",
+          "summary": "",
+          "link": "https://www.hankyung.com/article/202611262188i",
+          "published": "2026-11-28T13:00:05+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "채용형 인턴 '계약 종료' 구두 통보한 강원랜드…부당해고 판결",
+      "category": "youth",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "채용형 인턴 '계약 종료' 구두 통보한 강원랜드…부당해고 판결",
+          "summary": "(서울=연합뉴스) 이영섭 기자 = 채용형 인턴으로 뽑은 직원에게 구두로 계약 종료를 알린 강원랜드의 조처는 부당해고라는 판결이 나왔다.",
+          "link": "https://www.yna.co.kr/view/AKR20261127164700004",
+          "published": "2026-11-29T09:00:03+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "토익 부정행위 걸려도 채용기업은 모른다?…사후 통보제도 없어",
+      "category": "youth",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "토익 부정행위 걸려도 채용기업은 모른다?…사후 통보제도 없어",
+          "summary": "(서울=연합뉴스) 조현영 기자 = 토익(TOEIC)이나 텝스(TEPS) 등 공인어학시험에서 성적 발표 이후 부정행위가 적발되더라도, 이 사실이 ...",
+          "link": "https://www.yna.co.kr/view/AKR20261127158500004",
+          "published": "2026-11-29T08:00:04+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "'2037년 65세 정년' 입법 초읽기…청년고용·양극화 해소 과제",
+      "category": "youth",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "'2037년 65세 정년' 입법 초읽기…청년고용·양극화 해소 과제",
+          "summary": "(서울=연합뉴스) 옥성구 기자 = 법정 정년을 2037년까지 65세로 단계적으로 연장하는 방안이 노사 합의 불발 속에 여당 주도로 입법 수순에 ...",
+          "link": "https://www.yna.co.kr/view/AKR20261128041600530",
+          "published": "2026-11-29T06:02:00+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "'2037년 65세 정년' 입법 초읽기…청년고용·양극화 해소 과제",
+          "summary": "'2037년 65세 정년' 입법 초읽기…청년고용·양극화 해소 과제 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50clUyZmE0RTVwbnpKNF8zbVlZTzJfMGNwTWQ4a1dTcGxiQ2xqdDR3cjNKRVpQemU4NFBRc2hRYm9KbnlTVGFtM0tQWmdZZWpJMVJiVWEyenQ5QVXSAWBBVV95cUxOTGwxZEN5blN5ckYtVDBkekl5b25KMFRPeDJmMzIteDIySTgwRjNnakUwc3lmQ1prZ2FPQVVMX0tQVk1qbGFramlIWjBDNkZ1cFVUUmxXTW1iZmtFOGU3V3M?oc=5",
+          "published": "2026-11-29T06:02:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "아파트 매매 계약 칼같이 딱 14.9억 맞췄는데…“주담대는 왜 4억만?”",
+      "category": "estate",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "아파트 매매 계약 칼같이 딱 14.9억 맞췄는데…“주담대는 왜 4억만?”",
+          "summary": "아파트 매매 계약 칼같이 딱 14.9억 맞췄는데…“주담대는 왜 4억만?” 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vYmxjTHlIODZGZW1obGEzQkV2VWNYdnQ4VDNiOFFXX1RpS25rZ05sUHVZMV83RkVFbXBxTlN5RjZJdW93S1U0LUJiakh1dFZkNTFNVG15SEU3WDRReGFkWlFR?oc=5",
+          "published": "2026-11-28T13:27:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "농협은행, '초지능·초금융·초격차'로 새로운 금융의 시대 연다 - 머니투데이",
+      "category": "bank",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "농협은행, '초지능·초금융·초격차'로 새로운 금융의 시대 연다 - 머니투데이",
+          "summary": "농협은행, '초지능·초금융·초격차'로 새로운 금융의 시대 연다 - 머니투데이 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pOE5oRzRRd0JMVXdRRHZ2MGxEQnJFcFllOUVCNkZuLVZkamVPVTRwWW9pN3d5Vkp1R0lLZ3FsTHlwZ2Q5b0tJYkhQTUxzRjFOTHhoN0hEUS1FNl9kN0dhNG83UkZ4UUx5b2t30gFwQVVfeXFMTTg4VGk1N3M1NlA5aEc3ZXNIU2hyRDJlUjN0Mm1INUJoSU1PWmJ4NFVNMGxlOUVvWFkyd3FJaDBLZ3FqUWJOcGkxdHNXR0MyQTFnYzV4VTRYeDJSMkR1V2JGMEprMnI5WVdPRU5WTEYtZg?oc=5",
+          "published": "2026-11-29T09:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "줄서기 없앤 택스리펀드 스타트업…\"우리은행 덕에 글로벌 뚫었다\" - 머니투데이",
+      "category": "bank",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "줄서기 없앤 택스리펀드 스타트업…\"우리은행 덕에 글로벌 뚫었다\" - 머니투데이",
+          "summary": "줄서기 없앤 택스리펀드 스타트업…\"우리은행 덕에 글로벌 뚫었다\" - 머니투데이 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iRkZVYnhDODBlOTRadDRScllBVVU2c3Q1bEFlako2WWtTemYxZWotek10UEFIQUZ1UmQySy1OWG83Yk9faHJjbkZ6NFVUN3FBTkM0Nlg3WjJGc3B4ZG56dEZoNVJqQW8wTjJnQUY0QlpzNEdqaWtn0gF8QVVfeXFMTVBadUsyb2FFYm1WdVpFR2tNODdUX3lUMVktTm9oZ3dBeDlnZU5MMUoxb1FuV0YtZUxpZmZkZnNyUnhfNExoSUxBMnFiZGkxNUVVMTk3ZGVwSkdjYjJ1QjlxaWxYbFN5Um5vZzk3MjQxTU9tbmRSZERPTU5LMg?oc=5",
+          "published": "2026-11-29T07:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "美 금융당국, 유나이티드 피델리티 은행 폐쇄… 3년 만에 최대 규모 파산",
+      "category": "bank",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "美 금융당국, 유나이티드 피델리티 은행 폐쇄… 3년 만에 최대 규모 파산",
+          "summary": "美 금융당국, 유나이티드 피델리티 은행 폐쇄… 3년 만에 최대 규모 파산 Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWZrMEExZUtReFFHYUJmemw0VE9FSERXWTVUVHB1X1Y5ZTZSeVFXMlBrYmNHSTQ1T0YwYTRBcHpkdi01Mnc1VUIxNlA1TGI0YVJ3eGVSV05FMGEycnN4Skx2UnRLYkNGaVkySldybzhGanZNMFhJYWxmdThtemRIdEFnbGF3S3pYZ1NNREtMb0hOZ0RLYUNyVHk3YWZualJ0a09TV9IBsgFBVV95cUxQNmFqd0p3TENoZHVCRzk2ODQ5UUlBam85Slp6SlJuckkwVE41RTVfQ0Y3VU5MS1ZjZXQyNzNOZDlpem1XQXQxM25hcGxtVU5UcVRCWVIwdENKYXNNbkpfU2pDdHA1UVJ0eGlENlVyX2dTQVdHaFVHdllfZTZ2bjFKTzNmWGVyQU1jQ1BLNGU4bDZ5c1JBZDFvM29yVTBxVFduRDhmNVlGWEQ0QWF1NktwaGN3?oc=5",
+          "published": "2026-11-29T05:39:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "12개월 최고 연 4.15%…SC제일은행 'e-그린세이브예금' [이주의 은행 예금금리-11월 5주]",
+      "category": "bank",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 10,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치",
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fntimes",
+          "source": "한국금융신문",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "12개월 최고 연 4.15%…SC제일은행 'e-그린세이브예금' [이주의 은행 예금금리-11월 5주]",
+          "summary": "12개월 최고 연 4.15%…SC제일은행 'e-그린세이브예금' [이주의 은행 예금금리-11월 5주] 한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8taTJyM1FRR21ENDBXV1hIVERWUlNLNVNaSS1tS25SQXY2Yjg0QlZVaVNkRHUtbnhlb2FESWg5LUVsMXNUaVFuQkd5UFNReXJqdU5JS3NjUGExM3lIX01CSl82Slp6NW5EUUNhUlVRSU94RkJWeENPR0twWTQ?oc=5",
+          "published": "2026-11-29T07:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "24개월 최고 연 7.00%…케이뱅크 '마이키즈 적금' [이주의 은행 적금금리-11월 5주]",
+      "category": "bank",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 10,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치",
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fntimes",
+          "source": "한국금융신문",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "24개월 최고 연 4.00%…제주은행 'J정기예금(만기지급식)' [이주의 은행 예금금리-11월 5주]",
+          "summary": "24개월 최고 연 4.00%…제주은행 'J정기예금(만기지급식)' [이주의 은행 예금금리-11월 5주] 한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfRW1jTk9DTl9RSTlYU09COUhoZGpQSTBfSDJoSm10YzZQbWpZcjhKVG5CeFhnWGRCdGxWQXdIMEdJYTBCdXRsRHA2UkxZOUE4V2tvUVdCVWM4Qkpqb0wzZF8wWGFHeWZIYlFUQWtQVlFvRU9nejhKQ3Y0YUI?oc=5",
+          "published": "2026-11-29T07:05:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fntimes",
+          "source": "한국금융신문",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "24개월 최고 연 7.00%…케이뱅크 '마이키즈 적금' [이주의 은행 적금금리-11월 5주]",
+          "summary": "24개월 최고 연 7.00%…케이뱅크 '마이키즈 적금' [이주의 은행 적금금리-11월 5주] 한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUZUlOVnhVQVBRSFBuOFQ0dXV1TlZ1RXd0cFZNRVdKRldOOW5lTW1XMGU0Z3UtZndXUG96UmpoYnE2WHMwVnJRa0ZUdXRucUN2cGJfNFBjdlFyaHp2UDJxc2Y1NkZDcWNhSGFNRzQ2Ykw2OEw4ZlBzZTNJYi0?oc=5",
+          "published": "2026-11-29T07:15:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fntimes",
+          "source": "한국금융신문",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "12개월 최고 연 4.32%…HB저축은행 'e-회전정기예금'[이주의 저축은행 예금금리-11월 5주]",
+          "summary": "12개월 최고 연 4.32%…HB저축은행 'e-회전정기예금'[이주의 저축은행 예금금리-11월 5주] 한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xakgyYXAzMmdzcmR3VXNOQUNqS1VDYTZEV1NxeTY5R3ExTGU4X3A1clZDc0tYLVk2U1VHbHVnYlZNbEpoNzFkMkp3dDFIUW1qN2tMVzVpNGkwODFVQm1Ea2tESndoUFRsbTdGQ2h5dGxjVGswSjg3N0ZDTQ?oc=5",
+          "published": "2026-11-29T06:00:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fntimes",
+          "source": "한국금융신문",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "24개월 최고 연 4.30%…OK저축은행 'OK e-안심정기예금'[이주의 저축은행 예금금리-11월 5주]",
+          "summary": "24개월 최고 연 4.30%…OK저축은행 'OK e-안심정기예금'[이주의 저축은행 예금금리-11월 5주] 한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16VkFLZUV4TEJBVFZRdVFKczJqajFsZmVPTUNSbDFZRmppUW1qR1ZBbmYzd1RTN0VrOWJJbU5KaU9fTXM5czFBUHE2YTJTeTNfaW9TcFdnV3BFUmVRaWxSTW5zRW9rdlo0LWdIdC1WeUNVN1daZDRWcnJEaGM?oc=5",
+          "published": "2026-11-29T06:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "12개월 최고 연 6.00%…BNK저축은행 'BNK동행적금'[이주의 저축은행 적금금리-11월 5주]",
+      "category": "bank",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 10,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치",
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fntimes",
+          "source": "한국금융신문",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "12개월 최고 연 7.00%…경남은행 '오면우대! 하면우대! 정기적금' [이주의 은행 적금금리-11월 5주]",
+          "summary": "12개월 최고 연 7.00%…경남은행 '오면우대! 하면우대! 정기적금' [이주의 은행 적금금리-11월 5주] 한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ESElFRnhxRzBEeEktSWtCWHNBMGVLc0RWYy1PVGx6LWlkRWFzelVBQWNtX3VPQkZ5ZVBfSEFXd0tXNjNrVk5WSV9GbV8zc0F4SWJKX3F6cnpzaHF0Z01hLVlJajNXV0lPcENMRTJ6ZHZNSkRWamRhanVNcW0?oc=5",
+          "published": "2026-11-29T07:10:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fntimes",
+          "source": "한국금융신문",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "12개월 최고 연 6.00%…BNK저축은행 'BNK동행적금'[이주의 저축은행 적금금리-11월 5주]",
+          "summary": "12개월 최고 연 6.00%…BNK저축은행 'BNK동행적금'[이주의 저축은행 적금금리-11월 5주] 한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNRjVhcnNrZXdKT0taMWs3TUZ3cVNkOVZROHl5VEswd0tMaDd0b1Q1MVZpY1FieEZUWDhJblVBR0s5RUFzNExfdjhKeUFBTXJHSWN1elk1c2l6TENzT25HT0duMW5nYzNCM2IwTkx6Q2xSWC1HSE1xblZjTQ?oc=5",
+          "published": "2026-11-29T06:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "24개월 최고 연 5.80%…엠에스저축은행 '아이사랑 정기적금'[이주의 저축은행 적금금리-11월 5주]",
+      "category": "bank",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 10,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치",
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fntimes",
+          "source": "한국금융신문",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "24개월 최고 연 5.80%…엠에스저축은행 '아이사랑 정기적금'[이주의 저축은행 적금금리-11월 5주]",
+          "summary": "24개월 최고 연 5.80%…엠에스저축은행 '아이사랑 정기적금'[이주의 저축은행 적금금리-11월 5주] 한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EeE92eTZxRjZoMnJaVHVYU3c5RWd3V1BWWUV6dFFEakhfSUZPNi1nU3JXdWhJQzIta0dBSk5URXc3QVFYVk05VEROd3hLRy15X2o4UUt4Y3RSTkdqY1JBS282M25BWVF0RUhoYndQcTgzR1M4Q1FKVTI2Z0U?oc=5",
+          "published": "2026-11-29T06:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "韓총리, 삼전·하이닉스에 \"채용 많이 해달라\"…청년간담회도",
+      "category": "youth",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 10,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "韓총리, 삼전·하이닉스에 \"채용 많이 해달라\"…청년간담회도",
+          "summary": "(서울=연합뉴스) 황윤기 기자 = 한성숙 국무총리는 28일 청년들의 취업 현실을 점검하고 삼성전자·SK하이닉스 등 대기업 관계자들에게 채용을 늘...",
+          "link": "https://www.yna.co.kr/view/AKR20261128043500001",
+          "published": "2026-11-28T17:37:33+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "韓총리, 삼전·하이닉스에 \"채용 많이 해달라\"…청년간담회도",
+          "summary": "韓총리, 삼전·하이닉스에 \"채용 많이 해달라\"…청년간담회도 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIcDR3aVFRbGhITUFJQ242UUMtRGxkYTNJd2FsZjVtYmpkNGJqVEdFSE1VZ0pzNHFOTUtBamZnWnhMTDB0NDcwY2VpR3ZZUmZLc2pyVVk0S2txNkdpZDRNU9IBYEFVX3lxTFBIcDR3aVFRbGhITUFJQ242UUMtRGxkYTNJd2FsZjVtYmpkNGJqVEdFSE1VZ0pzNHFOTUtBamZnWnhMTDB0NDcwY2VpR3ZZUmZLc2pyVVk0S2txNkdpZDRNUw?oc=5",
+          "published": "2026-11-28T17:37:33+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "美 유나이티드피델리티은행 파산…퍼스트시티즌스가 예금·자산 인수",
+      "category": "bank",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 12,
+        "신선도": 7,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "美 유나이티드피델리티은행 파산…퍼스트시티즌스가 예금·자산 인수",
+          "summary": "美 유나이티드피델리티은행 파산…퍼스트시티즌스가 예금·자산 인수 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01SUZkS1Nmb09MVnJSUWEySlZLLXBuUTFSLUtzUFdOTHRYV3pMNUhwOXhna21RRlUyVnFtbzk0Z2tsUFlnNWgyanBFNGl4V0xxQmFyc01xRERDc1kxQWdpbDk3c0hVNUdKV2xCSWl6dE4?oc=5",
+          "published": "2026-11-29T02:04:56+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "한은과 연준의 위험한 스탠스 시장 붕괴도 감수하고 있나",
+      "category": "rate",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "한은과 연준의 위험한 스탠스 시장 붕괴도 감수하고 있나",
+          "summary": "한은과 연준의 위험한 스탠스 시장 붕괴도 감수하고 있나 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56V2IySm14OEMzSXA2SHlMN0JOX0hEYnhHTXNfTEU1aWI5M2daZmREUDZSOWg2YTk2TnRmcE5vTmRhTmdST0lKTGEzLWUxNzlkclpiaVpHa0ZHN0I1X0twT0ZMWjJKa2tScmV5V2ZUVDZlc2pG0gF0QVVfeXFMTnpXYjJKbXg4QzNJcDZIeUw3Qk5fSERieEdNc19MRTVpYjkzZ1pmZERQNlI5aDZhOTZOdGZwTm9OZGFOZ1JPSUpMYTMtZTE3OWRyWmJpWkdrRkc3QjVfS3BPRkxaMkpra1JyZXlXZlRUNmVzakY?oc=5",
+          "published": "2026-11-29T08:45:34+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "\"대중교통·면세 혜택 편리하게\"…신세계면세점, 외국인 교통카드 출시 - 머니투데이",
+      "category": "market",
+      "score": 35,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "\"대중교통·면세 혜택 편리하게\"…신세계면세점, 외국인 교통카드 출시 - 머니투데이",
+          "summary": "\"대중교통·면세 혜택 편리하게\"…신세계면세점, 외국인 교통카드 출시 - 머니투데이 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PMEJYejRYZXk0MFFPUkxXT2lOcFNRZEMwWjR2eVM3alFzbmpVTTFWRXhVM21pTk83MDk4dVdkcUlORk53Vk54N0VHY2ZIeFhSTDhuc002LV9nblVhQ0tlNE5nbm1tRDB1OWfSAW9BVV95cUxQRGU1TE55ZU5MTnIxaFd5cEpvZXlTSkpSR01VWENoVXJVVG9sV3VFVGFacVl3STFXZHlSMUozaEZYcHpqeHlyQWFsLWQ4cjFvT25rOHIxc2ExRkZ4YXl0Qi1SdmNWajB0cjBsUEJXd2s?oc=5",
+          "published": "2026-11-29T09:46:43+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "신세계면세점, 외국인 관광객용 티머니 카드 출시… 교통·쇼핑 혜택 결합",
+          "summary": "신세계면세점, 외국인 관광객용 티머니 카드 출시… 교통·쇼핑 혜택 결합 Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbkdHV3hHSnRRbUFPemo5TmtDTmpycmpBaExxX2doZ2FHVWs2QTk1RTY2UzNuXzRUY3JzVzg4Y3VRLS15UFhrN2NWMmhJQnFUNllPbjQwMTdwbUE3SU5YT2puZU1fYnhhU2VvUnl6VjhMUllwdWNBUkVhT0t1UkxIRS1TeDJRU1Q1M0o2ZlNzYW5qSFZFRmEwRmFENUlOZ9IBngFBVV95cUxQbkdHV3hHSnRRbUFPemo5TmtDTmpycmpBaExxX2doZ2FHVWs2QTk1RTY2UzNuXzRUY3JzVzg4Y3VRLS15UFhrN2NWMmhJQnFUNllPbjQwMTdwbUE3SU5YT2puZU1fYnhhU2VvUnl6VjhMUllwdWNBUkVhT0t1UkxIRS1TeDJRU1Q1M0o2ZlNzYW5qSFZFRmEwRmFENUlOZw?oc=5",
+          "published": "2026-11-29T09:27:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "신세계면세점, 외국인 관광객용 티머니 카드 출시… 교통·쇼핑 혜택 결합",
+          "summary": "신세계면세점, 외국인 관광객용 티머니 카드 출시… 교통·쇼핑 혜택 결합 Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORDZ4eE9pcWpKUURJbXViMl9rd3dIZUc5ME8tdmVRNHo4T2pqNzVkNDFFQ3p5RlN3eEY2WElsTDFRaUdnVDBNS1pDWnNmWmtfTzBxdHBBb2hZY3pqM1dHMGNsbXROZ0xvUzl0QTZKWW5jSm96VjJBak5ONjZqTUd2VER4NXBpSmVqNEHSAZ4BQVVfeXFMUG5HR1d4R0p0UW1BT3pqOU5rQ05qcnJqQWhMcV9naGdhR1VrNkE5NUU2NlMzbl80VGNyc1c4OGN1US0teVBYazdjVjJoSUJxVDZZT240MDE3cG1BN0lOWE9qbmVNX2J4YVNlb1J5elY4TFJZcHVjQVJFYU9LdVJMSEUtU3gyUVNUNTNKNmZTc2FuakhWRUZhMEZhRDVJTmc?oc=5",
+          "published": "2026-11-29T09:27:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "28억 아파트 사는데 월수입 120만원…71세 가장의 은퇴 잔혹사 - 머니투데이",
+      "category": "estate",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "28억 아파트 사는데 월수입 120만원…71세 가장의 은퇴 잔혹사 - 머니투데이",
+          "summary": "28억 아파트 사는데 월수입 120만원…71세 가장의 은퇴 잔혹사 - 머니투데이 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MNHdyUjZNX3kyV0NzeTVzbjE4T3k1MlJHUDVJTkdpbnpjbzhoNnlqeTlTX1lxMUtWMEk0UEFGWlJZWGNDbTN0MFByQzRCRzJON0xyV1BoeGtHYzFVVGZSc1hNaTgxSTNwaDNF0gFwQVVfeXFMUHZOVmlKVU96TXI0SFV2b2p2c1hKSVBqRWFmLUwwcl9DZ2RxODF2aDlzckhiN3VSZFBlc0FOOW8yWUZILUhwVlpiWDI3UlJsYk1odi1kemZUUFhwMXlueGYwNkNCY0tuNFVoZm52RzkzdQ?oc=5",
+          "published": "2026-11-29T08:14:38+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "치매인구 100만명 시대…NH농협금융 '안심돌봄', 포용금융 지평 확장 - 머니투데이",
+      "category": "bank",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "치매인구 100만명 시대…NH농협금융 '안심돌봄', 포용금융 지평 확장 - 머니투데이",
+          "summary": "치매인구 100만명 시대…NH농협금융 '안심돌봄', 포용금융 지평 확장 - 머니투데이 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HTElOZEE5NDVxbVpQTUw4UFFMc3Jwakg0NUEtcXhNYXMxZVY1anNQcmZoeW51eUF2WDZQQ0wtV0pob0M3OVg4UTlqRmtQbjA5MWE5OTB5WHV5OHl3MTBtcDZ5NUQxZXBHVllB0gFwQVVfeXFMTWszU2c5X2tNSDhPLTlob1RuWmIwTHhrMWk2S3BQOHVGQnltMGtDdHNoczMzVjFmbkg2MXZiQ25aVThJMGhOb3hiVk5XSjBZaDhmV2dsYWttWFhsdUUyX0RZTmI3UDhGLW4tSFY1ckNSOA?oc=5",
+          "published": "2026-11-29T09:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "천장서 침대가 내려온다?…'버튼 하나'로 놀라운 변신",
+      "category": "estate",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sbs",
+          "source": "SBS",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "천장서 침대가 내려온다?…'버튼 하나'로 놀라운 변신",
+          "summary": "집값이 오르면서 더 넓은 집으로 이사 가기가 갈수록 어려워지자, 작은 집이라도 극한까지 활용하자는 기술이 개발되고 있습니다.천장에서 침대가 내려…",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868017&plink=RSSLINK&cooper=RSSREADER",
+          "published": "2026-11-29T10:21:00+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "‘4억 주담대 월 196만→218만원…이젠 200만원도 모자라’ 고정형 금리 10개월새 0.91%p↑[머니뭐니]",
+      "category": "rate",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 6,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "‘4억 주담대 월 196만→218만원…이젠 200만원도 모자라’ 고정형 금리 10개월새 0.91%p↑[머니뭐니]",
+          "summary": "‘4억 주담대 월 196만→218만원…이젠 200만원도 모자라’ 고정형 금리 10개월새 0.91%p↑[머니뭐니] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00ZGRXbjcwY3gtdW55dVJiTFdzaWZvOVR1R3A1V0ZpUE8wazB0MUkxRWNjOTN5UzJtZHNjb1ZmUnIzdG1tNGozdy1TRURMVWF1cEczY3BR?oc=5",
+          "published": "2026-11-29T09:40:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“대부업체 일탈 더는 안 돼”…금감원, 지자체 등록 6661곳 직접 살핀다",
+      "category": "rate",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“대부업체 일탈 더는 안 돼”…금감원, 지자체 등록 6661곳 직접 살핀다",
+          "summary": "여당, 대부업법 개정안 논의 검사 범위·인력 확충은 과제지방자치단체 등록 대부업체의 일탈 사례가 계속 나오면서, 금융당국의 감독권 안에 두도록 하는 법 개정이 추진되고 있다. 금융..",
+          "link": "https://www.mk.co.kr/news/economy/12220817",
+          "published": "2026-11-29T08:52:24+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“대부업체 일탈 더는 안 돼”…금감원, 지자체 등록 6661곳 직접 살핀다",
+          "summary": "“대부업체 일탈 더는 안 돼”…금감원, 지자체 등록 6661곳 직접 살핀다 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSVXBKeFpfdHRIcm4wVEJkZzNfdk5md0JGdTNuZ0xoYVhTWUxwdGwtX2hZYWRGNGh3aS1uQ1BFVjhZUWxWMW1NX0hMS0Z4YWtWZWc?oc=5",
+          "published": "2026-11-29T08:52:24+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“잔소리 3만번쯤 했더니 밥값 하네요”...신입 행원처럼 혼났다는 카뱅 AI",
+      "category": "youth",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 4,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“잔소리 3만번쯤 했더니 밥값 하네요”...신입 행원처럼 혼났다는 카뱅 AI",
+          "summary": "황현천 카카오뱅크 AI서비스개발팀장 AX공로로 ‘금융의 날’ 표창 카카오뱅크 AI모임통장 비서 대화 맥락 사람처럼 파악하게 행원 가르치듯 일일이 교육“고객 접점에 있는 행원을 키..",
+          "link": "https://www.mk.co.kr/news/society/12220805",
+          "published": "2026-11-29T06:05:47+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“잔소리 3만번쯤 했더니 밥값 하네요”...신입 행원처럼 혼났다는 카뱅 AI",
+          "summary": "“잔소리 3만번쯤 했더니 밥값 하네요”...신입 행원처럼 혼났다는 카뱅 AI 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VY05MandOWWQyQlp2UTVHaWYza3JqbnFVWFhtQ0UySHNwSWdIeno5cklCRUV0WkNfWEp6Q2p2Zy1lekllU1VMblA5MkNxVzdmT3VuYg?oc=5",
+          "published": "2026-11-29T06:05:47+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "문화강국네트워크, '2027 서울 세계청년대회' 성공 위해 힘 보탠다",
+      "category": "youth",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "문화강국네트워크, '2027 서울 세계청년대회' 성공 위해 힘 보탠다",
+          "summary": "문화강국네트워크, '2027 서울 세계청년대회' 성공 위해 힘 보탠다 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUmF4ZTBTSXhEM3BuNkJwY0R5aVhCVEdlczd2QzFLVlQ3ME4zalZDNFJrc0h3ckhoNHY2dFhoRUlqaVNkWnplYkFxNTZneUo5UU9VWjBDZ0k4MHVnNm5oVGF2aS1pTWJNTUo1ZFZQd3o5TW82WFVhZHY4TzhQVDVtbg?oc=5",
+          "published": "2026-11-29T05:30:02+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "법정 시한 D-3…민주당, 1일 의원총회 열고 내년도 예산안 보고",
+      "category": "rate",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "법정 시한 D-3…민주당, 1일 의원총회 열고 내년도 예산안 보고",
+          "summary": "법정 시한 D-3…민주당, 1일 의원총회 열고 내년도 예산안 보고 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGNCck9rN1ZKb2dsTmR1TExPRHNMb3ZweGpNc3Bwa1lxSXZwODBoVDRIVnE1eG1MVGpwSTU0YTRLNU4tNDJYTEFLWVdJTy1JcGNjNlZTLWhjMGZaUnk0bXJ4Q3ZLckladjU5Z1haNmRQejZkM2pwXzh5MjJRZG9nMQ?oc=5",
+          "published": "2026-11-29T10:19:27+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "AI가 암호 난제 풀고도 숨기고 있나…\"수개월 내 은행·정부 보안 위협\"",
+      "category": "bank",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 7,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "AI가 암호 난제 풀고도 숨기고 있나…\"수개월 내 은행·정부 보안 위협\"",
+          "summary": "AI가 암호 난제 풀고도 숨기고 있나…\"수개월 내 은행·정부 보안 위협\" 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90WU9YMjJpeUNDQjljUE1oVmR5TF9TSG5Sc0hNV01QTWpaZVhXblYzWWRmU09rRGM2RlNLM01pWlBIc1FRcElycUwxUWNsajBzU185T2NPbzN1Y2lXb0ZQS9IBeEFVX3lxTE9sQUliRmdZS3hIelRUelJCVXFLNnhvUTRRTnVBcTVzMXZHT0UxeUZWX2JoTW05UEthSlY0OFZDUTY0aklXeVdIdVczLVpISkhCU3RtSTZMdjdjMmFVYi1Hc1pBVk40OVQ5dmNLN2xZZjdCeC1oSVpRcQ?oc=5",
+          "published": "2026-11-28T15:00:42+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "국립대 청년인턴, 단순 보조 넘어 취업 디딤돌로",
+      "category": "youth",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "국립대 청년인턴, 단순 보조 넘어 취업 디딤돌로",
+          "summary": "국립대 청년인턴, 단순 보조 넘어 취업 디딤돌로 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zR1FINlllb1hqU25oQ2VSendiRGRCeE9xa0g0TXMtTXZTMTc0TmIwYXBoTDBTNFRxbGJzdWNzTEd2NjhjY1Q1UUJJcENGeTMyRnJvRG1sb3VRZw?oc=5",
+          "published": "2026-11-29T09:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "\"2달 만에 11억 날아갔다\"…90% 폭락에 '전세→월세' 간다는 서학개미 고백글",
+      "category": "estate",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "\"2달 만에 11억 날아갔다\"…90% 폭락에 '전세→월세' 간다는 서학개미 고백글",
+          "summary": "\"2달 만에 11억 날아갔다\"…90% 폭락에 '전세→월세' 간다는 서학개미 고백글 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTZkxPQ3o2ZVl1LXZVVDB5WEE4OFRwTkwwZ2tmeGJQUi1QdDdORmxydnlUb3FnMWN5MFRReklQSzJ0dVBLZmZqN2dUajJkZlpTTGxBVnZSZlhMdw?oc=5",
+          "published": "2026-11-28T15:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "집값 꺾여도 \"그래도 강남이죠\"…11일만에 1.2억 '쑥' 신고가 찍는 이유 - 머니투데이",
+      "category": "estate",
+      "score": 33,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 10,
+        "신선도": 7,
+        "기사 품질": 6,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "집값 꺾여도 \"그래도 강남이죠\"…11일만에 1.2억 '쑥' 신고가 찍는 이유 - 머니투데이",
+          "summary": "집값 꺾여도 \"그래도 강남이죠\"…11일만에 1.2억 '쑥' 신고가 찍는 이유 - 머니투데이 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mUkFmTE93bFpqb0tQYi1ZcF9PUVE1a0xhOE5ydTJ4WV9NdEltdmItMGxCOXg0Um1zYUtQenJUbW9zeXk0ZHhwc3pCeVdKQzJFUFRldF9xWC04LXlOREF4VGk4XzE5Z193cEHSAW9BVV95cUxQeGltckZ2dTZ4RGxPcVJzQXJDTkRQZThqSHdBOUE5V190V2RfTTl6TUhKMDlVX2U5NVB6SE5MWW1sRFE0U0JPNXdLckhEM3h5OGptdWxhdmI2UW5HWlJNN3ltV1BOVjJLRlVnTm96Wnc?oc=5",
+          "published": "2026-11-29T04:30:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "미중 'AI 전쟁'…동남아가 격전지 된 이유는?",
+      "category": "rate",
+      "score": 33,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 4,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sbs",
+          "source": "SBS",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "미중 'AI 전쟁'…동남아가 격전지 된 이유는?",
+          "summary": "젠슨 황 사태 이후로, 중국이 몰래 AI를 개발해 왔던 구멍들이 하나둘 막히고 있습니다.특히 동남아시아 데이터센터들이 주요 규제 대상이 되고 있…",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868013&plink=RSSLINK&cooper=RSSREADER",
+          "published": "2026-11-29T07:32:00+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "보유세만 연 7600만원인데 4개월 새 27억 뛴 '그사세' 아파트 - 머니투데이",
+      "category": "estate",
+      "score": 32,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 7,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "보유세만 연 7600만원인데 4개월 새 27억 뛴 '그사세' 아파트 - 머니투데이",
+          "summary": "보유세만 연 7600만원인데 4개월 새 27억 뛴 '그사세' 아파트 - 머니투데이 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zRXozaHJQZ2ZhUHdDOG5ydk5OR29KcjNhYi12WjVEdFJYZHZDcTdMSW0zb2xMbG5LdGRGZ0tIRXJhdVNNTWo4VmlpQXNQQVdidnZWY3hodkVWZHRGMFdNclh0WU4xZzg2NEHSAW9BVV95cUxPZHd6RElIcThCdUtQOF9fMzFKRHdKb1pmUHF1UDNuRFc1M1BBdzZWLWtTOG1teEF4VmxXZ0ZCVEJvamlKLXB2UmlyYmYxYU1Zd1ZJV1IyV3NnWDliNTFVVWdCMmszcjVJb1NSQkpGejQ?oc=5",
+          "published": "2026-11-29T04:45:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "비트코인, 6만달러 회복했지만…\"추가 하락 가능성\" 경고",
+      "category": "market",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "hankyung",
+          "source": "한국경제",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "비트코인, 6만달러 회복했지만…\"추가 하락 가능성\" 경고",
+          "summary": "",
+          "link": "https://www.hankyung.com/article/202611274488i",
+          "published": "2026-11-29T09:00:17+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "\"부동산 팔아 선박 산다\"...약세장 속 급등한 해운주",
+      "category": "estate",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "hankyung",
+          "source": "한국경제",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "\"부동산 팔아 선박 산다\"...약세장 속 급등한 해운주",
+          "summary": "",
+          "link": "https://www.hankyung.com/article/202611296530i",
+          "published": "2026-11-29T09:10:59+09:00",
+          "feed": "증권"
+        }
+      ]
+    },
+    {
+      "title": "예고된 '주가누르기 방지법안'…타깃될 종목 골라보니",
+      "category": "market",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "hankyung",
+          "source": "한국경제",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "예고된 '주가누르기 방지법안'…타깃될 종목 골라보니",
+          "summary": "",
+          "link": "https://www.hankyung.com/article/202611275103i",
+          "published": "2026-11-29T07:20:03+09:00",
+          "feed": "증권"
+        }
+      ]
+    },
+    {
+      "title": "코스피 5000선 뚫을까…증안펀드·젠슨 황에 쏠린 눈[다음주 주요변수 미리보기]",
+      "category": "market",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "hankyung",
+          "source": "한국경제",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "코스피 5000선 뚫을까…증안펀드·젠슨 황에 쏠린 눈[다음주 주요변수 미리보기]",
+          "summary": "",
+          "link": "https://www.hankyung.com/article/202611275312i",
+          "published": "2026-11-28T12:00:04+09:00",
+          "feed": "증권"
+        }
+      ]
+    },
+    {
+      "title": "금리부담에도 다시 후순위채 찍는 보험사…연말 자본확충 잰걸음",
+      "category": "rate",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "금리부담에도 다시 후순위채 찍는 보험사…연말 자본확충 잰걸음",
+          "summary": "(서울=연합뉴스) 정회인 기자 = 올해 들어 후순위채 발행을 크게 줄였던 보험사들이 하반기 들어 다시 자본확충에 나서고 있다.",
+          "link": "https://www.yna.co.kr/view/AKR20261128031000008",
+          "published": "2026-11-29T06:25:00+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "증안펀드 가동 논의에 채권시장도 촉각…추가 출자 규모가 변수",
+      "category": "market",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "증안펀드 가동 논의에 채권시장도 촉각…추가 출자 규모가 변수",
+          "summary": "(서울=연합뉴스) 강수지 기자 = 증권시장안정펀드(증안펀드) 가동 및 확대 논의에 채권시장도 촉각을 곤두세우고 있다. 펀드에 참여한 금융회사가 ...",
+          "link": "https://www.yna.co.kr/view/AKR20261128018400008",
+          "published": "2026-11-29T06:20:01+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "종부세 급등에 당혹스런 집주인들…전월세에 영향 미치나",
+      "category": "estate",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "종부세 급등에 당혹스런 집주인들…전월세에 영향 미치나",
+          "summary": "(서울=연합뉴스) 오예진 기자 = 올해 공동주택 공시가격 상승으로 종부세 고지서를 받아 든 집주인들이 급증하면서 시장 곳곳에서 당혹감이 터져 나...",
+          "link": "https://www.yna.co.kr/view/AKR20261128032500003",
+          "published": "2026-11-29T06:13:07+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "종부세 급등에 당혹스런 집주인들…전월세에 영향 미치나",
+          "summary": "종부세 급등에 당혹스런 집주인들…전월세에 영향 미치나 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByaXV0THZRdDlqMTBTSDdZaUhvTW9GUFVibkRlZjRQYUgxbzR5SjYwUzlBelFLWUpIUWhTdHNsT285MWpUNlphZnhSZnNidWZEN0dCaERCY0ppSnoxZWRQZdIBYEFVX3lxTFByaXV0THZRdDlqMTBTSDdZaUhvTW9GUFVibkRlZjRQYUgxbzR5SjYwUzlBelFLWUpIUWhTdHNsT285MWpUNlphZnhSZnNidWZEN0dCaERCY0ppSnoxZWRQZQ?oc=5",
+          "published": "2026-11-29T06:13:07+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "'100만원 이상' 황제주, 상반기 14개→4개…하이닉스도 위태",
+      "category": "market",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "'100만원 이상' 황제주, 상반기 14개→4개…하이닉스도 위태",
+          "summary": "(서울=연합뉴스) 김유아 기자 = 주당 가격 100만원 돌파하며 투자 열기를 입증하던 '황제주'가 하반기 증시 한파에 올 상반기 대비 3분의 1...",
+          "link": "https://www.yna.co.kr/view/AKR20261127168200008",
+          "published": "2026-11-29T06:10:01+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "통합돌봄 노인일자리 10명 중 8명 건강관리·식사지원 맡아",
+      "category": "youth",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "통합돌봄 노인일자리 10명 중 8명 건강관리·식사지원 맡아",
+          "summary": "(서울=연합뉴스) 고유선 기자 = 지역사회 통합돌봄과 연계된 노인일자리사업 참여자 10명 중 8명은 건강관리와 식사지원을 주된 업무로 맡고 있는...",
+          "link": "https://www.yna.co.kr/view/AKR20261127154400530",
+          "published": "2026-11-29T06:04:00+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대 |",
+      "category": "market",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대 |",
+          "summary": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대 | 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XQS0tRUk4T3kwX1N1M1p6YTBhWXRWaktKV3RXOWZyZXVJT1lrRFp1aXAzRF9aWVczWUgwMk9SZ1Q0UTdCbXBTVFlnTm1ublhUNEN3VlBQSm5kMGx6MUVtV1NJVzN1Vk1kc3dPdUQzd0ZZUVFf?oc=5",
+          "published": "2026-11-29T07:04:37+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "韓총리, 삼성·SK하이닉스에 \"내년 신입 더 뽑아달라\" |",
+      "category": "youth",
+      "score": 31,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "韓총리, 삼성·SK하이닉스에 \"내년 신입 더 뽑아달라\" |",
+          "summary": "韓총리, 삼성·SK하이닉스에 \"내년 신입 더 뽑아달라\" | 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52MUlxQWxGRElXV1l6NlBDWnNGRjBlM1p4SjlGcDM2LUhScTl0NXJFTXZuNEhZb0RNenZnZzZxRVA5cTRZUVg4alRyU2YwVmdSVU4yN21nMkNWX2VaREJudjRPQnBfN0pINGxBTVdPNThqcThN?oc=5",
+          "published": "2026-11-28T18:04:04+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "한성숙 총리, 삼전닉스에 “내년 신입사원 많이 뽑아달라”",
+          "summary": "한성숙 총리, 삼전닉스에 “내년 신입사원 많이 뽑아달라” 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jWWhhZWNiclZxSnV5b0VOU29VRG9ySjIwNWQ3Q1AxalZjTndhaXYxc1g2S2d0LVhKZUFhNldJT2ZKeEpjRTFPdnptSE9pOXRwRFU3ck9B?oc=5",
+          "published": "2026-11-28T17:51:25+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "李대통령 \"강원 천연물 혁신센터 예산 반영…R&D부터 사업화까지 지원\" |",
+      "category": "rate",
+      "score": 31,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "李대통령 \"강원 천연물 혁신센터 예산 반영…R&D부터 사업화까지 지원\" |",
+          "summary": "李대통령 \"강원 천연물 혁신센터 예산 반영…R&D부터 사업화까지 지원\" | 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fWFZ5UXdtdEZBeHR2eE1aYWpmTmdRcFN5ckVVUWxaenZNNUFOM1cwSTEyWUVoNWJLcnlkTXBraXRzVHM0cjZXX0JtOExhM01qdmxFVVVWczNBYXlTcHVOT3V6WHlhY2NFRE5OTDd3V0hNUnZq?oc=5",
+          "published": "2026-11-28T17:58:05+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "李대통령 \"강릉 천연물 산업화 지원센터 예산 반영\"",
+          "summary": "李대통령 \"강릉 천연물 산업화 지원센터 예산 반영\" 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DcnpsUFFtQzNPNWdTUm1jMTNnYVk0cm5Kd1VHNDV4NmFKRkNsLTRvT2JzWmdLUzBLNTlscmFDa3F3NlFuTDRNbFpFS2RzYXVYdmpNdmFLendGUQ?oc=5",
+          "published": "2026-11-28T17:56:07+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "한성숙 국무총리, 청년미래콘서트서 청년들과 기념촬영",
+      "category": "youth",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "한성숙 국무총리, 청년미래콘서트서 청년들과 기념촬영",
+          "summary": "한성숙 국무총리, 청년미래콘서트서 청년들과 기념촬영 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tQ2F3TVlmSjB6a0RtT3hqczF3OGhsSElLX292MS1pUVdPcUxQZXRVR0tsZUNVcnNZbnB4TDVKYl9wSlI0SXBZbkdWbVE0Vy1iMWEtN05FcGJFbUU?oc=5",
+          "published": "2026-11-28T15:49:44+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“눈물 머금고 예금 깼는데 괜히 머금었습니다”…이자 손해 줄이는 방법",
+      "category": "rate",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“눈물 머금고 예금 깼는데 괜히 머금었습니다”…이자 손해 줄이는 방법",
+          "summary": "필요한 금액만 제하는 예금 일부해지 서비스 잔액에 기존 금리 적용연 3%의 금리를 적용하는 1년 만기 정기예금에 5000만원을 넣어둔 A씨. 가입 6개월 만에 급하게 500만원이 ..",
+          "link": "https://www.mk.co.kr/news/economy/12220684",
+          "published": "2026-11-28T13:28:01+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“눈물 머금고 예금 깼는데 괜히 머금었습니다”…이자 손해 줄이는 방법",
+          "summary": "“눈물 머금고 예금 깼는데 괜히 머금었습니다”…이자 손해 줄이는 방법 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMdTI4Y3ZtLWFmM2lseXpWLXp5VnBzNkNHWmgzZDhjNmY3MUZ3WDJBeGpFcWMzenh1UGk2S05GVy1ySWtOcTVzYk1DV18yWnVjQ1hpTQ?oc=5",
+          "published": "2026-11-28T13:28:01+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의 Bull기둥]",
+      "category": "market",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의 Bull기둥]",
+          "summary": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의 Bull기둥] 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2UTJOUzVKRVU2NXFoT0dfdkwxc091bzhtaWJZZWF2dnZNNU42REowU01mYlNIX0h4UUIta0dsZjNVNFJCWEVhSGx1T2FpclhvQkE?oc=5",
+          "published": "2026-11-28T18:51:42+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의 Bull기둥]",
+          "summary": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의 Bull기둥] 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKUXNfR0luRmJOd0ZLaW1qS0dUam8zbDFLcTY1LTlEYWs1aEc4Ml9sSWduLXlZaWlRcENneTNsVzI1LXA1M2g1ME1DLWZtSVBfNEE?oc=5",
+          "published": "2026-11-28T18:51:42+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“서울에 아직 6억 이하 아파트가 있다고?”…실수요자 몰린 이곳",
+      "category": "estate",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“서울에 아직 6억 이하 아파트가 있다고?”…실수요자 몰린 이곳",
+          "summary": "“서울에 아직 6억 이하 아파트가 있다고?”…실수요자 몰린 이곳 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WSTMxYjhxQmpnSHlnbFdFUjllN0tPRzVoS2p1ZTNaRFRkV05aWnRYaDVqeUlweXNhWTFfNEVjOGl4czdvVklSTV9aWGNUQkJTNzkzeGF2NHdJVXdIUWhMYkdBMGFwcnZKNlVMMExwYnJrQQ?oc=5",
+          "published": "2026-11-28T20:35:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“서울에 아직 6억 이하 아파트가 있다고?”…실수요자 몰린 이곳",
+          "summary": "“서울에 아직 6억 이하 아파트가 있다고?”…실수요자 몰린 이곳 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XcnBNaUlscExzYUpMYmcxYUNrQWNjRVNTZkN2enlkbVFsWEtBTVFuYW5xNUYzTjZ4aF9jUFBVUTdpa0ViQ3cwa1oxMXBfZlpZQ3pxbTlfa0o?oc=5",
+          "published": "2026-11-28T20:35:50+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "노라조 이혁, 말 좀 하려면 조빈이 대신 대답…“사람들이 외국인이라고 오해했다”",
+      "category": "market",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "노라조 이혁, 말 좀 하려면 조빈이 대신 대답…“사람들이 외국인이라고 오해했다”",
+          "summary": "노라조 이혁, 말 좀 하려면 조빈이 대신 대답…“사람들이 외국인이라고 오해했다” 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uVUNCaDN5STdCWnY1a1hKQmptcXJXSGNHbXFSR0NMMGdpMUgxeTNhLWl2d1NNRDFfYWpsOWxhakhmanNNOUFrak5CeENzdHlrVXVqMWJRdw?oc=5",
+          "published": "2026-11-29T09:02:20+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“고물가 난방비 폭탄 무섭다”…올 겨울 뜬다는 이녀석의 정체",
+      "category": "rate",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“고물가 난방비 폭탄 무섭다”…올 겨울 뜬다는 이녀석의 정체",
+          "summary": "“고물가 난방비 폭탄 무섭다”…올 겨울 뜬다는 이녀석의 정체 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WNVlJYUFqZ29oZ3lWY1M1cEZyUTFTMWZqZ3lRYWpxbjVuRWdjQXlrdkw4czNoV21mcmNydkdKcy03aXNLVGVjcmtGeVZQQVZQN1VsaUFB?oc=5",
+          "published": "2026-11-28T19:48:04+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“변동성 장세에 이자도 부담인데…누가 주식 사겠어요”…은행 예금 19조 늘어난 사이 빚투는 주춤[머니뭐니]",
+      "category": "bank",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 10,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치",
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "“변동성 장세에 이자도 부담인데…누가 주식 사겠어요”…은행 예금 19조 늘어난 사이 빚투는 주춤[머니뭐니]",
+          "summary": "“변동성 장세에 이자도 부담인데…누가 주식 사겠어요”…은행 예금 19조 늘어난 사이 빚투는 주춤[머니뭐니] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mMlBjWDV5SVczR1F4OXBQcGpmNS1HRHZmMlp2Q3BVb01ZaC1JM1doRUZkUGFrQ0prLXhvWkVjOFNpQS1leG1VeUloN3JtMzlZRjlkWEZn?oc=5",
+          "published": "2026-11-28T21:18:31+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“‘건설’ 하면 막노동만 떠올랐죠”…청년들 삼삼오오 모인 이곳, 어디길래",
+      "category": "youth",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“‘건설’ 하면 막노동만 떠올랐죠”…청년들 삼삼오오 모인 이곳, 어디길래",
+          "summary": "“‘건설’ 하면 막노동만 떠올랐죠”…청년들 삼삼오오 모인 이곳, 어디길래 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kVDM2ckVaaldKd1JmRWxJbWhxbHZmbDk5a1VKdWh1aU1Dc3U5dnpQbXFtTndfOVZjV0Zxd2hxa3FFcnlleFlwLTBQSGJUZy1WX2Ria0xLZ3h3NGN5dFcxVW1R?oc=5",
+          "published": "2026-11-28T20:53:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“‘건설’ 하면 막노동만 떠올랐죠”…청년들 삼삼오오 모인 이곳, 어디길래",
+          "summary": "“‘건설’ 하면 막노동만 떠올랐죠”…청년들 삼삼오오 모인 이곳, 어디길래 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83MU1UWWhPYk5ERjBlTXU2RVNkS3k0UXR6Tmt5Nk9ham1YY1ptMDYyLURYWE1Qc0k1RS1leFJIQmF1b3BzNk9ZU0JoSDM1ZFRid2pJTnlkR1U?oc=5",
+          "published": "2026-11-28T20:53:56+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "쌀 간편식부터 전통주까지…농협 ‘K-라이스페스타’ 개최",
+      "category": "bank",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "쌀 간편식부터 전통주까지…농협 ‘K-라이스페스타’ 개최",
+          "summary": "쌀 간편식부터 전통주까지…농협 ‘K-라이스페스타’ 개최 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVZuWjlmam9LMlQySHU5R2gwa0h3WEkyY254Nkp4SUpyTXNzbXA5WjdrRDNENTk1MEdWcC1xYmJUMklkVkRRQVprczVjbXZOdXhrT1RKOHBnWng3Zlh0LWR4dUpyeFo0cFR2ZHk2RDRMZ2F0YXRHLUpLdnBxUDRpbA?oc=5",
+          "published": "2026-11-29T08:52:29+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "1인당 200만원 육박…내년엔 비거주·고가주택 부담↑[날아든 종부세②]",
+      "category": "estate",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "1인당 200만원 육박…내년엔 비거주·고가주택 부담↑[날아든 종부세②]",
+          "summary": "1인당 200만원 육박…내년엔 비거주·고가주택 부담↑[날아든 종부세②] 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pTDB5bXNIaFpyNzUwbDVaNTloa3d3ZFZPdXJpM1FmYlJaM05CbWZuQW10WDNvSFk3OHdhTll4ZDJfRzFMZzUtVmlKbl8zMnNaYU5TR09uaE1PTW1POVRhTNIBeEFVX3lxTE1TcGVZWVp3TDVPaU5xTkR5S0RNOFhuWklfaS1pejNNLXE3RUdmc3l6YkRLdExfbnBTRFlpbUZYTURhY2RPa3BhbzRVSW5FcC0wS2w3Z1VDRk8zSjNqRWdWeGJlTWNPbjlQRThCck9WaUktRTQ5a3lIUA?oc=5",
+          "published": "2026-11-29T07:30:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "전남광주 서구서 화목보일러 화재…주택 전소",
+      "category": "estate",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "전남광주 서구서 화목보일러 화재…주택 전소",
+          "summary": "전남광주 서구서 화목보일러 화재…주택 전소 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95ei1tMkx3RHcxbHFqallCa1J0aEhRWFp3QU1FbW5CNm1iN0RKRFBYVTBsZ0ZEX1NiLXNWbjlTN1drLUtnY0VHY2J4S0ZUT0RnLXhPRjZzVGRoNmluNmJGdtIBeEFVX3lxTE05dlY4cTBERGY0RDJQSGVOVDhlYmdtZEZsRW92SUNVazVXdW9ld2JfRlFONVVqTURzRTI0NlF3dEplNzdzZ3JqOW1HR0hKNlQ2NFZwNGVQNjBtUWJYNzlveFJNN3QwZ3dFVGxCREhLcEQ2RlltVXh3aw?oc=5",
+          "published": "2026-11-29T09:20:45+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "강릉 주택 창고서 불, 산림까지 번져…70대 여성 화상",
+      "category": "estate",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "강릉 주택 창고서 불, 산림까지 번져…70대 여성 화상",
+          "summary": "강릉 주택 창고서 불, 산림까지 번져…70대 여성 화상 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ocWFhVi0tUlJEOWxxNXFHVzUtbmsxVVp4RTRfNlZGZ1JsdGVFY0pRZG9IbXhSYzNISElkOF9nSU5tUmVHVHU2Y2ZRWjZLdGRvRmczNmtCQXowa05MZUh2d9IBeEFVX3lxTE42dGdvMzNQWXhyaUFmWDNGemU0bGRXdFJES1JCUVlKTUU2WHRUalZDem41NmYxUk5KUXhUeGxXdF9SXzhVdmdmQUVpTjUxV1ZQb1pUSHc1U1diV2RRc0dHbVc4c01VMU9BeGo0c1JRMFdnR1VtTnpvTw?oc=5",
+          "published": "2026-11-29T08:03:47+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "13억 넣고 20억 벌었다…'주식 사라' 유튜버 믿었으면 '서늘' [부동산 아토즈]",
+      "category": "estate",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "13억 넣고 20억 벌었다…'주식 사라' 유튜버 믿었으면 '서늘' [부동산 아토즈]",
+          "summary": "13억 넣고 20억 벌었다…'주식 사라' 유튜버 믿었으면 '서늘' [부동산 아토즈] 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRMmgwc1JGT0lKUzR2YUMyQXZPNzFkbnFLN3lsUlpUcFN0UFJ2aGRiN2N3T2tTVkstLWJNZ1dGdFBTdVZpM3hBbGhiRHlSY2l4Z0NWaW9kUEJfdw?oc=5",
+          "published": "2026-11-28T14:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "\"포용금융 표준 만들 것\"...NH농협금융, '안심돌봄' 모델 구체화",
+      "category": "bank",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "\"포용금융 표준 만들 것\"...NH농협금융, '안심돌봄' 모델 구체화",
+          "summary": "\"포용금융 표준 만들 것\"...NH농협금융, '안심돌봄' 모델 구체화 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ea05nYmExNHA3bWFKR2xwMlQteHgwLVhQREdBOThTS3BSV3NXX19hRW1iYkxHempBRUpKMTlpZGlaU3ZrZ2Z5dks0WjJTRk9ta04yUklXMElXUQ?oc=5",
+          "published": "2026-11-29T10:26:19+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "공모 철회·청약 미달에도… 이번 주 다비오·제논 등 10곳 수요예측",
+      "category": "estate",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "공모 철회·청약 미달에도… 이번 주 다비오·제논 등 10곳 수요예측",
+          "summary": "공모 철회·청약 미달에도… 이번 주 다비오·제논 등 10곳 수요예측 Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa3I3cGU2bEoyb1lKUjZKU2JveldEVl9Mb2ZSWW92bUNtaFh5a3ZuZGJ5V09zUnlFT3JrQ3hZcDM0M3I0X2RGWXRPcHNDUXFxUDBVODNIU1NWVGljRDJMWk8zWHlOVW0wZDl4NDY4aVdmRkxMZklreEpSUVZfZXJwbHpnNkZRcnfSAZsBQVVfeXFMTmJTTFJHQ0tjeXZ1aHVtRWtIN3hzQWdVZjAzbGlMZ1k2dlMtUVdZNWlra0hmSHhGa3owdTdZdHk5NkxEWlBxWWEySjFSc3NZWGI1YWt0YVZVaEhzVEc5STI2SlBRenpneFh5TnRxVlZ0dXRCdGJtVFdCV1d3UmFsNmgzYWVaZjU0TGxKZjhJQzgzYjhnV1hON2lZOEU?oc=5",
+          "published": "2026-11-29T09:22:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "‘10만 원 전세방’ 살던 강부자, 한강변 아파트 1호 계약자 “345만 원에 들어가”",
+      "category": "estate",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "‘10만 원 전세방’ 살던 강부자, 한강변 아파트 1호 계약자 “345만 원에 들어가”",
+          "summary": "‘10만 원 전세방’ 살던 강부자, 한강변 아파트 1호 계약자 “345만 원에 들어가” Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWnAwZWxDRkVGXzV4dzNZSXRXRG5FWFVWc21tVkF4ejVQRUhKdWZxQ0xiTE5NUGpseUFiT1ZkRVJRYUJ1alFIVmdHYXRzWGdBVFZnUy1Rbk9YRXhDRXVOYnFHdURNNmIxWGw0ZVJFRm5yT2xQM1BYdFVtZ19FQUw3dm95U0pYV29FMzF5NE5QYjB3dGPSAacBQVVfeXFMT19tNC05X0dUZlpkVGJlYk85akpmVEY3OGE2bnRablN6Vnhyc3NSQzU5RGNCNmNCMFR1eTlMemVmZ0lwWkJYNHJIY2d0bWJnX09oTjFjbEI5Z1ZYRWRhSldhWGRTVldNX2VxUUVSQlVNQzE1Y1RHRExLMk5MRXJGZ25qTTYxQmM3U1lGT0N1d0VHRklRMkdWaThDcXJxT29zaG1RRGU5Y0k?oc=5",
+          "published": "2026-11-28T22:29:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "영양군의회 제안 ‘고추 농산물가격안정제 품목 지정’ 건의안 전국 채택",
+      "category": "rate",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "영양군의회 제안 ‘고추 농산물가격안정제 품목 지정’ 건의안 전국 채택",
+          "summary": "영양군의회 제안 ‘고추 농산물가격안정제 품목 지정’ 건의안 전국 채택 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ENEJFeWZNVUFUbjlreEEzWEYxeG0xcDJ4Nk9rQVpSa1FjVy1YMWhKYjg1RzB0Q2pEcGdQWGFCRkNPV2xyb29CZk1FeF9xRFVmTXpjVG9B?oc=5",
+          "published": "2026-11-28T20:38:13+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "에틸렌 마진 450달러 넘어섰지만…석화 업계, 공급과잉에 ‘울상’ [비즈360]",
+      "category": "market",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "에틸렌 마진 450달러 넘어섰지만…석화 업계, 공급과잉에 ‘울상’ [비즈360]",
+          "summary": "에틸렌 마진 450달러 넘어섰지만…석화 업계, 공급과잉에 ‘울상’ [비즈360] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IR1U1ZWZfSjhTSzJsVllnZk9iWlpOZjVualliTlQ5QURxYUJQVUtQS2F6Q0VrTzFYUXJnUjc0bk5iODd6VGd6NnA4RXdNUW81MEhqb0VR?oc=5",
+          "published": "2026-11-29T07:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "‘고점 대비 반토막’ 코스피에 촛불 든 개미들…“공매도 금지해야”",
+      "category": "market",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "‘고점 대비 반토막’ 코스피에 촛불 든 개미들…“공매도 금지해야”",
+          "summary": "‘고점 대비 반토막’ 코스피에 촛불 든 개미들…“공매도 금지해야” 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83Nmp3QlBObW1NbEpwVU9QZzVDRDJ6bHNlVzdzMDNKTkRsZjE0cVhUVGJLOC1idUNqTmdScnF2c2F0V3U4bFVjVENmWmxpSXVQRktJRVJn?oc=5",
+          "published": "2026-11-28T20:01:26+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "런던에 우뚝 선 ‘기원증류소·예산사과와인’",
+      "category": "rate",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "kbanker",
+          "source": "대한금융신문",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "런던에 우뚝 선 ‘기원증류소·예산사과와인’",
+          "summary": "런던에 우뚝 선 ‘기원증류소·예산사과와인’ DFT 대한금융신문",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4ZHdlLWlIQUtURVBnc3dqUFlidUZiN3hnb1ZkY1Q2Z3V5WG5GOVNfaHhxU1FHeEI1NVpFX3UyZ0tsNmZsQVM4cGJoS19uSlhYcndhS29IeGkyNDRQaThUQlItMkItQlNZa2FVStIBcEFVX3lxTFByc1RzTHJJS3duck1CNERuODZQMWZKSFNzSEVfVkIxbHVuQm9jcnNfbGQtell4RUFveVMyeHBLTnVBdFlUVzFqNC1lYlF3QWk5RVBiYkRkYmxpbDU5NjJXM3JPU2hZQU0tUWNCZlZhMU8?oc=5",
+          "published": "2026-11-29T10:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "물가 얼마나 심각하길래 충격적 인도네시아 서민들 근황",
+      "category": "rate",
+      "score": 27,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": -10
+      },
+      "quality_reasons": [],
+      "flags": [
+        "낚시성 제목"
+      ],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "물가 얼마나 심각하길래 충격적 인도네시아 서민들 근황",
+          "summary": "물가 얼마나 심각하길래 충격적 인도네시아 서민들 근황 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMTFA0aXNDQTQyWURSNy12VWdhSjhEOTRzMm5CWm5OSjZMVlh2TWJ6a1JIMWNNa1Q3TDlpZmtZOUN3bEdSMm1GTTZoa1ZVZkR2NXdZQURUYkFOdXp6RWI1a250bWxkVzN4NW1DdUpobE1Hc2Uy0gF0QVVfeXFMUExMUDRpc0NBNDJZRFI3LXZVZ2FKOEQ5NHMybkJabk5KNkxWWHZNYnprUkgxY01rVDdMOWlma1k5Q3dsR1IybUZNNmhrVlVmRHY1d1lBRFRiQU51enpFYjVrbnRtbGRXM3g1bUN1SmhsTUdzZTI?oc=5",
+          "published": "2026-11-29T08:45:34+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "한국원자력환경공단, 경주시⋅위덕대와 청년창업 지원 협약 체결",
+      "category": "youth",
+      "score": 27,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "한국원자력환경공단, 경주시⋅위덕대와 청년창업 지원 협약 체결",
+          "summary": "한국원자력환경공단, 경주시⋅위덕대와 청년창업 지원 협약 체결 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZX0xxWGJSVW5za3ZMX1N6Z3RiTmFSUkpJbnRBaWNjdkQ3X1RuemFtaWl1RUJFVmZDNTVINm9kSmV4YTkySEpQRWJnNXVyWVpVWnRCUUJR?oc=5",
+          "published": "2026-11-28T18:52:15+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "경북도의회 예결특위, 2027년도 예산안 종합심사 돌입",
+      "category": "rate",
+      "score": 27,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "경북도의회 예결특위, 2027년도 예산안 종합심사 돌입",
+          "summary": "경북도의회 예결특위, 2027년도 예산안 종합심사 돌입 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SbG9VTGhJb2t1Q0pJTWVCSjA2bW85M0hvWW1Tajh2NUx5MTAtQ0E3WlphbzNsSTRqODhBV3JpQ2tQblRpUks2RGdZQ3dUSVhua3BGem1n?oc=5",
+          "published": "2026-11-28T20:20:39+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "포항시의회, 제336회 제2차 정례회 개회…내년도 예산안 심사 돌입",
+      "category": "rate",
+      "score": 27,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "포항시의회, 제336회 제2차 정례회 개회…내년도 예산안 심사 돌입",
+          "summary": "포항시의회, 제336회 제2차 정례회 개회…내년도 예산안 심사 돌입 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WeXlxdV9ZcnZvYUNvaTN0R21XU1FGNUViNHZDNEpWa1dZNXU5UFdtZFlnVkttbjN2aEFYTEQ2cnVaWUJqX0JXb2VaYUpEU1gxYmJBZXBn?oc=5",
+          "published": "2026-11-28T20:45:03+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "춘천시 골목상권 살리기 총력…야시장에 7만9천명 발길",
+      "category": "rate",
+      "score": 25,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "춘천시 골목상권 살리기 총력…야시장에 7만9천명 발길",
+          "summary": "(춘천=연합뉴스) 이상학 기자 = 강원 춘천시가 올해 전통시장과 골목상권 활성화를 위해 야시장 운영부터 소비 촉진, 규제 완화까지 다양한 민생경...",
+          "link": "https://www.yna.co.kr/view/AKR20261127141500062",
+          "published": "2026-11-28T11:10:00+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "대구시의회 예결특위, 대구시·교육청 정리추경 원안 가결",
+      "category": "rate",
+      "score": 25,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 7,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "대구시의회 예결특위, 대구시·교육청 정리추경 원안 가결",
+          "summary": "대구시의회 예결특위, 대구시·교육청 정리추경 원안 가결 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TbjktS0ZzXzJPUWlNTWV1VnR1Y1Z6N3RLTjU0bFRjaU9Ldmtod3BiTGpSbVJBZld2VW5TS2EtdUszcE96NGg5cnRxNFlldUROeWtKbzRR?oc=5",
+          "published": "2026-11-28T23:02:01+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“내부에서 다뤄야 할 문제” KB손해보험의 뭔가 찜찜한 외인 교체 [MK현장]",
+      "category": "bank",
+      "score": 24,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“내부에서 다뤄야 할 문제” KB손해보험의 뭔가 찜찜한 외인 교체 [MK현장]",
+          "summary": "“내부에서 다뤄야 할 문제” KB손해보험의 뭔가 찜찜한 외인 교체 [MK현장] 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xWFh0a2J2SE5lLUVsZk1ER3F2R1N0ZkRRNnhqZ0lqUzdKMDNSTHR5X2Mtb0JFXzZlQXc2NHpTWEFuaVNBTWhzMHQ4ZjJfTWZlbW04?oc=5",
+          "published": "2026-11-28T16:26:49+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "SSG 새 아시아쿼터 찾았다, ‘日 독립리그 MVP’ 이시와타 다이키 15만 달러 계약 [공식 발표]",
+      "category": "market",
+      "score": 24,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 0,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "SSG 새 아시아쿼터 찾았다, ‘日 독립리그 MVP’ 이시와타 다이키 15만 달러 계약 [공식 발표]",
+          "summary": "SSG 새 아시아쿼터 찾았다, ‘日 독립리그 MVP’ 이시와타 다이키 15만 달러 계약 [공식 발표] Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMGdaY1F5dWpXeDRDcm8yNVUwQ0l3SzVMcVpSRlVxcVEtY2JWRDh1TDE3RTFJRjY3VzdPb1c2UjhnT0xNY3NHUFQ3TmVJMFhKVVNRMW5VbnhqeUdrVm42RGQxVzdNdWRERFR2R2hGd2hhVHQxeU9nRklLNkxDVUFNdjY3WdIBlwFBVV95cUxNczdWSVZ1ZjFkdHRWbmdINTZNOWdnemNGOXRJbUhnOWJRZ1VJbThFZEE4VWttcmFIYmZWRG9oZlliR2xiQ0pVR2lnQU9ZRnNSUlZyOHYwLU5RQVI3ejBhd2dEanQtWEc3SmpQeUEyRHRVT2Y4Sm9XOWdudU1jVklCVjI2TXhFWnpwc3lqS2U1V01rRmc2TFI4?oc=5",
+          "published": "2026-11-29T10:01:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "광명 아파트 신축 현장서 60대 작업자 추락사",
+      "category": "estate",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "광명 아파트 신축 현장서 60대 작업자 추락사",
+          "summary": "광명 아파트 신축 현장서 60대 작업자 추락사 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YLXVjTlRnOElYYWZzX09GNjlwaGJsd1lmQ1MwYUtxWG1wSVBuV3JrSWtRRjcwZEpBemxDMDA3ZFNLLVRnTVNHUDVLOWZvajFhekt4TVBBeE0yTVB5TmpLZEVucXJKN0VhUjNyUXJZQkZocjkzRVl5TNIBeEFVX3lxTE1YLXVjTlRnOElYYWZzX09GNjlwaGJsd1lmQ1MwYUtxWG1wSVBuV3JrSWtRRjcwZEpBemxDMDA3ZFNLLVRnTVNHUDVLOWZvajFhekt4TVBBeE0yTVB5TmpLZEVucXJKN0VhUjNyUXJZQkZocjkzRVl5TA?oc=5",
+          "published": "2026-11-28T15:42:24+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "한 총리 \"일상에 맞지 않는 규제 과감히 고쳐나갈 것…개선과제 서둘러 추진\"",
+      "category": "rate",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "한 총리 \"일상에 맞지 않는 규제 과감히 고쳐나갈 것…개선과제 서둘러 추진\"",
+          "summary": "한 총리 \"일상에 맞지 않는 규제 과감히 고쳐나갈 것…개선과제 서둘러 추진\" 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GejVDcFFMM0VjSXNBVjZXT3dCV1k0YXA3ZzlTVkFSdlU2bktPQzVBU0pFd3JsRFdiSHRtdGVNajhMS3FrMDR5WlcwelFueFBTenlzM3RONjRUZjU1cEZNYWZhSWt4SFpLRjlIdXNYXzdRWGJpNlJ0VNIBeEFVX3lxTE5GejVDcFFMM0VjSXNBVjZXT3dCV1k0YXA3ZzlTVkFSdlU2bktPQzVBU0pFd3JsRFdiSHRtdGVNajhMS3FrMDR5WlcwelFueFBTenlzM3RONjRUZjU1cEZNYWZhSWt4SFpLRjlIdXNYXzdRWGJpNlJ0VA?oc=5",
+          "published": "2026-11-28T16:34:25+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "IR 늘리라지만…작은 코스닥 기업들의 속사정[여의도는 지금]",
+      "category": "market",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "IR 늘리라지만…작은 코스닥 기업들의 속사정[여의도는 지금]",
+          "summary": "IR 늘리라지만…작은 코스닥 기업들의 속사정[여의도는 지금] 부산파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DMFZORDlGS3BRbGtkNW9MTkVxb0hRV1NfbWE5Q3FXT2NkUmRCeHlabjhYUThzVm5La1RMVGg4ckxoV1JJTjVaY281bGV6d2pIeUlFQnBzUGh6VE5w?oc=5",
+          "published": "2026-11-28T13:00:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "IR 늘리라지만…작은 코스닥 기업들의 속사정[여의도는 지금]",
+          "summary": "IR 늘리라지만…작은 코스닥 기업들의 속사정[여의도는 지금] 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZRGVQY01qLVN6UndDNGtSSTRfWDh4amU5c1hIZVU4Q0EyaUlCS3licEFBSWk4bEhMRGsySUVsb3NQWkFGaFkxSGtsVW9JMEdmMTJJZjNJM3YwZw?oc=5",
+          "published": "2026-11-28T13:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“매물 1년새 3배 쌓였는데 전화 한통도 없어”…강남3구, ‘30억선’ 호가 깨지는 곳 속속 등장 [부동산360]",
+      "category": "estate",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 6,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "“매물 1년새 3배 쌓였는데 전화 한통도 없어”…강남3구, ‘30억선’ 호가 깨지는 곳 속속 등장 [부동산360]",
+          "summary": "“매물 1년새 3배 쌓였는데 전화 한통도 없어”…강남3구, ‘30억선’ 호가 깨지는 곳 속속 등장 [부동산360] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oVUdsY29CNDQ5M3FpYjRCZFhkYXg0ak9BNnp6MUJDRURMdmM2VV9qbXd0UjY1LUlWNng1VVQ0U2F5WFVjY3ZLVU0tNmZKa2FFc0FpZnBR?oc=5",
+          "published": "2026-11-28T13:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[사진]IBK기업은행 세터 오드리박, '선발 출격합니다'",
+      "category": "bank",
+      "score": 22,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": -8
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [
+        "포토·영상"
+      ],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "[사진]IBK기업은행 세터 오드리박, '선발 출격합니다'",
+          "summary": "[사진]IBK기업은행 세터 오드리박, '선발 출격합니다' Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDZuX3lTN2VCVUx2QzNTMy15YnJKWGQ4dVpjUjdzRG93QU92Zi0tc1VqOXNaUFZDaXpPdUJUaF9lLVVfaVB0VGxBM2p1eTZGS09sSDJRNmpTZTlyXy1wcUVQMEtZa3UzS2dDM0cxUE5qWWVVWE5NaVZYN2NGdldUYlRZdTNDNWQy0gGcAUFVX3lxTE0xMVVFZHg4dzZfV1V5TkNnRzhRUWVMSUEwNDZYbUViTDA3YzVEOG52cFVtZ1pUS2psVnpYbmx4THRseWxRakZCSUQ3dTlKRXB5WGIxMjF3c0FSeXNuTVB1Y3JNZkI3MEU1LW1LaVNDbEdQSzlUekgycDZiT285ZmFKNk5BOXZkSXRYcFVEWFZJdlA4OHNjb1FOZ1g1bw?oc=5",
+          "published": "2026-11-28T17:50:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "[사진]선발 출격한 세터 오드리박 향해 조언 전하는 IBK기업은행 마나베 마사요시 감독",
+          "summary": "[사진]선발 출격한 세터 오드리박 향해 조언 전하는 IBK기업은행 마나베 마사요시 감독 Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOam1xMGd0U1N3alVjRzJMZllEdDY5ZklNR2FGTXB5Z1hMUHloUUQyM29IaE9XNlU3cXA5NUJWcmYxM2NLdks1cVVKdi1PMjU1aUlvamhBSTVuN3Z0QnZ6MF82WFhjQXNxT2N2RWhJa1lsUXp4aTh4YXNWdWhFd2RYZE5BRUhUNEtL0gGcAUFVX3lxTE1sVG1VMFB5bzBNZlROcE1pZll4NTlYZ3BGdC1FT0tDSHJXMzNGWUVXcEVVeXVrNllEbFZYc2QtUVkxNDZMUVV5YTM0QzF6ODdQa28tNC1kcXFWdk51dG9saWkyQnZQMkFUZFppTk1MMFZNRHZBc25JSkxfS2YyRXdZYVBwdUh1QlFPeXVZZTdGclFOeFhHM1BMNWlMSg?oc=5",
+          "published": "2026-11-28T17:01:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[사진]IBK기업은행, '득점에 펄쩍펄쩍'",
+      "category": "bank",
+      "score": 22,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": -8
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [
+        "포토·영상"
+      ],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "[사진]IBK기업은행, '득점에 펄쩍펄쩍'",
+          "summary": "[사진]IBK기업은행, '득점에 펄쩍펄쩍' Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaHZuRmdqbDNQZHBoUndtekllOWZGUTRjZWNnTkVWX1ZHSmRLbVRyNGVmcjFTM1kyUWJFR0JsMGw4MEtCbG5BNklYYTd4S1lHRnVCNnRyN3lTeWJwaW9JazVEMVB3LV8tNE1yVlpPeW52N19RQWF5bUNtd0YtUTF6NVVSY3A3UFZN0gGcAUFVX3lxTE1faGFweFppeFQyVlRMX3Z6ejFKbW93Z0VQbUNRcFZMQXEySktxV0J2b29JU2ljMWk1SzNneHIxSmtuVGJSUzVuaDlzY2pKYmdkY0FCQmxHbWxZLV9mVndZdkxsN3ZSb0tJcWpaUXRRTWRGTzh6MnIzVDhPV2F6V0lzNTdpMGhvNHNFU0VwV0JIOGJoSm9Ea1J5SUxjWQ?oc=5",
+          "published": "2026-11-28T16:56:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[사진]IBK기업은행 미와, '빈틈 보인다'",
+      "category": "bank",
+      "score": 22,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": -8
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [
+        "포토·영상"
+      ],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "[사진]IBK기업은행 미와, '리시브 문제없지'",
+          "summary": "[사진]IBK기업은행 미와, '리시브 문제없지' Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTFd1Tl93NWc3NFVKamp1Zl9Nemt2dkd5WkRqSE1Mb0FLaVc1d25nYUU1dlBBdWxrSlByTkhiQ25fUTRSbXR6WTZOLXBFQVNYVXlIREhaelFlY01MQm96Q3h0YXdJYTVwbzFzNUFxV2ZyZ3Z2RnpQVTVXVTJaV3IwV0FEZ09vZ3N60gGcAUFVX3lxTFB3dzFjZnNMcUhWQ1RsaVMyUWtDSGUtcnQ5Q2lTNkFvMW9HenR4RUN6OXJkcTdPNUJZOE52ZDFBOS1Uai1MU2N3d1NJSmdscmx5M1JQdXRXc2FTaTlPSFp4czhpb1lwOS1MaGxJcmxGcGUzcnhpOFJMRHk5bllKeGtZaG5mSXQ5TmU5cXVtNVFuZ3U2dE1xSFpKZkRESg?oc=5",
+          "published": "2026-11-28T17:00:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "[사진]IBK기업은행 미와, '빈틈 보인다'",
+          "summary": "[사진]IBK기업은행 미와, '빈틈 보인다' Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnUyQkpSZ0ZDeWV3YU94Sm9RVThuM0c3Yk9SelRmZV8wMWRsUHpwLXRhX2Fwa3FMWHIzMjllMVY0M2R4bS1DSTVsT01hd2NHbDZmMkp6TUZnSEdfZ1pLVnF6d1dwX183WVRuOVNHMnVQUEctOHloNXN2U2VrSnozajIyaUFfd1JH0gGcAUFVX3lxTE1BUTVrdDQyOWdWdDZBakREWFdOeGRDRFp5VEoyT0RWUk1hT3d5TjJFUnRCb1pUdTlJNkwtbWtlbUFaNkhiaUtadV8tRXpPZVFodFI0U3c4UWtUSjhXRmpQczh2ZnpKWGkxZW9pOEZqNFhDTGx3UV9pUnh2bUJFQmJodm9kaUVDV2NHTHYtRzBtbk4tNzl3eElUdEhVVA?oc=5",
+          "published": "2026-11-28T17:01:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "블랙프라이데이 시작…위기의 美 증시 구원투수 될까 [디브리핑]",
+      "category": "market",
+      "score": 22,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "블랙프라이데이 시작…위기의 美 증시 구원투수 될까 [디브리핑]",
+          "summary": "블랙프라이데이 시작…위기의 美 증시 구원투수 될까 [디브리핑] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hNHdUd3ZsamFOOV9FTmpsUTVSU2tBYk5aSEVVVHBVQ3pkQ3pSYmFjRkp0RnR2WEI3VjRSQUdwY1BzdlBtRUdadk1hbnNISl9tZTV3WUR3?oc=5",
+          "published": "2026-11-28T19:00:02+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[동포의 창] 탈북 청년 석범진 감독 \"축구는 이념의 억압없는 광장\"",
+      "category": "youth",
+      "score": 16,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": -20
+      },
+      "quality_reasons": [],
+      "flags": [
+        "연예·스포츠"
+      ],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[동포의 창] 탈북 청년 석범진 감독 \"축구는 이념의 억압없는 광장\"",
+          "summary": "[동포의 창] 탈북 청년 석범진 감독 \"축구는 이념의 억압없는 광장\" 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBacjc1Q3R2VkhpN3RRMXM3V21GM0pzSmw1Z2VfdGMtaU5ObWYzeE5xZlNhSzdWUHFFYUhVa1ViaDRtWVo3Q0lRWExWdFdUYkkycXktemlGeTlkTjjSAWBBVV95cUxQc0Y1cDBYakJSdUI0Mnl1UHdwTVJiVF9sUkY4bXNLQVktS1lMMEFsMVc4eDBjSjJZVmVZZzVoU1M2R0pUbVNXSmlQM0JfbUdhc1RKcHNybUpwVzA2eU9lUGg?oc=5",
+          "published": "2026-11-29T10:17:20+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    }
+  ]
+}
