@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-06",
+  "one_liner": null,
+  "issues": [
+    {
+      "rank": 1,
+      "category": "은행",
+      "score": 60,
+      "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261205040600002",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "category": "증시·환율",
+      "score": 58,
+      "title": "주가 상승에 금융자산 10억 이상 부자 50만명 첫 돌파",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "한국경제",
+          "tier": "A",
+          "link": "https://www.hankyung.com/article/202612061869i",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261205045700002",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합인포맥스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HTXMxd2x2X3BZN1ltalNMbW9kRzRINVhkNUJ6d3ZiYWZKMkNUcUFrT3ZHcnV3Y1VtQTRqQkdfeWdXczFtUk5XMnMwQkNOb1l0QlNwMWlEdmZPR2FYeG5qQkJJSDBNT245MGNpVldQOGZieDlv?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://www.mk.co.kr/news/stock/12227014",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54QW5JUlZITjdzNFEyQ1pSc0FoQTVIcUhZMHlFWFY2aHN2Nzg2dDRzcjJRTEtqUlZkYW10SlBLYzJ5NE1GTlFMWnNmLU4zMEg2ZVE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1hzYUhPZ2xPdm9pYUxGeDhZbUtHcFRMUWt3enpGRElMTFhOX3oyQ0F2LWc0bDEyZU1VcHJMZ1hKbGVDeVl4aFNnaEVwOTd6LTZ1Y092UUFBRHRtX2lKb1JuMGJ3ZUR0NUh3QWZqMWxtN1VWWmVNaC1wU2pxOW1hZA?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40TlpJSUlKVEFwODUtODdreFV2WTh1TUNOclJjMkxoQ3pHWVJOX2E1VkkxcFRwcmlNeDNkNURrd0t1YTZNc0dZeGRWVjlUb1pwRmNFZGx3bTExZw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "조선비즈",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTlLTi02U2h6YmRadVFNeDNDVDg4bFFDRmNuUjdqT0tiYXBtUnlSWnd3ZEtYWkRoMjM4dkxVTGJNeUxhWU1RaXpBQUowM0NTRWtOMENFNTU3VVZibC1WT0xpaVJpQzd4Y25yMEJ0Q01Zem1kdXIzSkNWV1Z3RXRuODFzMGVNSnY50gGcAUFVX3lxTE5GWTFqRXg4RUF3TnowR25JS05VMmJkbU5XX3B5SFdFaGQtVDJMdV9XUUNJblNUeTZOMldGcFczVjNVNnhxdHRVUXB2TzlRVkZ3NDRtSUQyNU04NDd1RjhJcnAyX1pEdWN4WGg4Q1RVUlltUVozVXZxX0xjTzYwTkJEa0VaWEhwZEo5SVV3TS1Vbk9YTHNzbXJKNFltSQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "category": "금리·정책",
+      "score": 56,
+      "title": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261205042600002",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85R3FOZFZWY0tBdFlUckU0TkR3ZUtOLTdVMFRsaFNhODl1OU9KOWJ4RVpGclg0WXNZbkc5b2FuSks5cUFwa0M5aXljamVKVkRpeU12Qms2MDNHS1RYdnJpatIBYEFVX3lxTE85R3FOZFZWY0tBdFlUckU0TkR3ZUtOLTdVMFRsaFNhODl1OU9KOWJ4RVpGclg0WXNZbkc5b2FuSks5cUFwa0M5aXljamVKVkRpeU12Qms2MDNHS1RYdnJpag?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "category": "은행",
+      "score": 55,
+      "title": "5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261205043400002",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16bVQ0ZFFpZGhOcDdIbUdMNmNXcE5sS3NrZWFBZjRXcW5tMVRuSkNSZzdxRG8yU2hvT3Z6NXVVWkt3TmdXRXI0THNRbTgtaHhkeU9WMnpqYTBmZw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    }
+  ]
+}
