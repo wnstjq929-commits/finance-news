@@ -1,0 +1,692 @@
+{
+  "date": "2026-12-10",
+  "one_liner": null,
+  "issues": [
+    {
+      "rank": 1,
+      "category": "금리·정책",
+      "score": 73,
+      "title": "[제2026-34호] 기업저축 관점에서 본 최근 경상수지 흑자 평가",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "한국은행",
+          "tier": "S",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXBtNjZBV0t4a2dkLURvazZSNDNBWEJibDI5endUc2dPd3FfT3JRc2dpbnpBTWN0LW40QklfNkxGcVpaRURlMHZ4Uk5wT3JFVDlWTFlPZDlUZTFRNTVnWDVRVVR3MHd6TThWMU9EeVNZUTAwaUZ2ZE55d2p2cmZIMlZpWHhybEFRUld4eUJsT2gyeHRlRDQxQ3dSZEpheXRIZ3VuMWhKUHdKaWVkSmU2d2FBSVRJZEp0N2tUQjBwUm80RDdVOWg3enhjWFptdzhaMnlDRw?oc=5",
+          "reuse": "공공누리 유형 확인",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261210101700002",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합인포맥스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KOHdqbXFYR0NTeVNySEpEa3pGRkM5dWNINVJwTm9Pc0d6SXNKbVJhQUFyTVlXS0sxYW5samdJY3ZtV01JYi1EZnVTUzllMElmSVU4V29jeW1sTGtwX1l4SmNiQm1FVloxSms3ZUpHRE4tM3NW?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "category": "금리·정책",
+      "score": 73,
+      "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보)",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CSGJnTTM5STlacUdncXRRNTh1bjIxZmlSWjlDMDZCMTRPSEtacTBNQ1hsQi1LVnZiTllyOVEyZXBqX3lXVHlfVDJVeTI5UDZtT3RBR2hMM0loV3PSAWBBVV95cUxNTWpzUVE1SlhzZXU0aXRQOXNtU3hZTlN6WHRYaGtnaHFJcV9XSFJoN3liZXdUd1p0bGlMWjdLcThvc1BfaGZIb2VmWGJiMW1zVmw1U1g1VkVDUGRFOV9Ta0k?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합인포맥스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RzJHcUlERHdCNGd1RFQtZkJhdFVrV2FjWkphcVMxdTdWbkNNQlE1ZnBnUjZWU0paRHJBSDVndEg0X3dWS3l1amM5dVF1Zmp0M0k3cXJpSnNuRmhCWDBmV3FxaFNOa2JRRUg1Q1dLVHE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합인포맥스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyUEt6VU9sbzJHLTQ5ZXJmMnFsQ2hlY2gwQi1pcGREZl9OMXZqZFU4Nnp1UDY2RnhDUHA5NVRpX1phNDhzM3JMWVM0U19veXpCVFdvel94YjRiSkJmbWNCV1NubmF5MVBfQXR6Wml1QnhmaTBE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합인포맥스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKdk5fNEVjYlgtbWY2UUdTUVhHdHZCTG44RkM1TVNZNVQzWXlscEhnbXVWNGtjb1VDUGc0Q29GQVRVT1Z6amVheVYxZWFoU0RMYXNFaG9MSEEzbDJDbjNOM29XdkQ1SWc0UzhlV1dOZElQS2xF?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "서울경제",
+          "tier": "A",
+          "link": "https://www.sedaily.com/article/20124981",
+          "reuse": "비상업 한정 · AI 학습 금지 · 법적조치 경고 명시",
+          "restricted": true
+        },
+        {
+          "name": "서울경제",
+          "tier": "A",
+          "link": "https://www.sedaily.com/article/20124977",
+          "reuse": "비상업 한정 · AI 학습 금지 · 법적조치 경고 명시",
+          "restricted": true
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://www.mk.co.kr/news/economy/12230531",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://www.mk.co.kr/news/economy/12230461",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZWVdaZUlfMWhBbGltVE1tNk1weWcyVGUtai1SOEZVNDFNeHZXMTNESkl3MFkwN2p6alRqcDd2YXA2TlhhU3g5Y252TElpajZpRHc?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "머니투데이",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hTlFoVWh4c1kyeDR6Nk5tMDFsaXpMa05SZE9qcEExZUNIdkYtNG9lcUcwclBpTFFtUGt3Qm1SSFBYSEdheURQamVzUE02cHFyMHdidVdlWTBTNVJfVWJkbEUyV1hVYUdQ0gFuQVVfeXFMTWdremRsNzFVcWVudTNPeGxORkxiYUgyLUMySm9DczZ0LW5GanNOcDY2d3phOVRjaG1FSnNXNlZGM1kzcjl0QUQ3QjNSWVVpck40YXRvVzlTMTJEN012Y0h6d05WZE1QbnFEdTFvakE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "머니투데이",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XQWVYOW56S1pEWjBlazJieFEwaHhoM1AtZXkyZUw5QXhPTEZwcHF5SFRsaUNtMG00ZkRRUUxHeFd2Wk8yb2RtR0YwSUxvTmV6NEdyVjV1YXhMR2cxWDI0R29NLVpvMXM20gFuQVVfeXFMT2g0d2xCc1F4OEd3djktV2w5ckNDc0tSTWJPTXFjSzY0Mlk3QzZDT3ZIWk5EMlcwa2hPZUpvbHc3UU5FRFhaQ1JESGtSQklRNmstTmFISEpPQ2tMa2tmaTZ6a3dDRVo2VEh6dldzR1E?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "머니투데이",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlU0hnTWliMDFTUVdWbFVkS0NPTk1jaU5OcHNZbzA1NTFmeWs0aW5VNi1aV3pMb01QbExXekk4Y0d1RVRqX0lJTG9SQmpHUko5aTZmVkExSjRfWUF6SE9jSmdTaWt4SmxM0gFuQVVfeXFMTkFySE9JWnZyc21SY29vbE05NjFtQUg0c09JYUJhbjNaZWd3dzJ2RXcyMUl2ejEzSV9IYk56alFWQ2V0UkV5T3JMdjlGdVN3Vi1kc2lXXzVlUmFqTHg3bFgwclcydDJzT29YbWE1NVE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcUlROFk3UG9UanFGbnpvQmVOWlBaZ2NTb3VGX1FveVVhV1RQMkpzNUFRVWIwUjF1MU1jWjlTQUlqcjlhR2ZxSG1TTGRqZEIwRHJLWHBGOGxOQll6TVZKdVZycjB1bEQ0MGo4cEt6aTFDNVRkUjAzcVZWeFlZRWdWcQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUG9palQtWWtKNkZuQU5mMEY1Um11emoyNUp6YWEyUUNWMmxIcm1CQlVVbU1JS0h6NjZFTnZsMTZjazd2YU14aEZMa0R3TEFOaXQ5bU5vZEdCQVhMcHlzazJTUXo3VWwxMFI3SUNMSTFwTXpCd2tLNDlKMWZTRENaVw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xZ0xJSUxNODJ6Y3J2cW5rOTlHM25Wb0V1SlRQR21qdXhmdzluT1dyYnpqTTJIRkNydGFfeDFnVm5Cd3hOQ2RrUWRCUi1iNFNhTnoxb3YyaTVmWUljc2F2cUNFNmpLWXYwcGF3ZmxEOTVTQWs?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "SBS",
+          "tier": "B",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885829&plink=RSSLINK&cooper=RSSREADER",
+          "reuse": "개인 비상업만 허가",
+          "restricted": true
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tbmdWSmFmMmFQWm1Ybm9WbHdDYTBOSlRTS3FSa21NYWRobXNrRVhfbHZQOFYwVTN4RVNzYlJEN0pBQ1hmLURfRWMzWW5TeXMzaGFBeHhqNDA4dw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "조선비즈",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVhtQkQ1dmhlUmxWejBKRmYtRkZ2WjdiNW1WbGFxRnJNWnoxTFBQOHdjMzA1YXFwYkU4b002bGxCeVF1eUFRRHJYYnhvSzc5ajJYelEzSHRTanNvRUZINWFZY25NRVl5a0E4bVpFSWlGY0RJenFwQ1V6TVFJTHMyR0JqeGowZmM1N0psTjl2c05BZ2FwWGpnZEw2TVd5Z9IBsgFBVV95cUxQY2tXUVpLd0pJZHIwYTNhMXZNbTJHVDNqSVRJTjhkMlQ1M21Ea2ZFSHo3ZElESnRlVVc2bEtVQ3duQm02QnZZMGM1UjZLektYUExmaG5DdEVuamt2MkRWUmFkX19SNjFTa1k3bTQ4cG9ZM1d2NHlQV0c2Ukg2bTdmdkVJMC1OMnotLW9KSU9YbVh4bXNPQWJzeHUxeDdReHlpWWY5NFhLeDVTT05CVGVVdVVn?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "조선비즈",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOHZxSTFpT2tyNnYwak1EQWVTVmlwYmliakpKZWItZEg4Vld5QVIwMC12T2NQRFpmMV9Bb0JMRDBEUEVJUUJ2TzhLSldLcTR5UXBkTjBObHVlVXRIWmFmbXY3U3JhRWNVOGlXLW5ONlN5UlpsWW5UNVozTTJ0Rzc3MHpfV2lqX2tJYTJ6RHlhUmRsUVR5WHlzY3VQS1R0MTIxRUpDOHFBTkVmendZNXIxNEpB0gGyAUFVX3lxTE04dnFJMWlPa3I2djBqTURBZVNWaXBiaWJqSkplYi1kSDhWV3lBUjAwLXZPY1BEWmYxX0FvQkxEMERQRUlRQnZPOEtKV0txNHlRcGROME5sdWVVdEhaYWZtdjdTcmFFY1U4aVctbk42U3lSWmxZblQ1WjNNMnRHNzcwel9XaWpfa0lhMnpEeWFSZGxRVHlYeXNjdVBLVHQxMjFFSkM4cUFORWZ6d1k1cjE0SkE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "헤럴드경제",
+          "tier": "C",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTXd4ZjRtdDNiMVFEa1JodVlpVzdjWXQxZEVQbjAxWEdpTlNmTjFodk9hWDdXUkxqYVAyRTBUbjJwMzVLQTBVdHhVVmxDcjh5RTZvSWZ3?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "한국금융신문",
+          "tier": "C",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12ZHBQUVNXVWRqTk5UX09ISkRDQTZsa3FlUE1oOTdHcVdtZU5nM1JhdnF1eERFXzYyX2F4aU9tRzR3OGdhYmFMVEVybUdwUHR6Uzd0el9mbVpzajRPTFVNWmE0ODhkdlk1dUV1M3oxdVYwdWc5RVlTZkltS1Y?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "category": "금리·정책",
+      "score": 70,
+      "title": "한은, 외화 지급준비금 이자지급 내년 6월 종료키로",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "한국경제",
+          "tier": "A",
+          "link": "https://www.hankyung.com/article/202612101925i",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261210095200002",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합인포맥스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lZkJ0Z0NaOVV3ZHVoTFVEcmJTZDFVRmRKYjFEVUVzSjJiTUF2SG5aaTFoLWVhOGRPb1F2N2RwQVg0T2hOak4tYkxLWHpXVHpEV24yNWtTdC15THVyNkE3RnQ3czJlcDgtcEFlcEVxbzU?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ydHA2VkNxS0taWmoweTZXQ0ZwRkZROGJXTDQ0ck40TjdSS1ltV1NPbDNpTXAta01pTEVrWEFTUzMtT3pERnlEUy13TDJHVm9teWw3U0NPdXpMM1A3NXg0cXphYWNnZ19DczhwVEJ2TEJUWFE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "category": "증시·환율",
+      "score": 64,
+      "title": "코스피, 반도체 강세에 1%대 상승…5350선 마감",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "한국경제",
+          "tier": "A",
+          "link": "https://www.hankyung.com/article/2026121022666",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261210149451008",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261210054551008",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261210149400008",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합인포맥스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdERTR2lGaHVQbzNJa2pGMnhFTV91OWNnVnl3T1JTYnVwenJvNDczdFpiNEhIM0NNQ0luMGpBbm9tRUR2MEt2cjNsM3lLV2dhQi1QZ3c5dnN4T2RIVU5KbHl3aEo0d0J0THVBSFctM1PSAXRBVV95cUxPbkZFbUxqaTUxdDFFMXFWZzlBSkdOMHNoMjNGNjltTzljQlZ5NktWNzJORVdaUTVHUkltS0FZbGFNU2kwZEFRQUpPV21udHBEdmo5STZZczU5RjRvbjlJSVI2Qk9yWktReUZUY1RfSnBHTnB5SA?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합인포맥스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05cmZaNDJhTkhENFFUR0NCVUxEa085Q19EREJQSWIxNldKd0pxMVFsRTQySTFoRWd4dXNGR2lwYXEtRXNGZlNySlV0X1BtTDBCdHhFVHBfcU1EYTN2TlE0cXdCdXdiQnoxdFRFano1R3Q?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiWmU5S1Z2X19sdDVWQ01HR1JLM3EtMmlQX19fWDcyYmNCeFd2MjVxQ2hCay1VempnV1liTkRSRVdPeWtPYWExQVBqcUZ0WXdBSG5WSlBYN0NNdk5COVVaOWNISzNMU0Fxb09lWG44N3JjclU?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZVGRlZ0NLUWN5V2ltOWw4anptNFE1b0VmcEE5TzlHN1AtaWpOUHNtVXVac3g1cnJOSGl0Z2VrSU1xRzVmb09oV3dLVzFrdHpxUVlNZklKOVRBOHplSnVFTzNDWHhIeDA1VWh6Y29DT1l2ajQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaMXhzS3Z6WU4zTGRmUDhHNVhFWkNKRkp5Sl9fSHZXRnBRaTZqLW9RaUt2SS1kdnJrbGEtT3BodllIN3I2ZDF6YTNnS09jeDREWE5vdTVjTFBHZw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwSWJ4MWNZaEdwU3NHSzJESnh2YlhJQzd5V01HSjJ2STZocUNUQndoTU9kM1RaT1JNcFVnaFlyQnVKUE1JWlhuYkMzWWd4clk0b0JoemViX1gtZw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "category": "은행",
+      "score": 63,
+      "title": "2026.12.9(수) 통화안정증권 경쟁입찰 실시 결과",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "한국은행",
+          "tier": "S",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdGgzc3VrM3hiVkxteXdiWmRhNXJXOS1KVFBWeDVsVk1IRkI1dG9DVmxoY29YcjhSV3FpVU9fYTdGXzZVaXpTODM1akphdEJKMHRHZkNPMHp4blNfd1JwdGFlNl95cXhEZEdVeDUwYVJyNjNtRFl2V3ZaOEpTZWxMakU0NFFVNUpXY1psTW1WdmIyc0ZiVXRmSHc1M1NpUW1uYWpHcFFqVTFoeEUtTlVZZTY4ZUxnX241MTlMUS13?oc=5",
+          "reuse": "공공누리 유형 확인",
+          "restricted": false
+        },
+        {
+          "name": "한국은행",
+          "tier": "S",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb0k5UDFQQml5aU5wRS1xVW9HYWVETFJsNW5FMzNRaFp1algwN3drbUQyUFhZWFpMV3BFR2Z5Ums3YTFoYXVNYXh2a2tzWjFuakNIS2dLOWRmS0hfclVXV1BKVkJpckNCTzFwWFFCMmxVMmJVMTJtWkVtTkx2VFdiWndnNjB0RzFUNmlMZW5BX2tkOThKSEh1N0d6ZVIwVzd5cmhBcklMQU1lV0JOajViOEpTWV9ENHB6eHEwS2pB?oc=5",
+          "reuse": "공공누리 유형 확인",
+          "restricted": false
+        },
+        {
+          "name": "한국은행",
+          "tier": "S",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ29YU25pbTdZQ2IwenJ1aEhyeFNmeVFnajFnTTJldEdBMVJPUVlNNnRpX0ZpRm1UQlVqOXNLdXRDZGdnTEk3UEM2RFhBS0hWSkUwRWRaYVFSMjYyWU5CcVZFMUtmMEZjNGFzSFN1Z0JFcl90TDFIUnc2aGRjRnFVQ3pkWmQ?oc=5",
+          "reuse": "공공누리 유형 확인",
+          "restricted": false
+        },
+        {
+          "name": "한국은행",
+          "tier": "S",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnZrSnlPV3RzM2tjZ2RyQm5iUVRhaW4tZlVRb1pUQmtQVVB5d3VkWnhIdm04aGJQcFptb0ZVSnZPNUxxSjdfX0gzb0JpalV1eDU4SVRfbk5wU3lCaFdTME1DUzdIQ0RZeHRyamNibVBqZW5IMTNyZldjckgybHBxMjNELUQ?oc=5",
+          "reuse": "공공누리 유형 확인",
+          "restricted": false
+        },
+        {
+          "name": "한국은행",
+          "tier": "S",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNHpPSjRTUW1IZC1rWGRTeWFBZXJocnR3U1QzMWdudm9wQTRMOWJIQW5aNmJXRXRaY3NHUDZ0SGZuWWlSMl9CTjJQWEFvYnE1cTFCdU9oVDVwLXBrSjNKNHpYNXVTUWt2MkFpYjM2by1hUjJjUkVuN1RUNm14TUhwU2FOMTg?oc=5",
+          "reuse": "공공누리 유형 확인",
+          "restricted": false
+        },
+        {
+          "name": "한국은행",
+          "tier": "S",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSXFMTHItNV9CRllsdFNKMk5GMjFVcVdEX29UMGhSMV8tRmVyNnlRMUdBQ1F1Q1R4RW5EQl9VT1RjU2Rpc1d3Q1NtMHlhNmFlTjNhZHVfaWN2V1hMXzlzN0FOZUNWNk5VbWgyd0diVUJMZGRfTDNJOFphTjMxVXYwb2U5QmV3dDlKd1FCZ1FFWE1YUzZZUW9USzVMejNDVXpiVEExVGdGcnJDWTdEdXBVeGhlQThkdVpzSWNvNzJn?oc=5",
+          "reuse": "공공누리 유형 확인",
+          "restricted": false
+        },
+        {
+          "name": "한국은행",
+          "tier": "S",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUFBsYW9FcnVPVGs4YWxtZ0dRYllLc0FQeERJOWZaaXBFenA5VUgtSEk1Y2NwVG40MHlOZGw3V3BMTUV6endNSTBGMkF5T1h3ZFFwT0JOM1RFeTdIMnd4Vm1OOXh4QlNqbWVwRDNnUVV6ZmhRMkZVXzFjSVcxWUlaWGZVQnNSc3NzcmVzMC1MZ1hXaFJXdEs2VWhvdE5OVVh2N2xXTXg1NF90cmtlQkdLYkZKeC1KRTdvSWRUdm13?oc=5",
+          "reuse": "공공누리 유형 확인",
+          "restricted": false
+        },
+        {
+          "name": "한국금융신문",
+          "tier": "C",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZUmtiVU5iSkJhcHhxaEMzYURQSG1veGY0WlUzV3RwbXJaYmVVY0FRU25OdEJ3XzhhZW5XS09Yak5HdW9fb2tyclZWT282U3duUXNRbENaOXRtT1YtNWREc2lzc01MOFRMZzdiSlRvdFJSc2N3ODlxYUtDaC0?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "category": "증시·환율",
+      "score": 62,
+      "title": "코스피, 5300선 등락…개인 매도에 오름폭 축소",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "한국경제",
+          "tier": "A",
+          "link": "https://www.hankyung.com/article/202612101387i",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "한국경제",
+          "tier": "A",
+          "link": "https://www.hankyung.com/article/2026121014006",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "한국경제",
+          "tier": "A",
+          "link": "https://www.hankyung.com/article/202612100820i",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "한국경제",
+          "tier": "A",
+          "link": "https://www.hankyung.com/article/2026121009426",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "한국경제",
+          "tier": "A",
+          "link": "https://www.hankyung.com/article/2026121008706",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "한국경제",
+          "tier": "A",
+          "link": "https://www.hankyung.com/article/202612100740i",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xbjNqYldoR1loSTlPdjhGRFNfa3pubUxaR0N1ZVdjQURVWTlLS1p6NXZ2WU5YcHVpa3QtOU1MOHBKN3FYVzU4WXdnN2J0OUFjTWNuNGJqQldOMFNOQkpLQ0pOSGx4RnFubE1jTjktaV9YZFE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "SBS",
+          "tier": "B",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886165&plink=RSSLINK&cooper=RSSREADER",
+          "reuse": "개인 비상업만 허가",
+          "restricted": true
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Gc2lSdFZCOFFNdHNqbVhZOGFBTkZJS0VPbVNyTjFXRzl4TzI0MGN2cmRCT1VFTmlkajY5QmVkWVhjamdjM1NjNkdHY0tUTnNiTGlrRHpvQ0hDQQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUTFZYSDM5Z3dnZkRVZlNweEFqTmY1M0R6QXJnZVkzX2NUcFBIU0ZXWWJhWm9DbUVabWR3ZktoaEExb2hMY2hJX3duVlhHMXJDZV9pSWtGb1VFdw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wZHdFZlhYNWxKVWdJVWVvdDBsd0lCZFZLNXBXLUQtSDhNMW1sa1c0RXRncmZ2TnhqZDk1T2NhVmU1TUpHYVdIWDhtemM2dmlsVE0tTUg0b1NVdw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96SjV5VnRyNlotVjB0b1BOWC12RnNWSFRXd2hrVWNSWlR0RkZwbVJ2dUlRMWV0Q2dWWk9GSmJZRF9DWmtXdXJnU1VyVDl0RFFTSjNHa3huamRhbVNQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yWk56MWxrN0c3WU5jNUNTQzcwVkNGTWxVODlMNlRfYWE2WHVOQzVpWkFJWi1Sb0drYTdqYkNWaVlpazctTDZEVGVrTklyR0MyaERBbUZpeEc3QWxD?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "category": "은행",
+      "score": 60,
+      "title": "\"삼전닉스 여윳돈 363조… 배당 늘릴 유인책 필요\"",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://www.mk.co.kr/news/economy/12231284",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QRHlTNjhpR01Ta0RXdUJVaHdvbGR4dnZERnZMeG9aTUdyWDFPUEtGblJZMl9RMGpLcFNrcHZDaXp5Q3RrWXlvU2tFeTdrck5vb3c?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "category": "부동산",
+      "score": 59,
+      "title": "서울 아파트 매매가격 0.05%↓…낙폭 키우며 2주째 하락",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261210100200003",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ETE85cmpJckRCV1NIZWhDNVRjMVRqNkVlbDQ0SGF2X3E5bWFxZFhKM0FSdHQzdnNWSlNQSG9QR0U5UXJKYzA3czFJU25raVpsX04ySldsTmNJSGPSAWBBVV95cUxPdmxya0lsQUg5azBOTUs2a01HQlpTRV9NbDk0dUt2WU12Y1daXzZDblRUNGdvME44RllQei1SQlpZSTJWQks3V0c0ei1WZU41d0drbXh6VkM2U2dlcFBUUDE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "서울경제",
+          "tier": "A",
+          "link": "https://www.sedaily.com/article/20125355",
+          "reuse": "비상업 한정 · AI 학습 금지 · 법적조치 경고 명시",
+          "restricted": true
+        },
+        {
+          "name": "서울경제",
+          "tier": "A",
+          "link": "https://www.sedaily.com/article/20125150",
+          "reuse": "비상업 한정 · AI 학습 금지 · 법적조치 경고 명시",
+          "restricted": true
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpcktQSS1MMjRVM3BKektFSmI4RndsT0x4U185YWVwRVg0UndfVGQyM2xMYnJrU1JabnI1YzFiaklRUEYybG9lSGNMVUJEWXljRUE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "SBS",
+          "tier": "B",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886976&plink=RSSLINK&cooper=RSSREADER",
+          "reuse": "개인 비상업만 허가",
+          "restricted": true
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "category": "청년·취업",
+      "score": 58,
+      "title": "노인이 아이보다 '7배' 많아진다…50년 뒤 한국에 닥칠 현실 [남정민의 정책레시피]",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "한국경제",
+          "tier": "A",
+          "link": "https://www.hankyung.com/article/202612101206i",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "서울경제",
+          "tier": "A",
+          "link": "https://www.sedaily.com/article/20125212",
+          "reuse": "비상업 한정 · AI 학습 금지 · 법적조치 경고 명시",
+          "restricted": true
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://www.mk.co.kr/news/economy/12231241",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "뉴시스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yZ0tNNjllSkVod3NVZktDSnZJbWRCaU9NRWt3OE1idlNoMldQaVl6eFdaUmQ0bXpOVFpUSDhvYnZmY0F0TXZuRExfWWpMamNhYkdXaGhCUVZpUkdHTjhRbdIBeEFVX3lxTE5jM3lrSHE2WmFiUTFIT0dZaHlPbmtIMUtiQXJ5SGxTZWFaZ1NoQ2M4QjBRTE5KeDBnMXFhWXNza3hheUxFS0g5VEtKNUljbTNkLU4yTWNvb1N5N01hY2tZMlVwY3g1bVFFTU5Uemt3aTROOEdQSjRORQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "category": "부동산",
+      "score": 58,
+      "title": "고가주택·고액 주담대 문턱 높인다…위험가중치 최대 4배",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261210099100002",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NS252bHpnU0o2OEJLcVl1TU5pa2E4blItUld4akJTX3BucWgxcVdzbkstcmtsWmFZNnpBLVNPbWVSRWtRUzdvb1ZJVl9ETHlkRkdfU3I5WFpLRHfSAWBBVV95cUxOU0tKb2luNERQd3BHdUZMaVdESjhrTFVpalBldlkwdDM4eU9YY3ltRFF3eVRyUjVybDlZSy1tbk1uWlBlOGJ0R0RIY1RuQzJuSUxRV3VIVkt4d05Ec19MWHA?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://www.mk.co.kr/news/economy/12230946",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://www.mk.co.kr/news/economy/12230871",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPbFNFTlpQWFlSWVRidVF6UW5HcTl0RjZNMkc2VVQxVTNPalhyWVMxOTU1VHExVEljT0RZa0dzMjdqcEMyNDFKTThzU0RvdFItRFE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OWUZiNnk2LWRiYm1sZ184anRGVThLMXd2ZFhrb2ZXZHNKWUdtVkJHTy1iRFJ2WjdSd2RIMVlsSmotRzBUTVNsaE8tX2pyWW9kUWc?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    }
+  ]
+}
