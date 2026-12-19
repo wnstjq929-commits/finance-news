@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-20",
+  "one_liner": null,
+  "issues": [
+    {
+      "rank": 1,
+      "category": "금리·정책",
+      "score": 67,
+      "title": "[글로컬] 한은의 지방 이전 반발, 특권의식 표출 아닌지",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261219058600546",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zS2w5eHVWSFhTQVZ5Z0c2WVF2V2xLVTNYcWhXOWowc2NmeHdObTdtcjROVWg0THFIQkdSV0h1d1JVMU9WaGc?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "SBS",
+          "tier": "B",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900684&plink=RSSLINK&cooper=RSSREADER",
+          "reuse": "개인 비상업만 허가",
+          "restricted": true
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0bm5tVUV6Q0ZCZTFvXzNteXlZREF2MUdRSnhXd1dURWQ0RWJIeXFoak9xUnRFLUIwRGhEcTN4X3FhN2pzQ0VJbVd1Z2RfMnZfV2dYT2YzRHU0bWVB?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iZXdsSU9rZ05oQ0FpWHNjTXB5b3pKMHZOb1QwUEY0UTJqOXRvYXI1UlpOMGs0QTA2WHhxZmlGYV9USG9CQzdDdHVIckhycTJyMHJlQy1DR2JUdw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "한국금융신문",
+          "tier": "C",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9seWVQWlVUSlM1X1F1M1lVd1J1ZDlhRnBtVGZ5dFVMenhVY05TcFdkMHVNRTJ6aEpRWnh0clNvU0swZld4WEo1OFRiWGc0eXlDSFFwSEU5amYwSHZIMV9zci14T3FMMjhDZ0s4MG5VWUFVSUZoTmFrNHQ2eXI?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "category": "금리·정책",
+      "score": 56,
+      "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261219050600002",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "SBS",
+          "tier": "B",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900852&plink=RSSLINK&cooper=RSSREADER",
+          "reuse": "개인 비상업만 허가",
+          "restricted": true
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PZ09oWDBULXRsNGRlb2ZCd0xvdGIxR2doWTBYX3ZkUWw1WFE2NjNFSDlxNTMzWFNySWJsRGJVbXRqSGdyNFAzZlhLYUdfZmQxa3BkeGFIUWNxQQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "조선비즈",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbk84SUYwS1IySHJrSERIRFlrTnZqclpMN1l3dlZjTHRaaHdFSFAwTjRZQnNMTHZQWk9acWtxcVgzVTN2NnFqRGVEZG9UXy1JTGpMQzNIS3ptOEFGVVIxMW1Hek9yTWtNNV9zeFhLeEhVSDFFY2NyYnY1VnhGSUR6MDhkUGlXVEd4M3diYlE0S0h1aG9OTU1tTUN30gGaAUFVX3lxTE9uTzhJRjBLUjJIcmtIREhEWWtOdmpyWkw3WXd2VmNMdFpod0VIUDBONFlCc0xMdlBaT1pxa3FxWDNVM3Y2cWpEZURkb1RfLUlMakxDM0hLem04QUZVUjExbUd6T3JNa001X3N4WEt4SFVIMUVjY3JidjVWeEZJRHowOGRQaVdUR3gzd2JiUTRLSHVob05NTW1NQ3c?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "category": "청년·취업",
+      "score": 56,
+      "title": "IQ 54인데 현역 입대…병무청 전산입력 실수로 1년3개월 복무",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwS1QySkxmZnl3bUM0UGdVMi1mQlJzb0doZ1R3dktWdkVzazRDMnZxTERsbTFDNUp2WW9WV1VoNFNKcWNxbGc?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "뉴스1",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nNDQwX0xZbUZzZ1k1M2stZnZQeS12NFVxM09vZ3o0VWNCbVA1VmZmd3JlQVV3WDUxYzVyaTVNeTJmMVdsV3MtbTgtNzlrenVCWUZ5SWRjZjBIcU13RlM4dlh4MXFDdWc?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "뉴시스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMdFVqYmUzYVRQUWY0bHlhdWFvZGRlalZOaEpGRmdCRWk0NzN3NlBYNm9uNkkwdGNHNFFuUjlNemZZRUJtUm5oeGdlcGtGRkdCT0ItSHp3TlJzdEFONmw3NdIBeEFVX3lxTE41Y2gtUDZEUEo2ZVZraHJ0SDlmaXFMVnVDMmp5WlA3dDYtcEY4Rm1vSXJ4b3lPZ0RxeElJcmhRS1ZZZ0tELWtMc05sdXNPYXlqZW42c01icnRLZzdLaHhZbjJicjBPdmRMSG93WnhrbXR6VTNDWThCTQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04dVpZSHRaa1I4VF9tYTBhbHhRVlJVcE92eDlQcHpOMDZhc3RwWGxnRzdwWG5RcFZzUU1ybndQRkY1QnRGQlpKODZSV2JxeEYwcW9lV0NVbGw3QWpr?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5WmJZZDZ6cEZlMk93QXF6cG9yZHhrVWU2QUlJeWJQVWg5RnFiN3dfQjJqaXU2YjFwY1dXcnhUYkNWTTVzTEdxeDlkdnQ3YVBMakRZb3NScDRtdw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "헤럴드경제",
+          "tier": "C",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBadlM4TTE1U2tienpkMFQ3TVYtdlFVMmhCN3FtRnNxTTYxNW5BYU9adW9nT05hbEo0czFlOUU5LVhaLUxZbnVJajl2ejBhOFVFdkEtM2V3?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "category": "은행",
+      "score": 55,
+      "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "한국경제",
+          "tier": "A",
+          "link": "https://www.hankyung.com/article/2026122006017",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261219058200002",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    }
+  ]
+}
