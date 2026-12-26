@@ -1,0 +1,4927 @@
+{
+  "stats": {
+    "articles": 995,
+    "issues": 110,
+    "feeds": 27,
+    "feeds_ok": 19
+  },
+  "health": [
+    {
+      "source": "금융위원회",
+      "label": "보도자료",
+      "url": "http://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111",
+      "kind": "rss",
+      "ok": false,
+      "error": "HTTPConnectionPool(host='www.fsc.go.kr', port=80): Max retries exceeded with url: /about/fsc_bbs_rss/?fid=0111 (Caused by ConnectTimeoutError(<HTTPConnection(ho"
+    },
+    {
+      "source": "금융위원회",
+      "label": "보도설명",
+      "url": "http://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0112",
+      "kind": "rss",
+      "ok": false,
+      "error": "HTTPConnectionPool(host='www.fsc.go.kr', port=80): Max retries exceeded with url: /about/fsc_bbs_rss/?fid=0112 (Caused by ConnectTimeoutError(<HTTPConnection(ho"
+    },
+    {
+      "source": "재정경제부",
+      "label": "보도·참고자료",
+      "url": "https://mofe.go.kr/com/detailRssTagService.do?bbsId=MOSFBBS_000000000028",
+      "kind": "rss",
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='mofe.go.kr', port=443): Max retries exceeded with url: /com/detailRssTagService.do?bbsId=MOSFBBS_000000000028 (Caused by ConnectTimeou"
+    },
+    {
+      "source": "재정경제부",
+      "label": "설명·반박자료",
+      "url": "https://mofe.go.kr/com/detailRssTagService.do?bbsId=MOSFBBS_000000000029",
+      "kind": "rss",
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='mofe.go.kr', port=443): Max retries exceeded with url: /com/detailRssTagService.do?bbsId=MOSFBBS_000000000029 (Caused by ConnectTimeou"
+    },
+    {
+      "source": "재정경제부",
+      "label": "최근경제동향",
+      "url": "https://mofe.go.kr/com/detailRssTagService.do?bbsId=MOSFBBS_000000000044",
+      "kind": "rss",
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='mofe.go.kr', port=443): Max retries exceeded with url: /com/detailRssTagService.do?bbsId=MOSFBBS_000000000044 (Caused by ConnectTimeou"
+    },
+    {
+      "source": "한국은행",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:bok.or.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 3,
+      "kept": 2
+    },
+    {
+      "source": "한국경제",
+      "label": "경제",
+      "url": "https://www.hankyung.com/feed/economy",
+      "kind": "rss",
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy"
+    },
+    {
+      "source": "한국경제",
+      "label": "증권",
+      "url": "https://www.hankyung.com/feed/finance",
+      "kind": "rss",
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.hankyung.com/feed/finance"
+    },
+    {
+      "source": "한국경제",
+      "label": "부동산",
+      "url": "https://www.hankyung.com/feed/realestate",
+      "kind": "rss",
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.hankyung.com/feed/realestate"
+    },
+    {
+      "source": "연합뉴스",
+      "label": "경제",
+      "url": "https://www.yna.co.kr/rss/economy.xml",
+      "kind": "rss",
+      "ok": true,
+      "entries": 120,
+      "kept": 22
+    },
+    {
+      "source": "연합뉴스",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:yna.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "연합인포맥스",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:news.einfomax.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 28,
+      "kept": 28
+    },
+    {
+      "source": "서울경제",
+      "label": "금융",
+      "url": "https://www.sedaily.com/rss/finance",
+      "kind": "rss",
+      "ok": true,
+      "entries": 50,
+      "kept": 3
+    },
+    {
+      "source": "서울경제",
+      "label": "경제",
+      "url": "https://www.sedaily.com/rss/economy",
+      "kind": "rss",
+      "ok": true,
+      "entries": 50,
+      "kept": 14
+    },
+    {
+      "source": "서울경제",
+      "label": "부동산",
+      "url": "https://www.sedaily.com/rss/realestate",
+      "kind": "rss",
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    {
+      "source": "매일경제",
+      "label": "경제",
+      "url": "https://www.mk.co.kr/rss/30100041/",
+      "kind": "rss",
+      "ok": true,
+      "entries": 50,
+      "kept": 20
+    },
+    {
+      "source": "매일경제",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:mk.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "머니투데이",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:mt.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "이데일리",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:edaily.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "SBS",
+      "label": "경제",
+      "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=02&plink=RSSREADER",
+      "kind": "rss",
+      "ok": true,
+      "entries": 29,
+      "kept": 6
+    },
+    {
+      "source": "뉴스1",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:news1.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "뉴시스",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:newsis.com+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:fnnews.com+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 98,
+      "kept": 98
+    },
+    {
+      "source": "조선비즈",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:biz.chosun.com+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "헤럴드경제",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:biz.heraldcorp.com+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 100,
+      "kept": 100
+    },
+    {
+      "source": "대한금융신문",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:kbanker.co.kr+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 0,
+      "kept": 0
+    },
+    {
+      "source": "한국금융신문",
+      "label": "구글뉴스",
+      "url": "https://news.google.com/rss/search?q=site:fntimes.com+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "kind": "gnews",
+      "ok": true,
+      "entries": 2,
+      "kept": 2
+    }
+  ],
+  "candidates": [
+    {
+      "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+      "category": "rate",
+      "score": 56,
+      "detail": {
+        "보도량": 20,
+        "기관 연결": 0,
+        "키워드": 11,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 4,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+          "summary": "(서울=연합뉴스) 오규진 기자 = 더불어민주당은 25일 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련, \"누구를 향해, 무엇을 지...",
+          "link": "https://www.yna.co.kr/view/AKR20261225047800001",
+          "published": "2026-12-25T17:01:33+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "세종 이전에 한은 노조 “죽창 들고 청와대”...민주당 “누구 향해 죽창 드나”",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20131100",
+          "published": "2026-12-25T18:46:19+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "지방 이전에 \"죽창 들겠다\"는 한은 노조…민주당 \"서울에 머물 권리 아냐\"",
+          "summary": "지방 이전에 \"죽창 들겠다\"는 한은 노조…민주당 \"서울에 머물 권리 아냐\" 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWlsUWl1S2lEQmsxX1ZfcXlFUENpWmtNLWVLcUhCZHFBanBKT0F6Vnk2TkhQSW5Eak1kWHc2VFRGczlFZ1p6VjBKaGZwQTBuVklQR29JQmdNaFF0SnJOQkpVc2w5YTNKMDFJUHNKVmJPLUJORmlVVzdNNzhjdm5vNA?oc=5",
+          "published": "2026-12-25T16:16:23+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "민주당, ‘지방 이전 반대’ 한은에 “무엇 위해 죽창을 드나”",
+          "summary": "민주당, ‘지방 이전 반대’ 한은에 “무엇 위해 죽창을 드나” Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUNYd2RnODAwaU13eVBWY2dBWjlEOWdCUWxXT1VMaWZCRHRwenVKY2VPMEJVelJzaE1IcExhdWJsTUJEMlYwZ3JqOF81STVlRnpLWHUwcVczdVpZOWZNZFFsN0NVVVc1MXktY3ExQUhuRkhkaTViOWpiOHBSaWdrQ0ZxcU9LLWJ2M1FWcWNjRdIBowFBVV95cUxNQTRnR3lKUFFNZm9LNUlxMnRpekVGWEhkYWFsZlFIQ1FKZFktWE9nZW1OTjh2eWdWUmFPa3FOQWJZSjd1THdpOTBacFhQV2UwSnlsZGFJZzFBVFZXTmN5QjdnZ3FsVG1GMnhRd2dsWUZFdkk4cWVoTXZtcUk0QTBUU0tOcWl4MnZLbUZBOGxnZWlkS3JBWWdEMWtSR0lkMGlpZnZZ?oc=5",
+          "published": "2026-12-25T17:29:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ],
+      "picked": true
+    },
+    {
+      "title": "국회 조희대 탄핵소추단 \"헌재에 주 2∼3회 집중심리 요청 방침\"",
+      "category": "youth",
+      "score": 55,
+      "detail": {
+        "보도량": 25,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 6,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "국회 조희대 탄핵소추단 \"헌재에 주 2∼3회 집중심리 요청 방침\"",
+          "summary": "국회 조희대 탄핵소추단 \"헌재에 주 2∼3회 집중심리 요청 방침\" 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oaDd3SWtzel9mbFVUblNEVnpZOTlReGo1VF9LSW1EUDdxWEdXV1gyMEkzLTZ0OVJ3VjVBeVkxVUhmQjc3aUJhTUVuN0ExaW1Oc2ZSX2xOb2hxWGPSAWBBVV95cUxOWVZmOWc2WF80eDNNd0hEUXBlWHdlS05OeXFld0RNMGV5V2hUT0gweFNOTGI1WldJYWJFTEJHbzdGX0F3bUJvbTFTLS1MRER0eHJqTXJhNmRiNUlSdmI0akI?oc=5",
+          "published": "2026-12-25T11:15:45+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
+          "summary": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합) 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wNVRqb0lTbVNWQVRGQnBFOFNCTTUwbWZpLVM2THVqcmV0ZkJFZnhxak5kVG1UYU5feXVGaDN3MUxnSjRITWZUbk9VY1U0Z2Y2VW4tcUdIeGxoMVnSAWBBVV95cUxPYjZMNGMwOXhZQ0w0T180aFJfeXlEOFV5U2FQMnd2b3lhWElPbnQ5eVUzN0wzR1oyaWtRdFV5SnRQRU9KdlZkMGhRVnhKM21tTDdGSVBTc21oN1BlSXBNamc?oc=5",
+          "published": "2026-12-25T15:57:40+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "與 탄핵 강공모드…헌재에 주2~3회 심리요청",
+          "summary": "與 탄핵 강공모드…헌재에 주2~3회 심리요청 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56Q1VkVTNEdzFtMXJkM1BzVWNKZmktWkFwWTRMZFRod2pQUk5PS0JPNzVNV1JyLXJaMDVoVGZGYXh2NnVvQ28yc0pxamktZW1PMXJpWDZn?oc=5",
+          "published": "2026-12-25T17:34:25+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "曺탄핵소추단 \"헌재에 조희대 탄핵심판 주3회 집중심리 요청\"",
+          "summary": "曺탄핵소추단 \"헌재에 조희대 탄핵심판 주3회 집중심리 요청\" 이데일리TV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRdFJEcVNMYlhpLS1HY2pmQTR2d1pNeVIxbC1oZmR4OWV4ZVJfZUhkS3FpM2R1WjZPUEc4TjZyWFpnLVBIYnhWaFotcjZrTlJtZ1lORmNneWhIY2FsSlJOSTJyNXBLeTRwVVhLT0VOY1haMzBYT1BCZ2xSZw?oc=5",
+          "published": "2026-12-25T11:29:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "曺탄핵소추단 \"헌재에 주3회 집중심리 요청\"…29일엔 청년과 소통(종합)",
+          "summary": "曺탄핵소추단 \"헌재에 주3회 집중심리 요청\"…29일엔 청년과 소통(종합) 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YQ3FXamFyS2ZxcWYwMzNjU095OGl5MFdQUjdpTGQwbUhCbGp3NC1FUWtOSV9mblE0blYxY2h5d2RLRVBOd05DNDdkOVUxY2pXUjVRbmZIX1UwQQ?oc=5",
+          "published": "2026-12-25T15:11:26+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "탄핵소추단 \"헌재에 조희대 탄핵심판 주3회 집중심리 요청\"",
+          "summary": "탄핵소추단 \"헌재에 조희대 탄핵심판 주3회 집중심리 요청\" 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VTXVVNDRKekNBbWNLaWtJMkxsZjU1V21sZ2hvUWdBUVpEd0V5U2FOaF8tV2N1SHBhT1lWMkRpanVWb0xkRUk1emt3bTh0ZmFObUs0ZmVLMHJTZw?oc=5",
+          "published": "2026-12-25T09:50:27+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "曺탄핵소추단 \"헌재에 탄핵심판 주 2~3회 집중 심리 요청할 것\"(종합)",
+          "summary": "曺탄핵소추단 \"헌재에 탄핵심판 주 2~3회 집중 심리 요청할 것\"(종합) 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YQXJDNkFxcWV0WV9MdVFYSzlDZTNiQ0dQbDl0RG1QWEtWdEF5Q1JEVXc5M3Bvdk1lbk5zNVZMTXFrMWM1Q0lYeEZTdlJETk1aYUZDY3k1b2RKRzlpRTZuddIBeEFVX3lxTFB2V2ttNHFMSGY1UTcwMGZHbE9TVVFUdGE1eWROTkxpSGdCRnd6Ym40VWRLV0N2TjM0SmV5VVM3MHlvYWlLNG5pc0VNeDBRcXJVd1JZT0pEdHoxRHZra0s1Uy0zYUZvNzlFWHlydVN6UnlNNXc0VXdkVA?oc=5",
+          "published": "2026-12-25T10:14:58+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "曺탄핵소추단 “헌재에 주 2~3회 집중심리 요청할 것”",
+          "summary": "曺탄핵소추단 “헌재에 주 2~3회 집중심리 요청할 것” 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lTjlMcTdtV3E3emRGOXdmUFJxYTMxb2l2aFY2SFo4eGtJZmZtcThpTVlyRGNlRDAxcHJXX0NMYlpEMGw4Q2kzajh6WEprSWI4ZkRPYmlR?oc=5",
+          "published": "2026-12-25T10:34:43+09:00",
+          "feed": "구글뉴스"
+        }
+      ],
+      "picked": true
+    },
+    {
+      "title": "성탄절 장흥 주택 화재로 3남매 희생",
+      "category": "estate",
+      "score": 52,
+      "detail": {
+        "보도량": 25,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 9,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "'성탄절 비극' 장흥서 주택 화재로 남매 어린이 3명 숨져(종합)",
+          "summary": "'성탄절 비극' 장흥서 주택 화재로 남매 어린이 3명 숨져(종합) 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02NDBVd2pzNTdhV2JvV24takxSOUlNZnlWRkhHajRjZ3FnOWNkYlp4c19KcXU4dDZ5bkZKQVNyLXN4ckl6Z3BwOFVLckpXVk9JVGJWc3dOWE1zOHfSAWBBVV95cUxNN2ZNZEcyYzhXN1luQWE4Rk1tMGxlLXBjUXM3RTFrUnlIZG5QdDVxLV9ibF9BVXIweFFHSXlKaVN0M3pEaUFoRzNQalFMYzZaaVNweWlCbERVWnNMYWh2cFU?oc=5",
+          "published": "2026-12-25T14:35:03+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "韓총리, 송파구 화재에 \"가용 소방력·장비 총동원\" 긴급지시",
+          "summary": "韓총리, 송파구 화재에 \"가용 소방력·장비 총동원\" 긴급지시 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15QkNJZ3lvOEs2d1NnZnBMNS1reVVrblhld0hpNE5kTDZIUWNOUTdsSmo5RGZEUm1GQ2NkYkNBczFLcGxILVhhNWNiaEdLYk5PdFc3YzZiZjNFSkHSAWBBVV95cUxPdVlTY1FpTEJMWFlUMnYtWUFGdUlwcVQ3WGswd1pkMDRnQ2d3SVQyMHJFeU5fNEJJb3FvQVJBd0NUWC1NUVZycVhTbV9ySWRCbHpuTE9nT0FVTlJ4Sk9wWEQ?oc=5",
+          "published": "2026-12-25T17:31:43+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "성탄절 장흥 주택서 불…초등생 3명 심정지 이송",
+          "summary": "성탄절 장흥 주택서 불…초등생 3명 심정지 이송 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GeG5EUkNtWVZkZDZyREwwcVh0X2UyN0NuQUdpUm1PYXEzVHdPX1JxeHBqNm52MElhbkhYTEVMTkd3c0VLaE51S3U2cFFDMWFWSTJBNW90aEtoQ2_SAWBBVV95cUxPMTdDU0FVSldPRHRob3RVdDBDUnhBejJyQUZtSWF5bUlqMWZ2OTRBVjQ4QzRMQkxVNU5Ua2JiUHBMOXlFdE1DLTg4dkJFQXBlYm1PYzdlbllJUXl6cEwwU2c?oc=5",
+          "published": "2026-12-25T13:25:27+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "서울 송파구 삼전동 빌라서 불…검은 연기 솟구쳐",
+          "summary": "서울 송파구 삼전동 빌라서 불…검은 연기 솟구쳐 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtU05hbEV3XzBlb0JhUXBraG1NSXRjWTFOUzB2eTVjeVB0ZG1LekdMQjlRNm1zcnZ3MFN4eG1TbUZSdGg1MkQtNzlQdGJwek1VNVRTbDVianZTWnPSAWBBVV95cUxNZ1lfa09aM045YWJsV1E0MHB4R1VXS2Z5MXNVSWpYNjVRdXhCdEFjMzlGUDBEb1dGVXE1WFZuYW5Ja3VzMk1NMTVPa3BzWlVlTXlBYXA0dWhQTUF2akg5a2w?oc=5",
+          "published": "2026-12-25T17:23:28+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[속보] 송파 빌라 화재 부상자 7명으로 늘어",
+          "summary": "[속보] 송파 빌라 화재 부상자 7명으로 늘어 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nMUZMWHZHV2dZZ0VHeVMzMjVBaDN5MDNGdXZYODJLblBrTGhqdl9FY2J6SnVUdzFCaXBYY3E1M2ROWElNazlvYnpIWHVwdFJvRUU4YkVYb0FyVk3SAWBBVV95cUxQME5TMmRuMGxYZl91OTRMdzlfaGlrY1FSTmV0QU9tdXdnNnFtbW04Qll4NFRFZkNHcVplUlFpQ2lCSlkwVlZQcXdfZ2lMMWJNTE1SWmRxT0N3cHE1RnFKVVo?oc=5",
+          "published": "2026-12-25T18:03:13+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[속보] 송파 빌라 화재로 2명 병원 이송…주민 20여명 옥상 대피",
+          "summary": "[속보] 송파 빌라 화재로 2명 병원 이송…주민 20여명 옥상 대피 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XU0F1TjZGNlRsS3Z5R0Zmc2lMQ20zNGdWbzZuVTJzUHR0WkZkMW95NTZsZkVPTWtPaHItbk1Mcy0zcXloZVc2SWkzQVU2bDdZaWJHWDhrZ0YwT1nSAWBBVV95cUxOZ3Rnb3lrOVh4czlFTGV1ZGg5RHNCYjVCbnYyTkZ3TE5HU25qOE5HeGJUY2Z0R1NLeTVoWG91VVdMSG5UTlMtLUEwb0NGZDdPSDNyWEx6OThNOFlKRWdObC0?oc=5",
+          "published": "2026-12-25T17:38:28+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "성탄절 장흥 주택 화재로 3남매 희생",
+          "summary": "성탄절 장흥 주택 화재로 3남매 희생 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrS2hHTmdMYTFZOHJLaEpnQ19rX09oQkZGNkNXSG04OUFHSHBnVHNsMmJOcmc3eFFUZkF2RWEzRWVoMmEtMjJYanRrNndtdE8yUEhYVURISndPNkU?oc=5",
+          "published": "2026-12-25T16:40:53+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "장흥 주택 화재 일가족, 지자체 지원받던 장애인 가정",
+          "summary": "장흥 주택 화재 일가족, 지자체 지원받던 장애인 가정 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSSzRnc2VpbjJrbUZZN1VSaHZfSEdaQ21jdGZyWmFCOVJwWTNLX1hkZ1l3Ym8yU0wtZl9PS2tQeFJfS0JueGlxMnJFR19id3d0bjNTUU5ZTWFYMDjSAWBBVV95cUxNTmhUTi1YdVVwcGJfNkVMSWxmVkRLci15aVVGVTZSUm5Jcy0wR2pKN00xRFhtUlRndHVRUEZOa1NpYzNhRTdiNlI4VVhVYUs1amVEREktODVwQVRGUVFWYms?oc=5",
+          "published": "2026-12-25T16:05:12+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "'성탄절 참변' 장흥 주택화재로 어린이 세 남매 사망(종합2보)",
+          "summary": "'성탄절 참변' 장흥 주택화재로 어린이 세 남매 사망(종합2보) 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QTHU1TFlKSngzeFV0aUN1aDFKbFZxNW9xNF9TakRqak1GUXhFbktSc1NlRXBpNUthTEtSWi02UXZQNlBFc3REeEUxYjZCY19ZNHExTW16UXRpZkJTYl83TNIBYEFVX3lxTE5QTHU1TFlKSngzeFV0aUN1aDFKbFZxNW9xNF9TakRqak1GUXhFbktSc1NlRXBpNUthTEtSWi02UXZQNlBFc3REeEUxYjZCY19ZNHExTW16UXRpZkJTYl83TA?oc=5",
+          "published": "2026-12-25T17:53:56+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "경찰·소방 당국, '성탄절 비극' 장흥 주택 화재 원인규명 착수",
+          "summary": "경찰·소방 당국, '성탄절 비극' 장흥 주택 화재 원인규명 착수 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LY3FDUk12eDRVbjlTYzA4OHNqeFp0NGpiUnB1TXhPRlJ4cWpzQnpFby1VU3d5bTJzel8ycXlrcEJGQUNrdHJxblZ6TEV5NEZGT1ZiYU9SREFhZmtrcXhNTtIBYEFVX3lxTE1LY3FDUk12eDRVbjlTYzA4OHNqeFp0NGpiUnB1TXhPRlJ4cWpzQnpFby1VU3d5bTJzel8ycXlrcEJGQUNrdHJxblZ6TEV5NEZGT1ZiYU9SREFhZmtrcXhNTg?oc=5",
+          "published": "2026-12-26T07:19:08+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[속보] 서울 송파구 삼전동 빌라서 불…대응 1단계 발령",
+          "summary": "[속보] 서울 송파구 삼전동 빌라서 불…대응 1단계 발령 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqN2phTGlRQzh3X1VOTTh1SGJIUVIyS3h2X3hsd0NDZjVCeWdKU1g4bnpxYjVRUVJJQS14NWtPNW9YOFdybTZybkFGYldGWFFCNHVrY2p6WlRfdFU1cEN4bdIBYEFVX3lxTFBqN2phTGlRQzh3X1VOTTh1SGJIUVIyS3h2X3hsd0NDZjVCeWdKU1g4bnpxYjVRUVJJQS14NWtPNW9YOFdybTZybkFGYldGWFFCNHVrY2p6WlRfdFU1cEN4bQ?oc=5",
+          "published": "2026-12-25T17:28:52+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "송파구 빌라화재로 7명 부상·이재민 발생…2시간만 완진(종합3보)",
+          "summary": "송파구 빌라화재로 7명 부상·이재민 발생…2시간만 완진(종합3보) 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiNXMwZjNUNXNZV19XWkptVHpMZlRmRjFKU2gtTkh0c3piNjZpVXlzYW5YSGVjc2tmcG9Xb1ZDS2NaRnZPci1lT21YNmZ5Nm00STY1UHQ1MWNEUEh0M1M5a9IBYEFVX3lxTFBiNXMwZjNUNXNZV19XWkptVHpMZlRmRjFKU2gtTkh0c3piNjZpVXlzYW5YSGVjc2tmcG9Xb1ZDS2NaRnZPci1lT21YNmZ5Nm00STY1UHQ1MWNEUEh0M1M5aw?oc=5",
+          "published": "2026-12-25T19:45:33+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "서울 송파구 삼전동 빌라 화재…7명 부상",
+          "summary": "서울 송파구 삼전동 빌라 화재…7명 부상 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDM3liSDlHMHVEVFhWVGdXaDhyd3N2SFVwT1VxMWp6S3drd2FVRXZGb1d6cUtFdm8zRmZoSW5QVE4xc0ZzQnRnMVhQRm1RSDZuNWw1VWtJY0N3ZVBLeWt1SNIBYEFVX3lxTFBDM3liSDlHMHVEVFhWVGdXaDhyd3N2SFVwT1VxMWp6S3drd2FVRXZGb1d6cUtFdm8zRmZoSW5QVE4xc0ZzQnRnMVhQRm1RSDZuNWw1VWtJY0N3ZVBLeWt1SA?oc=5",
+          "published": "2026-12-25T19:06:17+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "송파구 빌라 화재로 7명 부상…2시간 만에 완진",
+          "summary": "송파구 빌라 화재로 7명 부상…2시간 만에 완진 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LZkhDdzBxNm02WnB3cjhmNC1wTmdlYVRzbEVSMjFWVFF2RkhfcmRnOTFvNmdUVUc1czFweDhNT0pxREc0Z0NLR2RuSW84ZTVVamdfSXdNSXRYYUE4akMwedIBYEFVX3lxTE9LZkhDdzBxNm02WnB3cjhmNC1wTmdlYVRzbEVSMjFWVFF2RkhfcmRnOTFvNmdUVUc1czFweDhNT0pxREc0Z0NLR2RuSW84ZTVVamdfSXdNSXRYYUE4akMweQ?oc=5",
+          "published": "2026-12-25T21:18:40+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "크리스마스의 비극…100년된 목조 주택에 불, 장애인 가정 초등 3남매 숨져",
+          "summary": "크리스마스의 비극…100년된 목조 주택에 불, 장애인 가정 초등 3남매 숨져 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ZSlRiZ2t1NXA1U1k0UFI4ZW9yMDdNMDVZVXJVM2lYMzhxQi1Za3QzSmktY21mR1J2UnR4RFRBUmZRVmszSFE?oc=5",
+          "published": "2026-12-25T14:53:58+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "[속보] 송파 빌라 화재 부상자 7명으로 늘어…큰 불길 잡혀",
+          "summary": "[속보] 송파 빌라 화재 부상자 7명으로 늘어…큰 불길 잡혀 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9wd3Q2emdiVnAyX2l0N3ZqdnpjME9xWU1FbXBTT0VoNU9ILTJBcXltSE5EWFZwRGJPWXBRaHBxWXNMNEpYTXc?oc=5",
+          "published": "2026-12-25T17:42:21+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "[속보] 송파 빌라 화재로 2명 병원 이송…주민 20여명 옥상 대피",
+          "summary": "[속보] 송파 빌라 화재로 2명 병원 이송…주민 20여명 옥상 대피 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84NjFEWkVGREQ4aDlQdFB5UXZtODY0WFRQLUZ1TnV3eHpyeUhnNGdNWXNEczVBVThMRnJFbjQ2cXVnZWFrQkE?oc=5",
+          "published": "2026-12-25T17:50:06+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "한준호 장관, 송파구 공동주택 화재에 긴급지시…인명구조 총력",
+          "summary": "한준호 장관, 송파구 공동주택 화재에 긴급지시…인명구조 총력 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xaG1JeDhkMTNMb2JkZGhWU0FBZXFzdWRiWENnR0VUbUp2RzFPeHhoVTNZOTFaeVV4RG5DVHQtQmxEMy16MTBTa3VHWkVweHR3TmZkb2ZXTjF4a0ktUmljSGI1MXNEeWxLMWfSAW9BVV95cUxQdTlUbDQ4MjF6bG16UHZEWHlrNG8teHNDaC1DRFJ0RXhIOTVVWUhXRnhSMGZHd0xqX05vRjhIdHBRNklLUGFzVFJBelk0czY4Z1FhQ3lDS3FUUUpveExPWjg2aERUa1pqc1BsWm9XdGM?oc=5",
+          "published": "2026-12-25T18:24:04+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "송파구 공동주택 화재 주민 21명 구조…오세훈, 임시거처·지원 지시",
+          "summary": "송파구 공동주택 화재 주민 21명 구조…오세훈, 임시거처·지원 지시 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rc0IxeTl2Um9rZ3JYODIyY1VIcE5DWXZoeFFEZlhVeDlhVjlqZjkyS2Nsbi04TXVwTDdtaEw3OGhlWUtidC1SWVlNakVvLU9XM2d5ZmU3dEo5dUFMVFFUUGlTR0NNaG5GcmfSAW9BVV95cUxPbDY3TjVSVjNRb2VuaV9HT1BUX3pSSHp3bzB3NmIxRUtXYXlnYWtTR0RDVmJEdFNWaUxDQnBqSTVUYmIwZFliVjh3V0U0UEhMOGlNYnBtRGg4QUd3NDBtcEpWN3Z1b3oxcVp4YWI5N0k?oc=5",
+          "published": "2026-12-25T18:22:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "성탄절 비극…장흥 주택 불로 초등생 삼남매 숨져",
+          "summary": "성탄절 비극…장흥 주택 불로 초등생 삼남매 숨져 이데일리TV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3cGl6bnJUWDktNGtVQUZwZm5DYml2ajBPdl9SRG1fNk1hZFJPUEhXTjM5WVp4YkcycXRNbHBBVjc3SjZMRWpMT3h6UF85R0JJQS1mSERyVXZsQ0tvTGg2MUw5ZHZ2eDR0UE94Wk55MF9yUGxjRjJQSEpDOA?oc=5",
+          "published": "2026-12-25T14:57:19+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "성탄절 장흥 주택서 불…초등생 삼남매 끝내 숨져",
+          "summary": "성탄절 장흥 주택서 불…초등생 삼남매 끝내 숨져 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjlBbHFxRWl2VUk2N0lBOVlRUXZUTktiMk5IZFAweXoxeFdHQjdmTE1fa1VPOWpNOFJMUnhXcHhBTV94RkJRUjFaRktpOUVfU3QzNFpaT3ZIREMxUjJuVThiYWlSZVJHamNTSHdzNlk3N3hFVFhkRG9HLU43M3V5OQ?oc=5",
+          "published": "2026-12-25T14:37:33+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "한준호, 성탄절 송파구 아파트 화재에 \"가용 인력·장비 총동원\" 긴급지시",
+          "summary": "한준호, 성탄절 송파구 아파트 화재에 \"가용 인력·장비 총동원\" 긴급지시 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQalR2dmNZU2lMQkJsYVBwZjRQbkhlUnlWM0lubW5yWW5yTE0zRTdHeW92cU5vUlNIbUdrX0pBZDg5SFJzY05rSXpKOFZzcG1vQnRwMmxIR3ZpeXc5MFRTQTF2VHVqdHVmTTVMOUxKakZlSWtONzdrbW9MYlRqZnhNZQ?oc=5",
+          "published": "2026-12-25T18:56:05+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "오세훈 시장, 송파 화재에 \"피해 주민 주거 지원 만전\"",
+          "summary": "오세훈 시장, 송파 화재에 \"피해 주민 주거 지원 만전\" 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWjdNUHlXRUYwRnRUUkctZU1FQS0wemgxQU1UN2kxc3NWU19YUmZPeFpodlpTSnBpWkdXcDdUQWZSSm8xNUFudE1zTUV2U0pQLXlsX0tIMVF0a1k3eFNiY1UyNXZhNXp6d0hFY2RtbDY0emN0Mk00TGs2RGVXdzgtbA?oc=5",
+          "published": "2026-12-25T19:05:23+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "송파구 다세대주택 화재, 큰 불길 잡혀…4명 병원 이송(종합)",
+          "summary": "송파구 다세대주택 화재, 큰 불길 잡혀…4명 병원 이송(종합) 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOekh0a29lcUhjU0hPQzZFbU1qVmFEOWFta2E1MUpKWE9xSW82TlF5UFJUbFY3UlZlbjhRQ0hWX1dHU1pLMU9wMmR4YW1EclRram1PLTNUXzVVc0NyM2hTTE1la0QwNjhHbTV1SzZ3R2pyam51clZUTzhvekIxNjFpbA?oc=5",
+          "published": "2026-12-25T18:11:11+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "성탄절 송파구 다세대주택서 화재…韓 총리 \"소방력 총동원\" 긴급지시",
+          "summary": "성탄절 송파구 다세대주택서 화재…韓 총리 \"소방력 총동원\" 긴급지시 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVBmWUNFVXJBbTZpSU5ZUmw1Yl9BX2RhRkF5dG9zTVlQOFBGdktUcFdBWmZLYW4zTTAxZVNlTGxvMkdqaUFJcllhS09pYmU5RVlfREZrRW1XdVRYZDN2cjA5R1FYSG8tZW8wUnJWdFJIUGtZekFkMWx4SlJ0NFpmag?oc=5",
+          "published": "2026-12-25T17:47:58+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "성탄절 장흥 주택서 불…11·8·7세 삼남매 모두 숨져(종합)",
+          "summary": "성탄절 장흥 주택서 불…11·8·7세 삼남매 모두 숨져(종합) 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96RE91RmQya2V6cXRYd0pFdm1BcERyZkE0STdXNy1TdXd3R19LbWlSYUN0Zkh0dU9pVnl1OW9mdlFoRDJ4UUVzeWkxbVNtby15ajdBa3NPS0FoZnNkanI0?oc=5",
+          "published": "2026-12-25T14:14:25+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "성탄절 송파구 주택 화재 2시간 만에 완진…21명 구조·7명 경상(종합2보)",
+          "summary": "성탄절 송파구 주택 화재 2시간 만에 완진…21명 구조·7명 경상(종합2보) 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41MWotcFhLVFhIeXlYcElPR1ZxeDhYaV85Ym9zczJ2OVhCNlNwQVlYbGxnQVFLWTBGdlZiX0IzZmVlRy1Nc1I2RUlXbTdWWnpKcDlDWmNEWTR6bzNxOENuZ2U2M1I?oc=5",
+          "published": "2026-12-25T18:41:23+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "성탄절 장흥 목조주택 화재로 삼남매 숨져…모두 화장실서 발견(종합2보)",
+          "summary": "성탄절 장흥 목조주택 화재로 삼남매 숨져…모두 화장실서 발견(종합2보) 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14LURSRnppb2wzY0VqYkJNZFZtVHdGQjRTN2JQenN5UjY3NVVHNm5jUHV0aTBTRmVDNUQtckFRZE5TQWRhcEJzVWUyZmZBNEY5MlpwcFhwZVFIZnF3VlNJ?oc=5",
+          "published": "2026-12-25T15:57:21+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "장흥 3남매 숨진 주택 화재…소방 \"방에서 발화 추정\"",
+          "summary": "장흥 3남매 숨진 주택 화재…소방 \"방에서 발화 추정\" 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1SDdnTlRwZUU2bWw5VkhhaXRMb0RxQWcyUlpFVHg3UExLV2xCbnFTVi1RbXFWTjdyVk9feVN6RzZpWXlLenRpb2htdm4wa0taZlNJUFJ3SHNxY0RFNW92MNIBeEFVX3lxTFBVZjBWTVFWaHQyT2hDZmQzc1hjMk1uRWFzbXdYVzQyVmE3T1BTM0xNWldPcG5UbUNsMG1YOU05SVFvTUlnSnZWMVZFVDlZS1NKa1dKUlZLSmlOWXRvazBocEhnZVdhTndrYlFZM25NVGlZeFRlQU8wbQ?oc=5",
+          "published": "2026-12-25T18:41:01+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "서울 송파구 삼전동 다세대주택서 불…대응 1단계",
+          "summary": "서울 송파구 삼전동 다세대주택서 불…대응 1단계 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5venhEaExQd2ctb29mM3dUVTlJSjRKZzZzOHVXdlNFMUYyRDhhQTdKeGlvSE11RlJYcUNEdEZQMjJtZm5uVzNJOXN1bGdIcjZxTkc3TjlodV8tRWwxdkNTeXhITW4tcDQ5MUtHOU5JVGdxQklSSjNxQ9IBeEFVX3lxTE5venhEaExQd2ctb29mM3dUVTlJSjRKZzZzOHVXdlNFMUYyRDhhQTdKeGlvSE11RlJYcUNEdEZQMjJtZm5uVzNJOXN1bGdIcjZxTkc3TjlodV8tRWwxdkNTeXhITW4tcDQ5MUtHOU5JVGdxQklSSjNxQw?oc=5",
+          "published": "2026-12-25T17:30:21+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "송파 다세대주택 화재 정리 단계…부상자 7명 생명엔 이상 없어",
+          "summary": "송파 다세대주택 화재 정리 단계…부상자 7명 생명엔 이상 없어 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqVVp4STFNTEdnNW9tVmppZUNHRmJ5ZGRtbHZ5T1FocjBBOHJFTFZhOHZSc0UtNTNna1VaTFozNHVaTjVwcTVqYmpMWW81eXlpSWkyd09LNFh6OTVaY3MyTVdycDljVkk1UjFqTWF6MS15SGdYbWZJVNIBeEFVX3lxTFBqVVp4STFNTEdnNW9tVmppZUNHRmJ5ZGRtbHZ5T1FocjBBOHJFTFZhOHZSc0UtNTNna1VaTFozNHVaTjVwcTVqYmpMWW81eXlpSWkyd09LNFh6OTVaY3MyTVdycDljVkk1UjFqTWF6MS15SGdYbWZJVA?oc=5",
+          "published": "2026-12-25T18:37:09+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "송파구 7층짜리 공동주택서 불…2명 연기흡입으로 이송(종합)",
+          "summary": "송파구 7층짜리 공동주택서 불…2명 연기흡입으로 이송(종합) 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UdXBkN2xYSmpidE93eXA3NHVRSUhWVDM0Q2taUTFTWnB1eXhXN3lDaXBSTXZud3YyN3VtWEJSZm9fSzFpanc5ejNZc2MxdTh2bG5DNWFrTUFxdTF3YklOd3ByTjBncWxqRng4Z1RXdklhZnJNRFV4aNIBeEFVX3lxTE9UdXBkN2xYSmpidE93eXA3NHVRSUhWVDM0Q2taUTFTWnB1eXhXN3lDaXBSTXZud3YyN3VtWEJSZm9fSzFpanc5ejNZc2MxdTh2bG5DNWFrTUFxdTF3YklOd3ByTjBncWxqRng4Z1RXdklhZnJNRFV4aA?oc=5",
+          "published": "2026-12-25T17:59:32+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "성탄절 송파 다세대주택 화재 2시간만 완진…7명 부상(종합)",
+          "summary": "성탄절 송파 다세대주택 화재 2시간만 완진…7명 부상(종합) 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uNkx5bHQ5OXdvdFk5R2pqZFVlUWxkaXFkejBTN3N6RWk0LUg5aW1WTnp4ZHVTQWtNVEVxd0c1MnNfbTVKLWVmV1U0OXVpM0I0SEgway1LbVJ4NjE0ODZvMGRrcVFYLWxEZnhwajR6WWRXNDZZcUw3aNIBeEFVX3lxTE9uNkx5bHQ5OXdvdFk5R2pqZFVlUWxkaXFkejBTN3N6RWk0LUg5aW1WTnp4ZHVTQWtNVEVxd0c1MnNfbTVKLWVmV1U0OXVpM0I0SEgway1LbVJ4NjE0ODZvMGRrcVFYLWxEZnhwajR6WWRXNDZZcUw3aA?oc=5",
+          "published": "2026-12-25T19:31:27+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "크리스마스 비극, 장흥서 주택 화재…초등생 3남매 사망",
+          "summary": "크리스마스 비극, 장흥서 주택 화재…초등생 3남매 사망 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wTzJwNGJFZXJTdmZKeW9qVXl0Ny1Ob0lOcURFdnVqMGk0dWtPVi1sM09QX3llWklVdUh0NVFYV05FaXREYzY4TGFuOGd6am9zX1d6UDJ6eVY4anRXNHhIZUVvTE4zNUhDNWhzbVpfUGpQdnc4U1dfS9IBeEFVX3lxTE5wTzJwNGJFZXJTdmZKeW9qVXl0Ny1Ob0lOcURFdnVqMGk0dWtPVi1sM09QX3llWklVdUh0NVFYV05FaXREYzY4TGFuOGd6am9zX1d6UDJ6eVY4anRXNHhIZUVvTE4zNUhDNWhzbVpfUGpQdnc4U1dfSw?oc=5",
+          "published": "2026-12-25T14:07:31+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "성탄절 서울 송파구 다세대주택서 화재…소방 대응 1단계 발령",
+          "summary": "성탄절 서울 송파구 다세대주택서 화재…소방 대응 1단계 발령 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acmNzdHFlang0bjFyZ0hiNVZ2NTVTYW5aZG03eE1vcjhER1Y1aUtaeXFGaWNqYkFqaTk2cFotRko5dTB4NEl0SEN5cGRrb240REI0ajBZcFBrZw?oc=5",
+          "published": "2026-12-25T17:39:39+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "성탄절 서울 송파구 다세대주택서 화재…소방 대응 1단계 발령",
+          "summary": "성탄절 서울 송파구 다세대주택서 화재…소방 대응 1단계 발령 부산파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91c2cxaWJocTFRbEdkaVQ3N09aRUdJWHVGekhyMENYczNvMWFqanhHUGItcF94bDZ2d2JDbkQyOVNxZDA1djNuM1V6VUZDSVBuQXhERzl2VmQ0M1d5?oc=5",
+          "published": "2026-12-25T17:39:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "성탄절 장흥 목조주택 화재, 발화 지점 규명 나서",
+          "summary": "성탄절 장흥 목조주택 화재, 발화 지점 규명 나서 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qOWQxajhHN2dSVkgtLU9sQXhuMzc2OXVpNjFMTkVWYjdNYjd2SE0xaVV6TWNxOTliX3FHc3hPMWtZdzB2ZkdRTjdNVzJOVHlZU04yVGttZGlTQQ?oc=5",
+          "published": "2026-12-26T09:37:25+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "송파구 공동주택 화재로 영유아 3명 등 7명 부상…2시간 만에 완진(종합2보)",
+          "summary": "송파구 공동주택 화재로 영유아 3명 등 7명 부상…2시간 만에 완진(종합2보) 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUXN5b1dyaWx4VFJ1R2p1U1puc1RVYXJ1eFI5TVlsSURUcDdCXzBtZHl6YWhvdTVmX2Z1WFNYRXY2empLOGFiU0VXdWtRY2twVTJxbkE5dk5RQQ?oc=5",
+          "published": "2026-12-25T20:13:17+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "불길 피해 주민 20여명 옥상으로…송파구 공동주택 화재로 2명 이송(종합)",
+          "summary": "불길 피해 주민 20여명 옥상으로…송파구 공동주택 화재로 2명 이송(종합) 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RQnd4SkE0cFJqWVl6dlkwNjNXNmdGR0ZuOXhzZGZpVlNyX0Y0RDhVNzlIeUhPTDBkRVR3YlNUM0tRNlFsaTF3cDAwSGdmU2NqcFNCZjNCenEydw?oc=5",
+          "published": "2026-12-25T18:07:08+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "장흥 삼남매 앗아간 불길…성탄절의 비극",
+          "summary": "장흥 삼남매 앗아간 불길…성탄절의 비극 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jRFZnMkdSc21sa2t0TUxRQlEwZS1FOGlwaDNrby0tcmlsdTBhOTMzYmN6aFlVa0xHV0JrODNESWd6Qm1IUGtsc1ZPQVVCajhuOHlrektvVUR5Zw?oc=5",
+          "published": "2026-12-26T09:05:30+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "불길 피해 주민 20여명 옥상으로…송파구 공동주택 화재로 2명 이송(종합)",
+          "summary": "불길 피해 주민 20여명 옥상으로…송파구 공동주택 화재로 2명 이송(종합) 부산파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5RThicEplMDJESThWV1JUUUNtS1dPWnFVWF9YeHV6aUJHT0pYNkZCbWJWWWEwdUZBaVBYeE9wZWREeEVUTXRKVU55R2FNaEYwemQ3eEFCTVBnRzVD?oc=5",
+          "published": "2026-12-25T18:07:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "송파구 공동주택 화재로 영유아 3명 등 7명 부상…2시간 만에 완진(종합2보)",
+          "summary": "송파구 공동주택 화재로 영유아 3명 등 7명 부상…2시간 만에 완진(종합2보) 부산파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rYktuUzZ2MWJvUk9rcnNXZ1NVZERJeTg0Z3BFd0JqTGFSZmhCdmdkNlotX0JLOFBpVTdxbHo0WkcxZmIyYUJGRlFLaUVoTTRMbWNaV0MyUzdSRlp2?oc=5",
+          "published": "2026-12-25T20:13:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "오세훈 \"송파 화재 피해 주민 주거 안정에 만전\"",
+          "summary": "오세훈 \"송파 화재 피해 주민 주거 안정에 만전\" 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iMEFxbWpEZS1tMHBGME12d0V4S3lmdUF6MERhakZhNkdVaUNGU1NvX0dDajNEc0l2XzRmTWlidWQ3WVZHanlpT3hCZmZNSVZ6NGZkNXNHaE5WQQ?oc=5",
+          "published": "2026-12-25T18:32:45+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "성탄절 화재 비극… 초등생 3남매 숨져(종합)",
+          "summary": "성탄절 화재 비극… 초등생 3남매 숨져(종합) Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakJVWGo3ZnI5alBGeXZMM21Qa2lYV3JBbWlJdkx0dFRlZ0NTY0ZaenBjUlVEQmlTVTJ5ZjQ3Tnk5RGstQ3FyR2JPX3ZnUXd6azFxRVZ4UXZ4bFljQXZkR3dqTW4xMjRUSGJYRHZxcTRxWm5wbDdFM3RCc081amNkaFBSSUdEV3cxdlHSAZ4BQVVfeXFMUFducHJWSl9yWVhzXzZmZ09icW91MFNCSzdPTGF5aUxta016Z1JWelVDaWN2OC01S05aXzVBSTlGUzB2RW1wNzRzOVF3a3lBVFZtRURrUjRvdmpFNVlVTVFaRUVEclBTeEFaQUlwdFNDeFQ4dUdZS1ZFc1Y2V0otZmdNQmJQRVNVakJydXh3Nl9ZXzBZN2M4RzZBbHNYekE?oc=5",
+          "published": "2026-12-25T17:18:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "[속보] 송파 빌라 피해 확산…화재 부상자 7명으로 늘어",
+          "summary": "[속보] 송파 빌라 피해 확산…화재 부상자 7명으로 늘어 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XZHVGSEZCU0FwZ09KVVpVR29maHdUT1JiVHY2WV9VNTVWYk5OUnJTU2JrVjR3M29NS1EwWk5ySV9aQ01JVlo0dmVxVUtqM1gzUTdwNENn?oc=5",
+          "published": "2026-12-25T18:12:06+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "[속보] 성탄절 장흥군 주택서 화재…초등생 3명 심정지 이송",
+          "summary": "[속보] 성탄절 장흥군 주택서 화재…초등생 3명 심정지 이송 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4MnhHTTlBSk8xdTRZcUM4YmgyNjgyWS1rQ2Z1SGV5eC1MS3dicG9WcFZMRVJBZkZYTnhaYWxoZ3AxbGd6eUNEZ1pqbldwY0JEeFZWNUp3?oc=5",
+          "published": "2026-12-25T13:38:02+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "[속보] 서울 송파구 삼전동 빌라서 불…검은 연기 솟구쳐",
+          "summary": "[속보] 서울 송파구 삼전동 빌라서 불…검은 연기 솟구쳐 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qMEJwajMxRHVBNTA5NnpTdjRzSThaSUJ3LWluWGNha3M5MFNZMEZfcnZEQW5NMlVLbmJjNGp5VXNRdk5UM1dQdjdTa19xdHNPb2JWbVhn?oc=5",
+          "published": "2026-12-25T17:31:01+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "韓총리, 송파구 화재에 “가용 소방력·장비 총동원” 긴급지시",
+          "summary": "韓총리, 송파구 화재에 “가용 소방력·장비 총동원” 긴급지시 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wQ3ZhaURINWpvZENhY2pBRHkxdlM0TzFfb1ZDak1SOHlkVVBQQXIwb2wtZDZIM3NndDlPZWVGSnhCdUJqSUdmc3dFcjkxVjlEVTRtY1pR?oc=5",
+          "published": "2026-12-25T17:39:50+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "송파구 다세대주택 화재에…한준호 행안부 장관 “인명구조 총력” 당부",
+          "summary": "송파구 다세대주택 화재에…한준호 행안부 장관 “인명구조 총력” 당부 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13aDQ0X29rTTR2UFgyTnN5QUZ4a29sMGkxdTJwOC1yeXhpcXkzbHNWTk1ZaU5MWkVGdW40cjNfcUpuYk9raFhmaHRDSm1XdWxKeVlOWEFn?oc=5",
+          "published": "2026-12-25T17:53:31+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "‘성탄절 비극’ 장흥군 주택 화재로 초등생 남매 3명 숨져(종합)",
+          "summary": "‘성탄절 비극’ 장흥군 주택 화재로 초등생 남매 3명 숨져(종합) 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54LU9HbkQtNGhBY1hiTmhFUHdDMk0xQi1jbGRiREdFMWpaMFpMXzZDZG9ISW5TMS01Zi1LOVVWdlh4ZHpoYjBCYzIxVnQ2VVQtQl81TFlB?oc=5",
+          "published": "2026-12-25T15:16:36+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "송파 화재 피해 확산에…오세훈 서울시장 “긴급구호·주거 안정 만전”",
+          "summary": "송파 화재 피해 확산에…오세훈 서울시장 “긴급구호·주거 안정 만전” 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WXViQmduUzZ3SmFNNm40c2xSdDZVR0poaXA4WURLSms4Z0FyNGo3cWp6UDhKRDVHUE1HLWFaUzg5d0ZmeEdyYWhCNks1TjhXNThzc0xn?oc=5",
+          "published": "2026-12-25T18:32:19+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "송파구 빌라 화재 2시간 만에 완진…“이재민 숙소 마련”",
+          "summary": "송파구 빌라 화재 2시간 만에 완진…“이재민 숙소 마련” 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qQmhFWFNyVzVJbUdsVEFFalg5cmRxck1sTHVWbjFkYnplYkRQNU9tSkR3bFhhOU83YTVqOTZsOUtCaEVJZFlfbjRhdzFvM2I3czdXVHpn?oc=5",
+          "published": "2026-12-25T18:46:45+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "송파구 빌라 화재 ‘완진’…7명 부상·이재민 발생",
+          "summary": "송파구 빌라 화재 ‘완진’…7명 부상·이재민 발생 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEX0RsMnVrTEM1QVRrN0hjWE85cnlTaWZIOWF2bGdBRUFoZmtXUnJiNXZ2N09xNGRBelRZbV94M0JXN29FeFVESWFVbzVpRVJubjdlTnJR?oc=5",
+          "published": "2026-12-25T19:51:01+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
+      "category": "bank",
+      "score": 49,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 9,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
+          "summary": "예대 금리차, 1998년 이후 최저 연체율은 4년 만에 두 배 껑충은행들의 실적 악화 우려가 커지고 있다. 예대 금리 차이가 28년 만에 가장 낮은 수준으로 줄어든 영향이다. 26..",
+          "link": "https://www.mk.co.kr/news/economy/12243112",
+          "published": "2026-12-26T09:05:45+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "마진 줄고 연체 늘고…금리 상승에 은행권 한숨",
+          "summary": "마진 줄고 연체 늘고…금리 상승에 은행권 한숨 이데일리TV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFcUV4LVlIRGZ2Mml4bV9sallKYjFxSUtjcmVPWGw3WmdDMzQyX2FtQ0I2aHlnUGoxU2pCaTBRU3ZKR0I1bTNUZHJHbTh2U0haVkRaTmpJeWhManN1bG5Nc2pFbHNsWDZMZFJKclNSdFI1UV9zVmQ1YnkwZw?oc=5",
+          "published": "2026-12-26T08:36:02+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "외국인 11.5조 '팔자'에 코스피 비중 37%...\"8개월래 최저치\"",
+      "category": "market",
+      "score": 47,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "외국인 11.5조 '팔자'에 코스피 비중 37%...\"8개월래 최저치\"",
+          "summary": "외국인 11.5조 '팔자'에 코스피 비중 37%...\"8개월래 최저치\" 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4REdNNXRZMHZCQlgyNmd5MHRWZUk5NFhQcFRmUHVCdWdVdHBkYThCbWlMWUtrZE1BaVhTaHZuaDNjeFd5MkdKVW9DM1dfYkZmZGpoVXNfYUUtZw?oc=5",
+          "published": "2026-12-26T09:05:28+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "외국인 ‘팔자’에 코스피 보유 비중 8개월 만에 최저",
+          "summary": "외국인 ‘팔자’에 코스피 보유 비중 8개월 만에 최저 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EazZjZDFqSlE0UGNCd2tDSm1Kc3k3cmRGN3NXa0pMUlpNbE1jZGgtcnVDbmlJZVlna0Z4N0NIdkt6LVdnQ0swcHlTd2VsVjRHOHFXVmF3?oc=5",
+          "published": "2026-12-26T09:23:50+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[다음주 한국은행 및 금융위·금감원 일정]",
+      "category": "rate",
+      "score": 46,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 11,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[다음주 한국은행 및 금융위·금감원 일정]",
+          "summary": "[다음주 한국은행 및 금융위·금감원 일정] 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OcGVuNFMxMjI1c0p3RG1OZ0VRdXlvX0YxUlBTVzBkc1FYeFJ3MENHcmdjMEFqQURSemRERDVoRlNIUnJRcnZLNUJHRVQwOGlNU0lPSXlHWW9IdGNrMlhDblNveUpSbVF4a1pYYVNPb1rSAXRBVV95cUxNYkViSXVLclE2UW1sdDBvanNCc0tPRnBfSmVBSl8tWmVoNmlob2dYamRjM2dJa3AteHlSbDl5bUdPcS1oa01wRUZmUk9uN3FtdVljSVY3RDBCLVd2VWpoZ1d0V1NVSTR4bFlkeld2YW9uQk9LVA?oc=5",
+          "published": "2026-12-26T08:00:24+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "경제통계2국 국민소득총괄팀 통계조사보조원 채용 안내 | 공지사항(상세) | 뉴스/정보",
+      "category": "youth",
+      "score": 45,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 15,
+        "키워드": 5,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": true,
+      "articles": [
+        {
+          "source_id": "bok",
+          "source": "한국은행",
+          "tier": "S",
+          "source_score": 80,
+          "official": true,
+          "title": "경제통계2국 국민소득총괄팀 통계조사보조원 채용 안내 | 공지사항(상세) | 뉴스/정보",
+          "summary": "경제통계2국 국민소득총괄팀 통계조사보조원 채용 안내 | 공지사항(상세) | 뉴스/정보 bok.or.kr",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1FvQ1BtOXdEWk1zazNVN1FwQW1vWEhpV2xrZFRzdDR1RVZkM3lWeWpKZGloemhGRzZYTmdQUlh5cng4TXU2cTBOZUNXSjVvaHZPdGRJOWhaT2RNdjRDVWplcXRjUUxsaFBEWFpQekNJZjk1alVuZUNVeFM1ajJmQ29ZVEg?oc=5",
+          "published": "2026-12-25T12:04:26+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "성탄절 해운대서 일가족 태운 택시 돌진…8명 중경상",
+      "category": "market",
+      "score": 45,
+      "detail": {
+        "보도량": 20,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 4,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "성탄절 해운대서 일가족 태운 택시 돌진…8명 중경상",
+          "summary": "성탄절 해운대서 일가족 태운 택시 돌진…8명 중경상 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JM1FUZGFKNEo5Nzh2alpYZ2N3RHFETkhPRW05VHZEcmR4WkhoTkowQ2FOenUzQk9GVjlIYTJyQXlVWkRTY0tOOFIxMFpYaDRiWlhCczU3a092WG1kaTRBWWdINzhXVnplaHZr0gFwQVVfeXFMT1JYdnNUYmdWMmZUemhzYnZNNkh5S0d2ZUlpYkJlRFpsakU4dGJiRmgzcFc3MVg0ZzhOTk1iLVdwR2JIekNkWnY1WElSbFYwU0FrZU1jaHh4VUNrQlF0T09IU2xGQ0xoREItbDJ5ZEFVbA?oc=5",
+          "published": "2026-12-26T09:14:36+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "성탄절 해운대서 택시가 펜스 들이받아…일가족·외국인 등 8명 부상",
+          "summary": "성탄절 해운대서 택시가 펜스 들이받아…일가족·외국인 등 8명 부상 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWW4tWW50T2ItbXlPWlRRNmNrUHRGME1MVF9VUTlxdjdUZm9Hb0IxZ3MtaElhWmxpWlhQS0RXNm9Kc1plaTBtc2c5c1NNMGxKbmo3YUpuSFV5RnBiREQwVzl1ODY1YXlPaWpqdzdzbXoyNkFJNXVGc2lhek5kS2hWSg?oc=5",
+          "published": "2026-12-25T18:57:04+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "부산 해운대서 택시가 전봇대·보행자 들이받아…7세 여아 등 8명 중경상",
+          "summary": "부산 해운대서 택시가 전봇대·보행자 들이받아…7세 여아 등 8명 중경상 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TWm5seXF6ZDMzZC1zQjRlOTFFdjdqdU1sbFNUODBsUG1QQ0M2Sm9rbERJRXNYdm9VZzVkU2pTRHJzeEFpYUxlZXBYWVVlWkJTLThDYjFCNEFOMldFNENR?oc=5",
+          "published": "2026-12-25T18:06:25+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "부산 해운대서 택시, 보행자·전봇대 '쾅'…중·경상 8명",
+          "summary": "부산 해운대서 택시, 보행자·전봇대 '쾅'…중·경상 8명 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DMDJJa0ZMSE51TC14MW5ROXZUUlhzeERiT0VpSkh5YXNzODhYLS05eFdEYTVobEVxTDBkRUFxb3YzVmJaamNuc1d2Mzc3bFdVMnJITEpNTUZGYXNmei1JSkQ2WnhLallETkhuaDFRY1QybHBadl93LdIBeEFVX3lxTE5DMDJJa0ZMSE51TC14MW5ROXZUUlhzeERiT0VpSkh5YXNzODhYLS05eFdEYTVobEVxTDBkRUFxb3YzVmJaamNuc1d2Mzc3bFdVMnJITEpNTUZGYXNmei1JSkQ2WnhLallETkhuaDFRY1QybHBadl93LQ?oc=5",
+          "published": "2026-12-25T18:11:48+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "부산 해운대서 택시, 보행자·전봇대 '쾅'…중·경상 8명(종합)",
+          "summary": "부산 해운대서 택시, 보행자·전봇대 '쾅'…중·경상 8명(종합) 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9idzIwMHRJeF9qVjZ6a0JMSUxnclVKQXBZVDhqbEdWZmk5cXUxY0s3bS1WWXRtQnl0bXVPaXJUVld0Vmp1enA2U2FmV0FnOGw2eWp6YkJLN01jUHJXZGlzbVJQZ294eGhiOXFXWEYxc1hhRGVCcERONtIBeEFVX3lxTE9idzIwMHRJeF9qVjZ6a0JMSUxnclVKQXBZVDhqbEdWZmk5cXUxY0s3bS1WWXRtQnl0bXVPaXJUVld0Vmp1enA2U2FmV0FnOGw2eWp6YkJLN01jUHJXZGlzbVJQZ294eGhiOXFXWEYxc1hhRGVCcERONg?oc=5",
+          "published": "2026-12-25T19:22:36+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’",
+      "category": "rate",
+      "score": 44,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 8,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’",
+          "summary": "누리엘 루비니 美뉴욕대 교수 인터뷰 美빅테크 막대한 이익 창출 연준이 기준금리 더 올려도 글로벌 투자 자금 미국으로 과잉 생산에 中경제 먹구름 잠재성장률 3%대 하락 우려 비트코인..",
+          "link": "https://www.mk.co.kr/news/economy/12243086",
+          "published": "2026-12-26T06:23:47+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+      "category": "market",
+      "score": 42,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 11,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+          "summary": "(",
+          "link": "https://www.yna.co.kr/view/AKR20261225043000002",
+          "published": "2026-12-25T15:44:45+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "“바질 키운다”던 중학교 동창 청년 농업인, 10억 받아 대마 제조",
+      "category": "youth",
+      "score": 41,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“바질 키운다”던 중학교 동창 청년 농업인, 10억 받아 대마 제조",
+          "summary": "“바질 키운다”던 중학교 동창 청년 농업인, 10억 받아 대마 제조 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RWjJWbDBJc2RwMkRXbEI0VzVwaTFpLS1zVnUwQUI5bF8wazd2UlhWaFItMTJFbVVlMmxwNGlqT3RLUGFwZ3c?oc=5",
+          "published": "2026-12-25T14:45:34+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "바질 키운다더니 지하 벙커서 대마 재배…10억 타낸 '청년 후계농' 실형",
+          "summary": "바질 키운다더니 지하 벙커서 대마 재배…10억 타낸 '청년 후계농' 실형 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KTXV5UTRNMXpjdlVuRmozYjRtc09uSy1pRlRiaVdFUG5QcmlGdjFpd2c4b1BPa0pjZmFub09qb0JEZldWMzM4T1k3LWltVjhTczMxV3N3?oc=5",
+          "published": "2026-12-25T10:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "\"전세금 4000만원 넣었는데 1900만원도 안 남았다\"…30대 직장인 울린 3배 레버리지",
+      "category": "estate",
+      "score": 41,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 6,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "\"전세금 4000만원 넣었는데 1900만원도 안 남았다\"…30대 직장인 울린 3배 레버리지",
+          "summary": "\"전세금 4000만원 넣었는데 1900만원도 안 남았다\"…30대 직장인 울린 3배 레버리지 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aVmpjSGhza01kMFpyOVBiZ3hkalBGVlZJc04xM3FDQlRjXzcxYU1meFBXVW9fZ3RVZEZxUHlnbWVLdzRDdlhHeENYZHRFWFd6ckxkeV9SeVkxUQ?oc=5",
+          "published": "2026-12-26T07:00:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "\"전세금 4000만원 넣었는데 1900만원도 안 남았다\"…30대 직장인 울린 3배 레버리지",
+          "summary": "\"전세금 4000만원 넣었는데 1900만원도 안 남았다\"…30대 직장인 울린 3배 레버리지 부산파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uWGRsZ1FabUk3cjZzTVh1MWRTOERKaVMxTm50emZrLWYzTnJLNnlyLW8yU1U5UTJLdUJENS1DYU5TcXROMXZTMm5pQmdDUm5iV09zUTYwRFRJVmhi?oc=5",
+          "published": "2026-12-26T07:00:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "“아내 몰래 전세금 4천만원 몰빵했는데 1900만원도 안 남아”…30대 직장인 눈물",
+          "summary": "“아내 몰래 전세금 4천만원 몰빵했는데 1900만원도 안 남아”…30대 직장인 눈물 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wR1RtVzl0R0tBNVBlanZKeHlsQXhzTlZlT1NwVFVrRGJiUUdwSGVzX1lLaDZsb1p2dVdQeU5JSTlWRDNadGp0WlN2QzJBVUQxQTRLSlZn?oc=5",
+          "published": "2026-12-26T09:15:18+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "경제교육 발간자료(목록) | 경제교육 | 업무별 정보 | 뉴스/정보",
+      "category": null,
+      "score": 40,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 15,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": true,
+      "articles": [
+        {
+          "source_id": "bok",
+          "source": "한국은행",
+          "tier": "S",
+          "source_score": 80,
+          "official": true,
+          "title": "경제교육 발간자료(목록) | 경제교육 | 업무별 정보 | 뉴스/정보",
+          "summary": "경제교육 발간자료(목록) | 경제교육 | 업무별 정보 | 뉴스/정보 bok.or.kr",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5obnV6NG90ZlNzRGJMQjZuWmEtRmluVXoxWXZKZm93ZlJtTUpidjdtVkFjZ0JBcjdoc241SnlDOW9DYTBRZDk1X3pEcUo4eFF2LVprSXRuT3N1RVBJMXBOdm5DbU82aEdYVTMyd2FaRk9Uck0?oc=5",
+          "published": "2026-12-25T10:58:01+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "오픈AI, AI기기 출시 채비…서울서도 마케팅 인력 채용",
+      "category": "youth",
+      "score": 40,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 9,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "오픈AI, AI기기 출시 채비…서울서도 마케팅 인력 채용",
+          "summary": "오픈AI, AI기기 출시 채비…서울서도 마케팅 인력 채용 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rdmNjRVlaX3J3eWNzYlBVN09TRFpRN01ZREFFQkQ5SUdxWV9OcWM4SWVFd1htWW02d0diT0J3NUJEQWFTT3d4V3FIa0xpLWpUTmZ0Smp6aXNvb3PSAWBBVV95cUxQR29OUzRiSl9Ma19Tci1pbjh1SDhHV2RBMjJ5M0hiYzZZci1EYWh2UmoxTzRsX0pNdnZOeWJENXAteXlEMUZ2azQyY3BCOXAwZWRvNDdtRWU4dlpDTHREeGo?oc=5",
+          "published": "2026-12-25T10:11:32+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "오픈AI, AI기기 출시 채비…韓·日 마케팅 인력 채용",
+          "summary": "오픈AI, AI기기 출시 채비…韓·日 마케팅 인력 채용 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVXR5NlpJSzJXRmZiUmhkdnZ0dVZnWDJXOXk3T0ttdlhsVHRIM0UycUJuLXVBeHdHVXViM3BWRlktd0pLZlU2Mzk1aVZDQ1FYV1l4ZXg4YXZRREF5bHZna1ZyQlRQeTh6TjhHSlY3Z3hfYTNuRVJMV1VUQTBFUGhEQQ?oc=5",
+          "published": "2026-12-25T11:00:38+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "350만원·밤 9시 출근에 새벽 6시 퇴근…라면공장 정규직에 6500명 몰려",
+      "category": "youth",
+      "score": 40,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 10,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "350만원·밤 9시 출근에 새벽 6시 퇴근…라면공장 정규직에 6500명 몰려",
+          "summary": "성장 온기 못미치는 고용시장 상반기 채용 4만 → 2만건 ‘뚝’ 정규직 비중 21%P 대폭 하락 첫 취업연령도 25세로 늦어져 정부 대책은 노인 일자리 집중 “민간 청년채용에 지원..",
+          "link": "https://www.mk.co.kr/news/economy/12243070",
+          "published": "2026-12-25T21:14:16+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "350만원·밤 9시 출근에 새벽 6시 퇴근…라면공장 정규직에 6500명 몰려",
+          "summary": "350만원·밤 9시 출근에 새벽 6시 퇴근…라면공장 정규직에 6500명 몰려 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fXzZfWl9BWVlZdFRJa1pleFJGdE9NWlh2TTJKWEdpdnpZejduUXMweXpPU1FvdmFvR201bGhDTG1YeFVqTFozOW1tVzVzeXdPMXc?oc=5",
+          "published": "2026-12-25T21:14:16+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "AI 해킹 4개월 새 91배 폭증…韓 은행 노린 '아르텍스' 공포",
+      "category": "bank",
+      "score": 40,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 7,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 15,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치",
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "AI 해킹 4개월 새 91배 폭증…韓 은행 노린 '아르텍스' 공포",
+          "summary": "AI 해킹 4개월 새 91배 폭증…韓 은행 노린 '아르텍스' 공포 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcmppYzJJY3lUVnBJM1BXSUR4cFZNdXpxM0MwbkFIeVN4VWJLOGxZYjAxVmRCQVhuSTlZdzlSRUZWeW1yNm1LeEdVcU05R05LemZGdzNUakRfdWQ3U05YSXM0R3ZORjVDYUYyVnpudERMd0I3MHFTNkFFcUZoNTc4dA?oc=5",
+          "published": "2026-12-25T09:53:36+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“신용점수는 낮은 게 좋은 겁니까”…고신용자가 이자 더 내는 카드론",
+      "category": "rate",
+      "score": 39,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“신용점수는 낮은 게 좋은 겁니까”…고신용자가 이자 더 내는 카드론",
+          "summary": "저신용자 0.5%P 하락할 때 고신용자 금리 1.2%p 올라 연체율 등 건전성 관리 부담정부의 포용금융 확대 기조에 따라 카드사들이 중·저신용자 대상 대출을 늘리면서 고신용자의 카..",
+          "link": "https://www.mk.co.kr/news/economy/12243082",
+          "published": "2026-12-26T06:22:21+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "\"은행·증권 시너지 높이고 AI·보안 강화\"",
+      "category": "bank",
+      "score": 39,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 11,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "\"은행·증권 시너지 높이고 AI·보안 강화\"",
+          "summary": "5대 금융그룹(KB·신한·하나·우리·NH농협금융)이 자본시장 강화와 디지털자산 선점, 인공지능 전환(AX), 포용금융에 초점을 맞춘 인사를 단행했다. 머니무브와 인공지능(AI) 에..",
+          "link": "https://www.mk.co.kr/news/economy/12242996",
+          "published": "2026-12-25T17:15:30+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "\"은행·증권 시너지 높이고 AI·보안 강화\"",
+          "summary": "\"은행·증권 시너지 높이고 AI·보안 강화\" 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA4SzJQLTJmSnJlYy11dmpqWWF0MEJpSFhBcmYydFFCSEVNcExmSmttZkVQLTVqUDFxZzAwZnhvRzRCak1BRkE?oc=5",
+          "published": "2026-12-25T17:15:30+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "월스트리트 투자은행들 \"금, 내년 20% 넘게 뛴다\"",
+      "category": "bank",
+      "score": 39,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 10,
+        "신선도": 7,
+        "기사 품질": 15,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치",
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "월스트리트 투자은행들 \"금, 내년 20% 넘게 뛴다\"",
+          "summary": "월스트리트 투자은행들 \"금, 내년 20% 넘게 뛴다\" 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pa2Y2UGI2ajMxY2wwMVdwOWppcDlwMnhyM0tjSjNacUFacVRmUnBIYnRmaTV1d1Vub0FhZFhVSTNFLUFCc1FKWUJUS3llZjFRc0RSWmU2anFKZw?oc=5",
+          "published": "2026-12-26T02:54:08+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "4개 정부 거친 에너지신산업, 법적 정의도 없이 표류…사업화 예산 0.3%뿐",
+      "category": "rate",
+      "score": 38,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 15,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치",
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "4개 정부 거친 에너지신산업, 법적 정의도 없이 표류…사업화 예산 0.3%뿐",
+          "summary": "4개 정부 거친 에너지신산업, 법적 정의도 없이 표류…사업화 예산 0.3%뿐 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tYXE3cG1GeGpYaWdyVGFFZFd1WWdZU2RhMmVZblRWMVU2a3FqT2N4bEp3Szd0ZHNRbUZhYUU1azJJekJsS3hTZEdFYTlPLWpGaVpfXzRB?oc=5",
+          "published": "2026-12-26T08:38:58+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
+      "category": "rate",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
+          "summary": "(서울=연합뉴스) 이세원 배영경 이도흔 기자 = 다음 주(12월 28일∼1월 1일)에는 한국 경제의 흐름을 나타내는 지난달 생산, 소비, 투자 ...",
+          "link": "https://www.yna.co.kr/view/AKR20261226016600002",
+          "published": "2026-12-26T08:54:16+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "고물가·고금리에 사라진 연말 특수…12월 숙박음식 카드이용액 급감",
+      "category": "rate",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "고물가·고금리에 사라진 연말 특수…12월 숙박음식 카드이용액 급감",
+          "summary": "고물가·고금리에 사라진 연말 특수…12월 숙박음식 카드이용액 급감 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tRXZ5Z29qTFFfUWNHNDJuZ3NEUmNrU18wTGhPTTc5dTNIMElWWmozbS1qOEtLWXZVVFdSbGplaHgwTk1qX19DcEJrcnNNMDBNc1F0TVRZMmlBdmJKNVA2MDNKMGtUN1FvOFd4YlUzeEU?oc=5",
+          "published": "2026-12-26T07:17:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "국금센터 \"내년 美 물가, 예상보다 빠르게 둔화할 가능성\"",
+      "category": "rate",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "국금센터 \"내년 美 물가, 예상보다 빠르게 둔화할 가능성\"",
+          "summary": "국금센터 \"내년 美 물가, 예상보다 빠르게 둔화할 가능성\" 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XdDhwQXdBWFdYRkRGMHc2RGg5dXhxbDY1eG80TkdfQ0d5VFEtbFM3Y09Wb1RTckZBVVA3OERMcDZkeTJPZW1kNkdWdFZ2NnlEQ3QyNGRKNm01bmJxYWtNblNsa0lHS0tGLU1NQWhjaGM?oc=5",
+          "published": "2026-12-26T08:03:19+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "3년 만에 최고 찍은 美 근원 물가…내년 추가 금리 인상 힘 실린다",
+      "category": "rate",
+      "score": 37,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 11,
+        "출처 품질": 10,
+        "신선도": 7,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "3년 만에 최고 찍은 美 근원 물가…내년 추가 금리 인상 힘 실린다",
+          "summary": "3년 만에 최고 찍은 美 근원 물가…내년 추가 금리 인상 힘 실린다 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wYkd0VWdQRWRYX0pPTGVPMXZjT2tWTG51X2NMVTk3ZmJJVUJENnFWemRWSEhoNEcyc2hIczhON216c3FkZU5FU3ZQalp4ZW1tdDBaem1HRHdHbU5nd2Fyem1wZFVST2Vv0gFuQVVfeXFMTzBGYUdwMkMzMDRhWXlMVXZSZ0d2ZzlBQXB6bHJlSkRkeTB3YmVJbGtmOEFaRUpjbThzVm1QMjFmWlUwcUd2bTZJMnRGaUNudlFMNlR2bTZpMk1aSkZJX2x4ZDY2R1FteC1TMG5JSnc?oc=5",
+          "published": "2026-12-25T23:58:40+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "비트코인, 크리스마스 5% 반등...‘산타 랠리’ 이어질까",
+      "category": "market",
+      "score": 36,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "비트코인, 크리스마스 5% 반등...‘산타 랠리’ 이어질까",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20131056",
+          "published": "2026-12-25T13:00:05+09:00",
+          "feed": "금융"
+        },
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "“산타도 5만달러 장벽 쉽지 않네”…성탄절에 기지개 켠 비트코인, 5% 반등 [크립토360]",
+          "summary": "“산타도 5만달러 장벽 쉽지 않네”…성탄절에 기지개 켠 비트코인, 5% 반등 [크립토360] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByTEUzRi1lb1kxR0gwNmJxOFZkd2VtVzA1a0hHdmE5Yzh5WkRoZ2t3TmxEcGNDWG5CWTNTamo4ZXlwTG5MY0cyTlRFemRjMWppYWVUZW9n?oc=5",
+          "published": "2026-12-25T13:09:28+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "HRCap, AI 채용 엔진 美 특허 따냈다",
+      "category": "youth",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 9,
+        "출처 품질": 11,
+        "신선도": 7,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "HRCap, AI 채용 엔진 美 특허 따냈다",
+          "summary": "출원 7개월만에 성능 인정 스텔라 김 “韓 기업의 인재 영입 지원”글로벌 HR인텔리전스 기업 HRCap(대표 스텔라 김)이 자체 개발한 HR 인공지능(AI) 엔진이 미국 특허를 ..",
+          "link": "https://www.mk.co.kr/news/economy/12243072",
+          "published": "2026-12-25T21:51:38+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "HRCap, AI 채용 엔진 美 특허 따냈다",
+          "summary": "HRCap, AI 채용 엔진 美 특허 따냈다 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aSHdGVU5BdnpmQjQ0dXRVNmZ0SC1KcHBOUk5tUEFTVmhjQUFlaTB3OGRlbDdLTWNqd2hvb2w3eURyOHNlU1E?oc=5",
+          "published": "2026-12-25T21:51:38+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "5대 금융, 자본시장·AI·디지털자산 선점 경쟁",
+      "category": "bank",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 12,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "5대 금융, 자본시장·AI·디지털자산 선점 경쟁",
+          "summary": "2027년 임원 인사 마무리 머니무브 대응 조직 강화 스테이블코인 선점 위해 전담 파트와 인력도 영입5대 금융그룹(KB·신한·하나·우리·NH농협)이 자본시장 강화와 디지털자산..",
+          "link": "https://www.mk.co.kr/news/economy/12242793",
+          "published": "2026-12-25T14:15:48+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
+      "category": "market",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
+          "summary": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBGSzNUcXpUMDJ3X2o0NGRHS0s4MktyWEVyUWFHZnVZVWlhVmxsTHh6LWlTSVNBNks1eDRwNldHVF9SdXBzdXc?oc=5",
+          "published": "2026-12-26T07:02:57+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "與, 한은 이전 반발에 \"지키는게 독립성 맞나…근거로 입증해야\"",
+      "category": "rate",
+      "score": 36,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "與, 한은 이전 반발에 \"지키는게 독립성 맞나…근거로 입증해야\"",
+          "summary": "與, 한은 이전 반발에 \"지키는게 독립성 맞나…근거로 입증해야\" 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xNzVRV2ZhS2tkRlQ5YjhNZFZQQTFpNkJkVUFqUTAtLXpCUUpVTWJuMFZZZGhQcUFISXk2WkNxVXcxVVdJanZEdngyMTFVMU95czhDRk42Mmp1UQ?oc=5",
+          "published": "2026-12-25T16:38:52+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "與, 한은 이전 반발에 공개토론 촉구…\"중앙은행 독립성 우려, 근거로 입증하라\"",
+          "summary": "與, 한은 이전 반발에 공개토론 촉구…\"중앙은행 독립성 우려, 근거로 입증하라\" 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Bd0E5VDRUOEJuVUFTbEZabVRtYXRrVEZvZEFtUFo3bldxQnZuNVBHdGg1UXVvbDNkMGN3Rlh5alBmRkZ5Mm5PZUZvLUtSODlBRDg5VktKN3pnakl6azAtX2dUUkVIXzVnUHJjcFVUQzdrLTlPTlM5VtIBeEFVX3lxTE1Bd0E5VDRUOEJuVUFTbEZabVRtYXRrVEZvZEFtUFo3bldxQnZuNVBHdGg1UXVvbDNkMGN3Rlh5alBmRkZ5Mm5PZUZvLUtSODlBRDg5VktKN3pnakl6azAtX2dUUkVIXzVnUHJjcFVUQzdrLTlPTlM5Vg?oc=5",
+          "published": "2026-12-25T16:12:30+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "\"세종에선 일 못하나\" vs \"중앙은행 독립성 문제\"…한은 이전 쟁점은",
+      "category": "bank",
+      "score": 36,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "\"세종에선 일 못하나\" vs \"중앙은행 독립성 문제\"…한은 이전 쟁점은",
+          "summary": "\"세종에선 일 못하나\" vs \"중앙은행 독립성 문제\"…한은 이전 쟁점은 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HTVo3VWFvamtTQ0FCMllZaU1lTGI1YWZpSl9sLU5nOS1QN0RvX2Y1b2ZOZW9PRmZaSGx2SlJvczROVnBaUTdlT2h0SFRBaTZEQWk5TTFnYS1CZkZiRUhndNIBeEFVX3lxTE4ySkVJMVNSRHU1eVA5ZlBBckxTeGRsNHhSLXpjcVhJZkZvVkptLXBFa0VMOFZYZTljNUVrNFd5akhEREFvWEg3NDZieTVxZnVYc2RsODk0aHNyZDVWU3RjMVF1Z3BTcVRuRDVid1JWX1FRLUZCXzhqVg?oc=5",
+          "published": "2026-12-26T06:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
+      "category": "market",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 4,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
+          "summary": "(서울=연합뉴스) 이지헌 기자 = 인공지능(AI) 관련주 투자심리 위축으로 외국인의 주식 '팔자'가 지속되는 속에 반도체 이외 업종으로 순환매가...",
+          "link": "https://www.yna.co.kr/view/AKR20261225017700008",
+          "published": "2026-12-26T07:00:05+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "[다음주 재정경제부 등 경제부처 일정]",
+      "category": "rate",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[다음주 재정경제부 등 경제부처 일정]",
+          "summary": "[다음주 재정경제부 등 경제부처 일정] 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oMkZoZjVJbWZOclB6QlByMDAxRlgyUUh1S2V0Ql9obFpTT3ZINGRwbXhhRUxuLWlOT21ybFYzb043bHlvbVN1UWV0b2RqSkhqZV9hVk1iYTNDM3h6cXlCbFdadmNfa0RnRU95eVl1Y2E?oc=5",
+          "published": "2026-12-26T08:00:26+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "난 월세 사는데 친구는 “부모님이 집 해주셨어”…청년층 ‘자산 불평등’ 이 정도라니",
+      "category": "youth",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "난 월세 사는데 친구는 “부모님이 집 해주셨어”…청년층 ‘자산 불평등’ 이 정도라니",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20131132",
+          "published": "2026-12-26T07:34:58+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "[단독] \"반도체는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입",
+      "category": "youth",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 16,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치",
+        "단독·분석"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "[단독] \"하닉 1년차도 성과급 4억 준대\"… 공채 10명중 3명이 중고신입",
+          "summary": "[단독] \"하닉 1년차도 성과급 4억 준대\"… 공채 10명중 3명이 중고신입 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3eFVabVdVZGJOd3lMYjNIWFZHVlZxd2RoRU8yTkRsOUtuci1HSTdNSXhzZE52Mmt4NW1hbVNSNmxqSUkyX3c?oc=5",
+          "published": "2026-12-25T17:32:38+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "[단독] \"반도체는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입",
+          "summary": "[단독] \"반도체는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05VkVXVFRINkgtUlRicko2dVpkbERsbDQwVjd2eFpxV0tVMjV4SkVZcGVtN19lNnV6ZHh5R0hISXNaSWtqeGhQUW43UWhUUFJIV1E?oc=5",
+          "published": "2026-12-25T17:32:38+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "바질 재배 '청년 농부'로 위장…나랏돈으로 대마 키우다 적발",
+      "category": "youth",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "바질 한번 키워보겠다던 청년농업인…나랏돈으로 대마 키우다 덜미",
+          "summary": "바질 한번 키워보겠다던 청년농업인…나랏돈으로 대마 키우다 덜미 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwRE5iSTg0RVc2MDQ2RTg0ZVE2Q3ltOXBKTWtaeGlTVWpQQ0dVRzdXT2l3QlhCYTJjUmoxXzJRa28zd0NBM1E?oc=5",
+          "published": "2026-12-26T06:03:39+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "바질 재배 '청년 농부'로 위장…나랏돈으로 대마 키우다 적발",
+          "summary": "바질 재배 '청년 농부'로 위장…나랏돈으로 대마 키우다 적발 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBILVhTSU5IMlUwdDBzMS1IbGFDaURhVHFsSTBNSElTUUw5MlRQUHFaTFNleVZFM1NlNC1KbGpFN0NaVE5fX2c?oc=5",
+          "published": "2026-12-25T17:33:12+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?",
+      "category": "market",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?",
+          "summary": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까? Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFFiWGZ2aVFLa2FFTWRVWV9UdzZFT2IxNVJRcVc5elZUZlBjYk5qZ015ZnBvRVdwbUlNZ2RMVWFOU2xmWUNtVnB0UjRfM1pfWlhzeXBtWW40cU81R3hjMXd2WXp1WnBuSmx6RTZnMlJmMnA0enozTmd6RlpTZURGZThQbWNHODVi0gGcAUFVX3lxTE9QZl9xRThZVlVHRnRzcHhsbndPbTU0U2JDbU1tZWFiVmxSZXdfZDR3S2VBemVjT2FMOHJTRHlZTHZpVzZaY0ZaNW5qVkVhbHFXNFZjN0hReU9ocWxUT1poNDliQVUtSDRMWTBQLU9pMW9LN193aW5DWDR2QzBqUk9IN1BzVWo2UDJ3QlR4VUFuaGZqRkktNV91YjhCeg?oc=5",
+          "published": "2026-12-25T12:08:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "코스피 고점에서 3100조원 넘게 증발...상처뿐인 올해 국내 증시",
+          "summary": "코스피 고점에서 3100조원 넘게 증발...상처뿐인 올해 국내 증시 Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQblA4WVFCQ2VHWnFJMmJiLTV2WFpVaGt5VUVDLVRPc2phbUN5Z3BTOWlvaWxJVTJySjJjMVNVSjVuM2xOQlFFQzF0dlpfRkF0aU5yUjhmbEk1Wm5adkxxRDFPbkhRWUU0S2hDWHNJa29TdGFjbm1fdndnbVIzcUJ4QXU1andIcTVGaFdTR1hEWQ?oc=5",
+          "published": "2026-12-25T11:02:05+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상",
+      "category": "rate",
+      "score": 35,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상",
+          "summary": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상 Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZEZTl4TXM0ZU0ydl8xSU1pWWMyTEdKSGwzSWxHbC00b1BreFFPdlhoUkN5N3I0bVJJblRjQkdFSmJzS2hqTnowVkZtZFBfMWtjejZrYXQyWEhENmpyOFJNcTdDaWwzdVBwR1g3aWJCODgtOWItOEVoWDk0ellQcnIwc2NWUdIBmgFBVV95cUxPNVBZZHp1dmVRVjJKMVRhUVR4N3RiMm5LTFM0cWU1VDNLVnA3UDZLbWJxanZoaVVmdWRoY19DbjE2cWMyZUpHUTVUSk9wZjl4UFlndkVGaVZ0RFc2UWhoLWdwdTZUSVh5QWdQZVFkamJBUEFSUkZWSGpGMVFkRUV0bEMyNkxZRjNvZVBwSzVwaHRNZm5HalBXZl9n?oc=5",
+          "published": "2026-12-26T06:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대",
+      "category": "market",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 7,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대",
+          "summary": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5meW45VXZDaEFuR0Z6NS1xanJWQ1QyeG9DeUxaWGh1Z19UYU9sZnJzQUF4ZE8zaUg4REE1bWsyeXpVclNPSTVfWHhLTTJLdXRLMENpaDY2V0pvRWFHT3lRSmFVTVdsTURfajZVLVBpN0PSAXRBVV95cUxPbWZZSEk1aHpfNGpxaHNmT2lONUNPQlVKc3EtNjZLT3dZS0hmNlFFalY1dTBkU0JZV01ab09SV1RkVGlJQl9FbHJxcTFkcWNMdmRFWkJhLURoZ2RZdllLTWV0STJMQzlyZ05Md2QzOWNGdi1vWA?oc=5",
+          "published": "2026-12-25T23:26:20+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "비트코인 15만달러 전망 빗나갔다…월가가 보는 내년은[도예리의 디지털자산 노트]",
+      "category": "market",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 4,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "비트코인 15만달러 전망 빗나갔다…월가가 보는 내년은[도예리의 디지털자산 노트]",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20131063",
+          "published": "2026-12-26T09:00:05+09:00",
+          "feed": "금융"
+        }
+      ]
+    },
+    {
+      "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자",
+      "category": "market",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 4,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20131040",
+          "published": "2026-12-25T11:00:05+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "정규직 채용 2년새 반토막 … 청년고용 더 좁은 문",
+      "category": "youth",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 10,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "정규직 채용 2년새 반토막 … 청년고용 더 좁은 문",
+          "summary": "정규직 채용 2년새 반토막 … 청년고용 더 좁은 문 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PWGdMVTF5TmZTZmdFcVlQMUV6QVIzMy1jZHhBdGVGbV90S1hHbWRmMGlmN1AyTmtkdFpaV043UmdwdGpYZlE?oc=5",
+          "published": "2026-12-25T17:15:29+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "강남 일원동·마포 성산동 1587가구 공급…단독주택지 아파트 허용",
+      "category": "estate",
+      "score": 34,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 10,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "단독·분석"
+      ],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "강남 일원동·마포 성산동 1587가구 공급…단독주택지 아파트 허용",
+          "summary": "강남 일원동·마포 성산동 1587가구 공급…단독주택지 아파트 허용 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPNDRqaXlLS2JwbmdsVW44NEhpNlkxcW5NTUlJbDFaNFVJWDg1ZmE4ZFJ1cDdRYTZMZWc0OG1ldXlNMC1tRVZWZzFpYXdtTVBuejJCakIzSmdzTlpHM0U3TdIBeEFVX3lxTFB6NGZ5b0U1SzhpZ2JkbUt1TDM0a25sNlpZWVg4X0xNNDRHeEVnU25KRzJvelFoQk1mSWpnTkk0RGIzVkdrSUU4NTlLOUxTOHZrN2Z2UUh3c3M4SUpZcVQwWmk1dU1vMTJHUGd6WnR2Y2ozS1ExRnJ0NA?oc=5",
+          "published": "2026-12-25T11:15:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "강남 일원동 단독주택지에 최고 26층 아파트…서울 모아주택 1587가구 공급",
+          "summary": "강남 일원동 단독주택지에 최고 26층 아파트…서울 모아주택 1587가구 공급 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xUngyYmZIM2JPUGhsNFU3bnhBNGxtSjBQdnMxUnJzeENEbFBDdnRqS3BuSmNCTy1BNm1nUmpjaVcxNzFGNHhVZUxOTi1qTzZLNXkxNC1CNnBOdw?oc=5",
+          "published": "2026-12-25T11:15:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "‘50억 아파트 놀이터서 쫒겨났다’ 반포 아파트 신경전 시끌시끌 [세상&]",
+      "category": "estate",
+      "score": 34,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "‘50억 아파트 놀이터서 쫒겨났다’ 반포 아파트 신경전 시끌시끌 [세상&]",
+          "summary": "‘50억 아파트 놀이터서 쫒겨났다’ 반포 아파트 신경전 시끌시끌 [세상&] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93WG1Qbm1wOWF5Mm9Ka2pBLXBDSk9pSDN6cDdaa1hQcjh5aHY1VXFiZnFZX09iNWhMT3RWREpSVzdFNEpVU0g1cVJ6YV9aWC0zQlFabFh3?oc=5",
+          "published": "2026-12-26T07:45:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "K뷰티 수출 150억달러 돌파 전망…화장품 업계 M&A 열풍",
+      "category": "market",
+      "score": 33,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "K뷰티 수출 150억달러 돌파 전망…화장품 업계 M&A 열풍",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20131038",
+          "published": "2026-12-25T11:00:05+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "정기예금 1200조 돌파 속 … 만기짧은 상품 비중 늘어",
+      "category": "bank",
+      "score": 33,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "정기예금 1200조 돌파 속 … 만기짧은 상품 비중 늘어",
+          "summary": "국내 예금은행의 정기예금 잔액이 1200조원을 넘어서며 역대 최대치를 기록했다. 반면 만기 1년 이상 정기예금이 차지하는 비중은 크게 낮아졌다. 금리 상승기에 자금을 짧게 운용하려..",
+          "link": "https://www.mk.co.kr/news/economy/12242994",
+          "published": "2026-12-25T17:15:29+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "생성형 AI 솔루션 기업 제논, 코스닥 상장 첫날 180% 급등",
+      "category": "market",
+      "score": 33,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 4,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "생성형 AI 솔루션 기업 제논, 코스닥 상장 첫날 180% 급등",
+          "summary": "생성형 AI 솔루션 기업 제논, 코스닥 상장 첫날 180% 급등 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QMTlmeDIzLXFiTDZycmRzamxHbzE4VXpBalVpZGliOUR1dXZhWnVhN3NtRkJHSUFmRXRnU3lmVWVZR3JzVDBIRWJrTVhxZi04Yk0yOTNWZzhkbm5jOURRNE9YNDFJWVNm0gFuQVVfeXFMT2U2NnNkckhRLXM0eFZDdkkzSWdLZUVGVUNFTHdyUlBXWnMyVXpnR3Fvb2c2SEItV1Q1UXl3SmNuU1JVaUdkaHVkQnFjZG1uNjVBbzduZUlwS2s5WjE0QW1hYXRUb3BqdmlxZWdCVHc?oc=5",
+          "published": "2026-12-25T14:35:36+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "사학연금, 수탁은행과 전시 공동대응…을지연습 최우수기관 선정",
+      "category": "bank",
+      "score": 33,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "사학연금, 수탁은행과 전시 공동대응…을지연습 최우수기관 선정",
+          "summary": "사학연금, 수탁은행과 전시 공동대응…을지연습 최우수기관 선정 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83X2JieW9hcFNrRkhPSlNRNWtzVFE4aWxoLWRtZ2pPaFBHa2Z3VU1lUlN4d244ZkJjNGY0YjRxQkhfd2R3dFZvUzBxLXhVWDV1RGRyTGY2YkNxQQ?oc=5",
+          "published": "2026-12-25T17:21:08+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
+      "category": "rate",
+      "score": 32,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 7,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
+          "summary": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BUjZHR01lak5aT1lGVllDdzBVT1NTN29OeVdQNmxWNnF3Uno4N0ZNMy1LcWt3cjRLV1JGRlNXY1FtN3dJWGt1WkVrMTVWdnE0RGN3QzV5WENUX2pmRDFXMGlBVmF5WlhPNXFUTVJfcnU?oc=5",
+          "published": "2026-12-25T11:29:53+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합",
+          "summary": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTTJEdjN1Vi14XzVGb1g5VTVPNkRjdC1KenJJRjBrUXhDRjdLUGZ0bWtuaWxCNnNpMXUzbmMwekZaTDItTlR4MFJKUnc3X3VqUmlhbVFwRGxmRmZKTFVmRDljQUV0NC1VRU9UUm56UlI?oc=5",
+          "published": "2026-12-25T17:42:55+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
+      "category": "market",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
+          "summary": "(서울=연합뉴스) 박수현 기자 = '한국판 스트래티지'를 표방하던 코스닥 상장사 비트맥스[377030]가 비트코인 전량 매각 계획을 발표한 뒤 ...",
+          "link": "https://www.yna.co.kr/view/AKR20261225000500002",
+          "published": "2026-12-26T09:00:01+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
+      "category": "estate",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
+          "summary": "(의령=연합뉴스) 박영민 기자 = 경남 의령군은 오는 28일부터 내년 1월 8일까지 농촌유학 가정을 위한 임대주택 '동천재' 입주 가구를 모집한...",
+          "link": "https://www.yna.co.kr/view/AKR20261224115800052",
+          "published": "2026-12-26T08:13:00+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
+      "category": "estate",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
+          "summary": "(서울=연합뉴스) 오예진 기자 = 올해 마지막 주에는 전국 10개 단지에서 총 3천432가구가 공급된다.",
+          "link": "https://www.yna.co.kr/view/AKR20261224137000003",
+          "published": "2026-12-26T07:05:00+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
+          "summary": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sX2ljM2dRVjF3RGk1Zy00WUJ1N1RZZzdzQWhQQjJBY1ByTTRaTUR1S0kyZVhWNWVXT1JwNWlKclBZdThaZWVzNW9sUlpRRkxZbm80aE9wc1FnY1g0c2ZDNQ?oc=5",
+          "published": "2026-12-26T07:05:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "'젊은 회장' KB금융 이재근의 선택, 후계보단 성과 우선",
+      "category": "bank",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "'젊은 회장' KB금융 이재근의 선택, 후계보단 성과 우선",
+          "summary": "'젊은 회장' KB금융 이재근의 선택, 후계보단 성과 우선 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HV25tOU9yZUhQemJYYlJ6QkwteXRYU09vR3YyV3BzV3JYTndPOFV2TDBiTkJpNDROcXJ0enNVNjZKZkdPQW94Tmd4bGVPODQzNjNYcFhXb2hONmxaQ1ZPaFVEbHo1dXZ4aWY2VUd2Vmk?oc=5",
+          "published": "2026-12-26T09:00:16+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[중국증시-마감] 트럼프의 칩 통제법 서명 예고에 하락…선전 2%대↓",
+      "category": "market",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[중국증시-마감] 트럼프의 칩 통제법 서명 예고에 하락…선전 2%대↓",
+          "summary": "[중국증시-마감] 트럼프의 칩 통제법 서명 예고에 하락…선전 2%대↓ 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qZkVnSWlUSDQzUjYwaVc2NWN2anQ0V0ZVaklneFllX3haZGctMTdHSW03cjZFbFR4R2VZOU11cmV2VFVfOHlDODZZaXBVRVdwa1dMT0dJY3pXbllOWnQ5NVMxd1ZMeFpnTl9qYWdBWjc?oc=5",
+          "published": "2026-12-25T18:15:57+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "5대 은행장 인선 마무리…내년 경영 과제는",
+      "category": "bank",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "5대 은행장 인선 마무리…내년 경영 과제는",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20131057",
+          "published": "2026-12-25T16:00:05+09:00",
+          "feed": "금융"
+        }
+      ]
+    },
+    {
+      "title": "“너만 만나면 난 강해져” 삼성생명, 신한은행 상대 12연승 질주",
+      "category": "bank",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“너만 만나면 난 강해져” 삼성생명, 신한은행 상대 12연승 질주",
+          "summary": "“너만 만나면 난 강해져” 삼성생명, 신한은행 상대 12연승 질주 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5FbUhGWHJJNFg1MmxWTU5OaFBheEJLYmlDc243NkM5eXg3QTJqMk44NU8tdGp0bkoyZGxMU1l1RFI3UlNkSHc?oc=5",
+          "published": "2026-12-25T19:06:05+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“아직 해고 아닌데도 우울해”…IT·금융권 청년층 엄습한 ‘AI 공포’",
+      "category": "youth",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 9,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "“아직 해고 아닌데도 우울해”…IT·금융권 청년층 엄습한 ‘AI 공포’",
+          "summary": "“아직 해고 아닌데도 우울해”…IT·금융권 청년층 엄습한 ‘AI 공포’ 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBMFlPeE9fSVNicERvTzgyYjJBZWQyZnJBbHRSaTdlOEYta1FrWFdTZEhFRnlZUEhSWDczLXhCbDkwUllrQV8ydDlMMTFiOXhkMUhkaG53?oc=5",
+          "published": "2026-12-25T18:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "1555→1330원 ‘역V자’ 그린 원/달러 환율…내년 1200원대 찍을까 [2026년 환율 어땠나]",
+      "category": "market",
+      "score": 31,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 8,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 6,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "1555→1330원 ‘역V자’ 그린 원/달러 환율…내년 1200원대 찍을까 [2026년 환율 어땠나]",
+          "summary": "1555→1330원 ‘역V자’ 그린 원/달러 환율…내년 1200원대 찍을까 [2026년 환율 어땠나] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41V2o3U0lCUkJUNlZSQkxOZF9jZ3hDNXVBZHFyODA3TThlQzBqWU9EazVfR0x6dnBuOElzdk13QXlRTmJsZTBWSnM4SXlxWV9ONzljd1VB?oc=5",
+          "published": "2026-12-25T11:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "뉴욕 맨해튼 대저택 1천800여억원에 팔려…단독주택 역대 최고가",
+      "category": "estate",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 10,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "단독·분석"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "뉴욕 맨해튼 대저택 1천800여억원에 팔려…단독주택 역대 최고가",
+          "summary": "뉴욕 맨해튼 대저택 1천800여억원에 팔려…단독주택 역대 최고가 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZaHd4RFY2MlVTUjhyMkN1V1JTOGdlVlVyOEVhNFF5bnN6SFRJYWtqOXR6Mkg3TUwwUTZUUFpMWUYwMUhabW5CVm5FM1NEZFItQVdxV2lYd3lwcEHSAWBBVV95cUxQWnNMYmtHT1RvS2tyaU8tRDlmNWNDZVR1NDVzTHVRbzlJWFpmN1RSU19qNG1GaE9Kd1FTazdKdWY2OXJBV0JscVdMTUlWX2tiY2stMHZ6TXBaRFQtejdzazQ?oc=5",
+          "published": "2026-12-25T14:49:31+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "한국 와서 대체 얼마를 쓰길래…외국인 관광객 2100만명 넘자 벌어진 일",
+      "category": "market",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "한국 와서 대체 얼마를 쓰길래…외국인 관광객 2100만명 넘자 벌어진 일",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20131115",
+          "published": "2026-12-25T21:19:35+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망…최대 고객 부상",
+      "category": "market",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망…최대 고객 부상",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20131039",
+          "published": "2026-12-25T11:00:05+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 26일)",
+      "category": "youth",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 26일)",
+          "summary": "1. 반도체 슈퍼사이클로 수억 원대 성과급에 대한 기대가 커지면서 대기업을 다니다 삼성전자 혹은 SK하이닉스의 신입사원으로 이직하는 사례가 잇따르고 있습니다. 업황과 고액 성과급에..",
+          "link": "https://www.mk.co.kr/news/economy/12243061",
+          "published": "2026-12-26T07:00:00+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "“노후, 지방 살며 월 463만원 받는다”…새해부터 주택연금 ‘확’ 바뀐다 [배짱 편한 은퇴]",
+      "category": "estate",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "단독·분석"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“노후, 지방 살며 월 463만원 받는다”…새해부터 주택연금 ‘확’ 바뀐다 [배짱 편한 은퇴]",
+          "summary": "새해 ‘전월세 안심신탁·주택연금 연계’ 주목 ‘62세 은퇴자’ 10명 중 6명 노후 재원 부족은퇴를 앞둔 중장년층 사이에서 ‘노후 파산’에 대한 불안감이 커지고 있다. 62세에 은..",
+          "link": "https://www.mk.co.kr/news/economy/12243050",
+          "published": "2026-12-25T17:45:08+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "“40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유",
+      "category": "estate",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유",
+          "summary": "부자 54만명 시대…전체 인구의 1% 나이 들수록 부동산 매각 ‘막막’ ‘상속·세금’ 최대 고민거리 부각평생 부동산 투자로 재산을 불린 자산가들이 정작 은퇴 뒤에는 관리와 처분 문..",
+          "link": "https://www.mk.co.kr/news/realestate/12242785",
+          "published": "2026-12-25T13:46:32+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유",
+          "summary": "“40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FUnlnOThFaWNDRndxZmFDRVc4YWhpZHEwb2dlMnRCM1Ixd1IwQ2FDMzZlQlRLZDBJWU9TWlN3dzQ1SnAxVEw0aG9ma3pnRzIyWUkxbEpGclA?oc=5",
+          "published": "2026-12-25T13:46:32+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "퇴근하면 취준생 … 취업 정보방은 '중고신입 모임'",
+      "category": "youth",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "“퇴근하면 다시 취준생 모드”…취업 정보방에 중고신입들 모인다",
+          "summary": "“퇴근하면 다시 취준생 모드”…취업 정보방에 중고신입들 모인다 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xbXlEeHJ6cGExdDdHaGl1S3BTelRTb3dEVDhsTWNYdjdkR3JGT1VFYU4ybnh3alJIWEhET2FKOENDaXUyMkE?oc=5",
+          "published": "2026-12-26T06:21:30+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "퇴근하면 취준생 … 취업 정보방은 '중고신입 모임'",
+          "summary": "퇴근하면 취준생 … 취업 정보방은 '중고신입 모임' 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5xUWRnWVRZRGxCOWVXSlJINFp6UTN1TDdVWlh4bDZzdFQweTRmVEtCWW56aExmcjNEZXFTaWEyRnM2T1NYWnc?oc=5",
+          "published": "2026-12-25T17:32:38+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "타블로, ♥강혜정만큼 투컷 믿는다…\"사망시 은행 연락처로 등록\"",
+      "category": "bank",
+      "score": 30,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "타블로, ♥강혜정만큼 투컷 믿는다…\"사망시 은행 연락처로 등록\"",
+          "summary": "타블로, ♥강혜정만큼 투컷 믿는다…\"사망시 은행 연락처로 등록\" 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuTXBVaEVqYndiNTVMc0p5YTlEUWxlRlVSMnIwLUI1eXVDX29FUGg3ZTZkbndOTDVPLUtaM2l4M0FmTXpfSERucTZpUnFLZkV0RnFmTndoQUxZT1BCUHZXUHhsN0NjR3lOWHgyVzF1dElaT0nSAXhBVV95cUxQYkFZa3BqMGxjYXV1c3dOZ1laRFFfUDBnWEhOalZONkJZbVBmOGZyUS11bEdwZHpKVFhDQzY2V0JQNlB5VmlGTS11UC1pd3ZNTTI4M0pzdFBoWFJYMVZPXy1zMHhkTGpxbkE2d19ucVFGSFozWGZFWEU?oc=5",
+          "published": "2026-12-25T14:28:43+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관",
+      "category": "market",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관",
+          "summary": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fcm5jbURkZVhTWmUwWHFWcmpKZF9Va1lJbFNvajZOWmZXaVEyRlVvNXlnVXk2YXRkMml3dHRta0owbmlZOEN4ZWZGcjJnYmZ5TW9yMFdjMGNGSl9oSlZhcWg2TVZHeGY30gFuQVVfeXFMTUxsVFROSTF5N2IzbGdvY1VBMFpLcl9xcTNDUWdOM3hmYWpMRm43NllMQVItZFJ5Yzc1MTZnVDNfMEIya25nd2tkckNNUFRubVFpYUtYamJWeWlXTF9lMjFscDFxM3hiZWthQ25kY1E?oc=5",
+          "published": "2026-12-25T13:32:54+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[스팟] 코스닥, 3.30포인트(0.45%) 내린 737.23 마감",
+      "category": "market",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "[스팟] 코스닥, 3.30포인트(0.45%) 내린 737.23 마감",
+          "summary": "[스팟] 코스닥, 3.30포인트(0.45%) 내린 737.23 마감 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yaTFseGNoUlNvdkZfblQxYVlwRnlVSUtWb1VJVFQzRHhNLTNtRDQxNndUNkdmX3BWalN5ZXd4emJpLWZtMjhxbHBCRWlXYTV3UEJJQWYxZC1rZkJHalp2a3NoQTBXTUlt0gFuQVVfeXFMTmhvdzl6bzVNX01wODZpLUdzYzg5Qm92NnFCa3NFeTB3TTM0Ql9lSE56MVVySW1nUlA1NUIzMWJsb3pDX2J6YlpDODZRaDhsODZJNnpSQkV4SXBUZnZzS0RnVDhNemxMM09Kbl9pb2c?oc=5",
+          "published": "2026-12-25T15:52:27+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "147대 1 뚫고도 입사 포기…세종 가는 ‘신의 직장’ 예보",
+      "category": "youth",
+      "score": 29,
+      "detail": {
+        "보도량": 10,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 2,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "147대 1 뚫고도 입사 포기…세종 가는 ‘신의 직장’ 예보",
+          "summary": "147대 1 뚫고도 입사 포기…세종 가는 ‘신의 직장’ 예보 이데일리TV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UMUYtVTBLNnRsdHRGTXo4TTl0UF9OYm40OG1NY3B2MldNU3hiemZaX3BJbUpnbUl4cktsMjRPTll3S0MxU0pXS1RsWmhZRmNZbU1yT0N0WDFhX205SGU5UVI4M3l3RU11cDVRWmRFaW1hVWtuc21TTnFpSQ?oc=5",
+          "published": "2026-12-25T20:09:00+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "147대1 뚫고 합격한 예보 신입 6명 \"안 갑니다\"...'신의 직장' 예보 당혹",
+          "summary": "147대1 뚫고 합격한 예보 신입 6명 \"안 갑니다\"...'신의 직장' 예보 당혹 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UTl9JTjh0TzctSlEyZXllZFNpRmpmeGVKVkhtbk9wZ3pJUVBjZGUwSXBENDI0QXhzRU5OQ3dUcDFfOEttZlBKZU9xUlk2elJvYWZPemJ2OXpDUQ?oc=5",
+          "published": "2026-12-25T17:25:58+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“전월세 씨 안 말랐다”는 李대통령, 진짜일까[부동산 취재로그]",
+      "category": "estate",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "“전월세 씨 안 말랐다”는 李대통령, 진짜일까[부동산 취재로그]",
+          "summary": "“전월세 씨 안 말랐다”는 李대통령, 진짜일까[부동산 취재로그] 이데일리TV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLbTlheWV3RG85SXpmdTAzcmxhaWJqM3JtZUFISUJxdmF4R2tUUFRQeHVXQUVEay00MGFNRVZhTXZVeW5xNmZZQ3JOSkRUMS1ucnktQjctQnZjdUl0aWp4LXZ5ek5UMlRpR0JwTDI2Yl9sR2dCZjdoR1laaw?oc=5",
+          "published": "2026-12-26T07:30:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[뉴시스 선정 국내 10대 뉴스]서울 아파트값 상승세 꺾였다…강남3구발 하락 확산",
+      "category": "estate",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "[뉴시스 선정 국내 10대 뉴스]서울 아파트값 상승세 꺾였다…강남3구발 하락 확산",
+          "summary": "[뉴시스 선정 국내 10대 뉴스]서울 아파트값 상승세 꺾였다…강남3구발 하락 확산 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wSW5GTkJYR2MxYUVLSmVNdDNXZjhJT2lxVy1WQ3Y1S1dZckZXdTBCd1dJd0QxM2FMVVhIVTVZV1pIN2JHOHB0Z1BYS0JPam5nOGJ3VGdQN1hLSl9zY0FfTVMyVGNSZVlpZ1dZdjZPMGVUZjk5Mkp0LdIBeEFVX3lxTE4wSW5GTkJYR2MxYUVLSmVNdDNXZjhJT2lxVy1WQ3Y1S1dZckZXdTBCd1dJd0QxM2FMVVhIVTVZV1pIN2JHOHB0Z1BYS0JPam5nOGJ3VGdQN1hLSl9zY0FfTVMyVGNSZVlpZ1dZdjZPMGVUZjk5Mkp0LQ?oc=5",
+          "published": "2026-12-26T06:10:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "이상민 \"이혜영 '40억 갚았다' 주장에 채권자에 연락…대위변제 사실 없어\"",
+      "category": "market",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "chosunbiz",
+          "source": "조선비즈",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "이상민 \"이혜영 '40억 갚았다' 주장에 채권자에 연락…대위변제 사실 없어\"",
+          "summary": "이상민 \"이혜영 '40억 갚았다' 주장에 채권자에 연락…대위변제 사실 없어\" Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamoyU1pZWl9BZk9HMGdXLVQwSDhTeTM0b0wxRmZaNm55dC1fMjV2MHJhUUlaX0NmcUdCSk04MDFSYmF3Q09lWG1iTmppdXVLdEY0TUk2Q2U3cjRoSnRqaVh0TVZjRVBMVFF3X0dlSDhNOUpuZ1p2ellfdW9LQlhuOVpkTS3SAZgBQVVfeXFMTUQ1UHBYZWVnelZUUk1HQTR2cmRZek52X1BNbmpMS2JDZ2d6RkRyMGcwOFNKdjY3V2haZ1VpMnhZcmt3VkdYenB0eDBfTHpUdlFGQkc2QzZWTU00SVJVS0NoSGt0TzlvRDdWQmxrQkJiTjRESUhMWmFxdXRmWlhXcDFMUlVIcWFFZ2pnY2NsSXNZbjZaYUtHM0g?oc=5",
+          "published": "2026-12-25T10:51:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "건설업계 CEO 10명 중 7명 “내년 부동산 시장 침체”…그래도 서울 집값은 상승 무게 [부동산360]",
+      "category": "estate",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 0,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "건설업계 CEO 10명 중 7명 “내년 부동산 시장 침체”…그래도 서울 집값은 상승 무게 [부동산360]",
+          "summary": "건설업계 CEO 10명 중 7명 “내년 부동산 시장 침체”…그래도 서울 집값은 상승 무게 [부동산360] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83SFNnUEpJeHdqdjdvc2RQdlFXdDNnOWZLTm5pNHZIWnpqOWpLMVo1eXlpUDFpUmxaWmtPS3NEUWt3TkRZdUg0NEtMSnQxN0VKZjRYZk9R?oc=5",
+          "published": "2026-12-26T07:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“50억 한강뷰 집 팔고 남산으로” 새신랑 하정우가 집 바꿔도 포기 못한 한 가지 [초고가 주택 그들이 사는 세상]",
+      "category": "estate",
+      "score": 29,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 10,
+        "기사 품질": 6,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "“50억 한강뷰 집 팔고 남산으로” 새신랑 하정우가 집 바꿔도 포기 못한 한 가지 [초고가 주택 그들이 사는 세상]",
+          "summary": "“50억 한강뷰 집 팔고 남산으로” 새신랑 하정우가 집 바꿔도 포기 못한 한 가지 [초고가 주택 그들이 사는 세상] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52eXNPM1BOVjVwM0c5RVlHVXZiREs0VXo4Q295RTFxZzNYSDQzdHJYa0xDMHpMelBMNWItTnU5cG40aXUwRG1aYzQ0VDBrSXFQS0xHc1dR?oc=5",
+          "published": "2026-12-26T07:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "\"고금리에도 AI 붐 안 꺾여…데이터센터 수요가 공급 압도\"",
+      "category": "rate",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 4,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "\"고금리에도 AI 붐 안 꺾여…데이터센터 수요가 공급 압도\"",
+          "summary": "\"고금리에도 AI 붐 안 꺾여…데이터센터 수요가 공급 압도\" 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE15SVowUHdPVnhMc3B5X3dhdHFkVjVSbUdGTl92aUxkckRfR2czbGctSzlBbGRJUHpZWVhzYlRXN3lQVTZVTnc?oc=5",
+          "published": "2026-12-25T17:31:07+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "월 70만원 준대도 \"돈이 문제가 아니라...\" 청년들 떠난다는 伊 시칠리아",
+      "category": "youth",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "월 70만원 준대도 \"돈이 문제가 아니라...\" 청년들 떠난다는 伊 시칠리아",
+          "summary": "월 70만원 준대도 \"돈이 문제가 아니라...\" 청년들 떠난다는 伊 시칠리아 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92YlRhUDZpVFl2Z19jTmVhSnRuMWtza2hHVjRoaVpvN19zSWgxV1dEMTRNbnBNU1NvNnhLMmRxQVdZZDRJRGx2Vlpoc0hDM1RzcWN3ZXhPNEtKUmM4TTBuVk9VbzQ4STIw?oc=5",
+          "published": "2026-12-25T15:27:22+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "다음주 금융당국 일정",
+      "category": "rate",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 10,
+        "기사 품질": 4,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "다음주 금융당국 일정",
+          "summary": "다음주 금융당국 일정 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTDNPU3ZRdWl3M0RZWkhRSWpRdGNZODNoOXl0ZGZtdTcwZXJtYUdEVXJ6V1pleFQzTnY4bGxuZGhiTHU5eXFMa1FpNm9fQVhIZXVXTFFxWFJMYTBxOW0xV0V2dWtpTl9KWHRNNVltZTJOTXNRR09pREs3WF90RXlOOQ?oc=5",
+          "published": "2026-12-26T07:00:04+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "\"청년 표현 유의\" 與지도부 입단속 무색하게…끊이지 않는 설화",
+      "category": "youth",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "\"청년 표현 유의\" 與지도부 입단속 무색하게…끊이지 않는 설화",
+          "summary": "\"청년 표현 유의\" 與지도부 입단속 무색하게…끊이지 않는 설화 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yVkVuTVEtRXo4S1RRdWJQeVNKYXQ3WGlMNzVtU0hoNkhmVHRUQi1MMTRRZ2NfRjVoVmI1VHRDeDdKelJlT1RleHo3RjdPaTJWV2tBcFNrVE85QQ?oc=5",
+          "published": "2026-12-25T11:33:21+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "與청년정치인, 조희대 탄핵철회론에 \"가능성 열고 대화해야\"",
+      "category": "youth",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "與청년정치인, 조희대 탄핵철회론에 \"가능성 열고 대화해야\"",
+          "summary": "與청년정치인, 조희대 탄핵철회론에 \"가능성 열고 대화해야\" 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HdFpobktfQmVtVjRlNjJaMGFRVUpmWXk3dXBiMU9OUnRVZnJmdlV5NlF4UDJQX0IycFdmUGI4RXVReVJJRHNybEZ0b25VM3hLekR2MU1YTUxvQQ?oc=5",
+          "published": "2026-12-25T12:23:21+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "성탄 예배 참석한 이재명 대통령 부부",
+      "category": "youth",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "李대통령 부부, 명동대성당 찾아 성탄 예배…\"세계청년대회 적극 지원\"",
+          "summary": "李대통령 부부, 명동대성당 찾아 성탄 예배…\"세계청년대회 적극 지원\" 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94eHNLU056WVJPZXVoeG9QcUJfeUVSbGc2ZjAxbzdNQkd4SzRFU3kxTjlkRHdzdlIyZ2NzRksteUdvMmpya3VjbGhtM2lLSnR3dW1WZEtneFNRcUU?oc=5",
+          "published": "2026-12-25T18:36:33+09:00",
+          "feed": "구글뉴스"
+        },
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "성탄 예배 참석한 이재명 대통령 부부",
+          "summary": "성탄 예배 참석한 이재명 대통령 부부 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WLUt2Y1JhV0l5Q0picFB5Z1BGUHJFN2tSN0pWX3AwZzBnS3pubndEWUIzUjUwYllsTnBuSkhoc0J5OXZTNnVud3owVQ?oc=5",
+          "published": "2026-12-25T19:27:36+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "與 \"野, 필버 접고 민생법안 표결 나서야…청년·농어민 희생말라\"",
+      "category": "youth",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 5,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "news1",
+          "source": "뉴스1",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "與 \"野, 필버 접고 민생법안 표결 나서야…청년·농어민 희생말라\"",
+          "summary": "與 \"野, 필버 접고 민생법안 표결 나서야…청년·농어민 희생말라\" 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpN2dRTF9xcXdlRnpDZjliYU9Rcl8tYWZTMVJKdVdZUVAxUHBtZS1OR1VnWkNkMmlTUk5yNnFHR3FoRW9tMVVBMGJ0SWxjYXNTOXNrVWxfTTY3dw?oc=5",
+          "published": "2026-12-25T13:33:36+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "美 S&P500 기업, 올해만 자사주 1.2조 달러 매입 전망…“사상 최대 유력”",
+      "category": "market",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 11,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "美 S&P500 기업, 올해만 자사주 1.2조 달러 매입 전망…“사상 최대 유력”",
+          "summary": "美 S&P500 기업, 올해만 자사주 1.2조 달러 매입 전망…“사상 최대 유력” 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MM24xS1FsRmNUWDZPa0U1U2NKRDMzZHYtTXZGWV8tLUNobEZRU1pBYks1bFdMSmhaTk43NWFaYXFOcHJ4NE9GMXhicTlXME5zcFFXRkxn?oc=5",
+          "published": "2026-12-25T10:42:10+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“강남 집값은 지금이 바닥, 2년간 정체 후 반등할 것”…전망 나와, 왜?",
+      "category": "estate",
+      "score": 28,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "“강남 집값은 지금이 바닥, 2년간 정체 후 반등할 것”…전망 나와, 왜?",
+          "summary": "“강남 집값은 지금이 바닥, 2년간 정체 후 반등할 것”…전망 나와, 왜? 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84ZGNjbzZVMlZ3Vk9TTHZzX20zY1oyeG9wT0ZqNHh2WUdFUmdieVQ3R1VUamhTVjhmTFlBcGUxaFpxdktob3VUWjNIbG9nQ0puU0dFTTZsUVYyWUxCaDFBRHQwWQ?oc=5",
+          "published": "2026-12-25T21:30:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[표] 외국환율고시표",
+      "category": "market",
+      "score": 27,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 8,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 0,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "[표] 외국환율고시표",
+          "summary": "",
+          "link": "https://www.mk.co.kr/news/economy/12243001",
+          "published": "2026-12-25T17:15:33+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "카드사 중금리대출 늘리니 … 고신용자 금리만 올랐다",
+      "category": "rate",
+      "score": 27,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 3,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "카드사 중금리대출 늘리니 … 고신용자 금리만 올랐다",
+          "summary": "정부의 포용금융 확대 기조에 따라 카드사들이 중·저신용자 대상 대출을 늘리면서 고신용자의 카드론 금리는 오르고 저신용자의 금리는 떨어지는 현상이 나타나고 있다. 정책에 발맞춰 상대..",
+          "link": "https://www.mk.co.kr/news/economy/12242995",
+          "published": "2026-12-25T17:15:30+09:00",
+          "feed": "경제"
+        },
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "카드사 중금리대출 늘리니 … 고신용자 금리만 올랐다",
+          "summary": "카드사 중금리대출 늘리니 … 고신용자 금리만 올랐다 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rX1ppeWdNdlZGMlZHOGhHU1NITDRCZGJmbmJ4THRvdWZsR1RLQWRzVlIzQnRUc1FSdng4M28wdmFyZjBPMmc?oc=5",
+          "published": "2026-12-25T17:15:30+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "직원 승진 대가로 6000만원 챙긴 농협 조합장…대법서 유죄 확정",
+      "category": "bank",
+      "score": 26,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 7,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "직원 승진 대가로 6000만원 챙긴 농협 조합장…대법서 유죄 확정",
+          "summary": "직원 승진 대가로 6000만원 챙긴 농협 조합장…대법서 유죄 확정 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QS0NkWkk4MS1jS3ZVcl8zaUVhbEl6aGtHV2JqTEFwM1NaQnA4TTk3OHlvOFMxeHdhenJCbUxlSDI5M3VsWXlkV181QkZ2NzE3djB2NFNXdTlGNUd4SVdfdnQycjdjZHY1cGlJ0gFwQVVfeXFMTzNBelBjbXhqLTZVZXFBZ2dmelVrcW5BLU1oN243dXZaR3dpRllvejhqMmlEb0I4ekllSU0yLWhaU1Q4Vk5JUmNPX2dMMzBoV3VZSnBpTzZXRFlhVXhIaGoxdWd3eE83UnRLZnNSSzZ3WA?oc=5",
+          "published": "2026-12-26T02:50:14+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "美 경유가격 5개월만에 갤런당 5달러 아래로…에너지비용 진정",
+      "category": "market",
+      "score": 26,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 7,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "美 경유가격 5개월만에 갤런당 5달러 아래로…에너지비용 진정",
+          "summary": "美 경유가격 5개월만에 갤런당 5달러 아래로…에너지비용 진정 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15RnJWNHAzYnpPQWdlUTFJMEtfNmNhcHIwcURrd0ZvbEJrVS1PQkw4LV8xbVE1T3dEYXVqZDNEWDNYQmtVbGk4QUpSSzhhYnFaNGtWX2R4Q2dDS1ZCSkJrdEtIcHIwaVBQ0gFuQVVfeXFMTzMtYUpfOXUwY3ZqTldIVUZiZjRERXQ5OEtOTnZRSHlHT2lqemtMTjJkYUJsYjZpLVJKZmg4SkNzRE5aUVNwSElzcEJrcjJQOTRJejlKcmFmbFFkRndaLVd5Tnl0NVJ2NWY1dEJsOHc?oc=5",
+          "published": "2026-12-26T01:34:01+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "2027년 증시 폭락한다면?…워런 버핏은 이렇게 했다",
+      "category": "market",
+      "score": 26,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 7,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "2027년 증시 폭락한다면?…워런 버핏은 이렇게 했다",
+          "summary": "2027년 증시 폭락한다면?…워런 버핏은 이렇게 했다 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JOUhsRkxINkJ2Q2RfbWJ1SF8ySHQ2OXhQOHpOaTFmMmVMMmtzRlZlNTJLZXlIUEtWTFlHajhaTk9CNFptNnlpbWlCZ1dQNEJZMVl0ZzFMT1dpajVrOVdIQ9IBeEFVX3lxTE5vdEg5WUZSdDh3eHdRRVJZUUNOR2RKc21sYzhJUkFjNTBuNzFidkZYTVQ3eGJFS2VwMUlqUnlNZzd4VDJyOEh6NWlLUUdqTC1IdzNQdVlMdDlveUhXeEg1Q3Z6VkI2N2ZVWDg2RkN5UWxOQlBWdzFhMg?oc=5",
+          "published": "2026-12-26T02:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "산업부 국장출신 4번 퇴짜 놓은 취업심사…금감원 수석부원장은 승인?[세종백블]",
+      "category": "rate",
+      "score": 26,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 9,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "주체 명확"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "산업부 국장출신 4번 퇴짜 놓은 취업심사…금감원 수석부원장은 승인?[세종백블]",
+          "summary": "산업부 국장출신 4번 퇴짜 놓은 취업심사…금감원 수석부원장은 승인?[세종백블] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzd0pVQWwzVTRIZERyTDQ1SWVldXVyTkNzSGFiODVWYl9DaFVjM2xwM0h5bThxN0pqVzljQWhpTUpsaWNzQTJGV1JDa0VXcldzb2pTWTNR?oc=5",
+          "published": "2026-12-25T21:28:01+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "'상장 계급장' 리창호 北정찰정보총국장 며칠만 '중장'으로 보도",
+      "category": "market",
+      "score": 25,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "'상장 계급장' 리창호 北정찰정보총국장 며칠만 '중장'으로 보도",
+          "summary": "'상장 계급장' 리창호 北정찰정보총국장 며칠만 '중장'으로 보도 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uc2J0RmYtLVJIcGFFdVFCMF9iRDcybENtNkd4T2tjTlJJc1FZd29Ba0hyTXlWU3NkclphLUxjSTlobkk2Slo5Xzl2NWZDeVB5eGRVTFp0RC0wNzTSAWBBVV95cUxQc3NZMjR4Mlk2VC1XOGFSM2IxYjNRMi02WWVtdndScUx3SVN6OV84bERYZ3RlTG5TSjdzZUNIRmE2eHRpb2o1amhyNjNVYWZkNTFoMUVfclpWOFladVpmNjg?oc=5",
+          "published": "2026-12-25T11:46:48+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[속보] 송파구 다세대주택서 불…\"다량 연기 발생\"",
+      "category": "estate",
+      "score": 25,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[속보] 송파구 다세대주택서 불…\"다량 연기 발생\"",
+          "summary": "[속보] 송파구 다세대주택서 불…\"다량 연기 발생\" 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkVTBtTmRET2lNM2NkRmpXQjctYWM2OFdDVnZwMG1yM0VfdDlkNVdHZFNrLWRIVTdvLU15emRHa01lMVJPOTRBSF9jdTNGblMxQkZUbWJqVjFBazDSAWBBVV95cUxPdTFCMmxkcmVlWllxNnlfZHNFVHBsOTFVNG5zdjltOV9NUWlJRTM2aVRMX3U0Zzl1VTZzblIyWHpmRDYtMTJrM0l5SzVBY2hpbDJYUHhncmFWS1FsSDdfcGk?oc=5",
+          "published": "2026-12-25T17:19:34+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "오래된 목조주택서 삽시간에 번진 불…탈출 못 한 3남매",
+      "category": "estate",
+      "score": 25,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "yna",
+          "source": "연합뉴스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "오래된 목조주택서 삽시간에 번진 불…탈출 못 한 3남매",
+          "summary": "오래된 목조주택서 삽시간에 번진 불…탈출 못 한 3남매 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1POURYYllDWGdCLS1rZWk2ZGZiM0xnaERyNzhxZnIta0JuNnYybE5lQ0tNY0hkZW4xU1ZyYXF3XzV4MHN5VU1FeHFrbjRObEI0UU9KNlRmRUFHb3RuR0swUdIBYEFVX3lxTE1POURYYllDWGdCLS1rZWk2ZGZiM0xnaERyNzhxZnIta0JuNnYybE5lQ0tNY0hkZW4xU1ZyYXF3XzV4MHN5VU1FeHFrbjRObEI0UU9KNlRmRUFHb3RuR0swUQ?oc=5",
+          "published": "2026-12-25T15:12:05+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[도쿄환시] 달러-엔, 161엔대 후반서 약보합…실수요·개입 경계",
+      "category": "market",
+      "score": 25,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 12,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "einfomax",
+          "source": "연합인포맥스",
+          "tier": "A",
+          "source_score": 77,
+          "official": false,
+          "title": "[도쿄환시] 달러-엔, 161엔대 후반서 약보합…실수요·개입 경계",
+          "summary": "[도쿄환시] 달러-엔, 161엔대 후반서 약보합…실수요·개입 경계 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMGM0VUZ2Vzg1c1R0QmpFb2EzUS1UVWR4SlcxRVlYWnNPcFRqanM0bmtkM2tGalQwQnJYMnM1cVNoY21pM2Vka3kwemFDVXZ3MFBHVU10aDR0SURFWWd1Njh4NnNScDZMM2RUVDQ0eE8?oc=5",
+          "published": "2026-12-25T15:39:53+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“30대에 아파트 4채, 자산 27억” 월급 200만원 받던 간호사였는데…인생 바꾼 건 ‘명품백’ 하나",
+      "category": "estate",
+      "score": 25,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 6,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "sedaily",
+          "source": "서울경제",
+          "tier": "A",
+          "source_score": 74,
+          "official": false,
+          "title": "“30대에 아파트 4채, 자산 27억” 월급 200만원 받던 간호사였는데…인생 바꾼 건 ‘명품백’ 하나",
+          "summary": "",
+          "link": "https://www.sedaily.com/article/20131088",
+          "published": "2026-12-25T16:27:11+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "고베는 도심에 일자리…포항은 외곽에 아파트",
+      "category": "estate",
+      "score": 24,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "고베는 도심에 일자리…포항은 외곽에 아파트",
+          "summary": "고베는 도심에 일자리…포항은 외곽에 아파트 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtVGpGTEMwc29pTUpCNW9YZk9OeENndm1WV1pLbFNXc3gwMkpwaUt4OXIyLVE1MGJDV2dCRHUtVWROS1dkRXc?oc=5",
+          "published": "2026-12-25T17:34:01+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "하이브리드차 내년 최대 100만원 더 낸다..세제 혜택 종료 일주일 앞으로",
+      "category": "rate",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "하이브리드차 내년 최대 100만원 더 낸다..세제 혜택 종료 일주일 앞으로",
+          "summary": "하이브리드차 내년 최대 100만원 더 낸다..세제 혜택 종료 일주일 앞으로 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EcHBqcldIY2lrQWRkQTdZbXg0QzNUX3pxZFpHVzdsQS01Q3BwUTR0RE92RG05NGtBSmJNbExxTkdxTmZVVEJpdEN3YVRfY0ZmUVR4a1piRVRkUDBLd2UxMTR6WnhBTXlIbVZZVdIBckFVX3lxTFBmVHVXQmxZdURhQmV0aUVhN0pMZmhIUDRoSE5RcHZLSHdYQzdmbmE0SnAtSS1kZlB5MWFiY1pwcUEwSFltX09uR1RGQ244REptckVVZ3ZuNm1UMGRWYjNNTEhwQ2Zjc2RoWm1ibnE3Q3VNQQ?oc=5",
+          "published": "2026-12-25T13:55:37+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "강북구 삼양사거리역 노후주거지에 최고 29층·468가구 공동주택 단지",
+      "category": "estate",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "강북구 삼양사거리역 노후주거지에 최고 29층·468가구 공동주택 단지",
+          "summary": "강북구 삼양사거리역 노후주거지에 최고 29층·468가구 공동주택 단지 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9COURRUVhkcklRYm5VMmFwaF9UQmpMUVZjYkR2ZlVMelBGYmI5bzRJRXF0YWFBd2c3c0FIR0t0VGQzdTVhMFByRFl1dDhaeHI4WXZJZlZORGc2NFZaQm9vVFBhalZmY0ZPcmfSAW9BVV95cUxPTTUxX3laTVZ4OGdsd3NNUVpkSkZDekFPYlRfTUNxdFBEUHF4QkNuc2tsaDFfRVFkZ2hIVTZXRW9MTWhvbkFZckhmQ1lDSXgycUI1QVZuVUcxdmNHVm5IRlVwOWtlUXhLdlFhLWVQak0?oc=5",
+          "published": "2026-12-25T14:53:43+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "시흥도시공사, 직원 처우 예산 삭감 논란…내년 추경서 복원될까",
+      "category": "rate",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mt",
+          "source": "머니투데이",
+          "tier": "B",
+          "source_score": 67,
+          "official": false,
+          "title": "시흥도시공사, 직원 처우 예산 삭감 논란…내년 추경서 복원될까",
+          "summary": "시흥도시공사, 직원 처우 예산 삭감 논란…내년 추경서 복원될까 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIdHNrekdHWXZOYUZiNV85VE1mNGJUUTQtaWdDMDBLLV9FTTJfaTZ3bFVHZjVGVE0zTGYwc0U2bnBhRGJlNzhaejUza3BPN2ZJcXpnYVpJZEZ3U0dicEo5TEVvQld1T3ZVVFHSAW9BVV95cUxQdzc0eXpYeUZoVmZXVTl6V2dJUmtaUHJ2TW5BM1dGYmdIZ2tVUEMwNDVNMUF3YXhKMTktVC1PZHpGSmVMcGZoRWVkd3RMSkRRZ0llS0prcC1kX2V0ak9aS0x5ZnhCWHlfS2FCSi0wc00?oc=5",
+          "published": "2026-12-25T19:43:57+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“5만달러 임박 비트코인…내년 1분기 9만달러까지 상승”",
+      "category": "market",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "“5만달러 임박 비트코인…내년 1분기 9만달러까지 상승”",
+          "summary": "“5만달러 임박 비트코인…내년 1분기 9만달러까지 상승” 이데일리TV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qc0t0YUh0UE15bnV6UENmREJNZXFRZ0VRSGF0QkItQXZTblc3czhZS29xVm9PQ0w5X3NvdzhaRGEzSFpJUThoVjRkalFHS3VwOHdCT19EWmRhS2lpdWRKNkpsb0NCMmpxeTNjTHNueUxaNk5pVXM3UUhYSQ?oc=5",
+          "published": "2026-12-25T11:40:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "성탄절 찾아온 산타랠리…비트코인 2주만에 5만달러 회복",
+      "category": "market",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "edaily",
+          "source": "이데일리",
+          "tier": "B",
+          "source_score": 66,
+          "official": false,
+          "title": "성탄절 찾아온 산타랠리…비트코인 2주만에 5만달러 회복",
+          "summary": "성탄절 찾아온 산타랠리…비트코인 2주만에 5만달러 회복 이데일리TV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DLXJPQVAtcWtSSGRydkxDa0t1eUtjeXRWVVUxcFBHbmgzamFVeUs1dWhmYmY5b1dnQWlCM3pDMmZwdmg5am1OWnRFRHZBWExyRHVLbmcxdGRnQmhvM1h2cVVkMnN3NGltSm0tcHQ5SjZMUDNoVnc1OWRmSQ?oc=5",
+          "published": "2026-12-25T18:05:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "주택화재 3남매 참변, 장애인·기초수급 가정…마을 침통(종합)",
+      "category": "estate",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "주택화재 3남매 참변, 장애인·기초수급 가정…마을 침통(종합)",
+          "summary": "주택화재 3남매 참변, 장애인·기초수급 가정…마을 침통(종합) 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NMjQzRE0zTWZGV3RrZ1FaT0dJZVNYNXp2MVZuS0hQQVktbzF1UE1lTkdOOXdYSHd0U3E0ZDJMRnFqRzVYZEQzOV9qWVNycEU4TU9tZjQtbmFBU0Y0OElhctIBeEFVX3lxTE9rTXpic29yQm9xeTZKZzlXQlBDWlcwUExaNm82ZWdnMHdkREFUZ0xNcUJ4dHdtbm5vajlOcXNleXJtZTZKd1VMampCRVVuYURxMjFkdnVwS0o0YjdZTXVqUnlrcDRpV0lMRzNOYU15ZnNMR05tSUE2Tg?oc=5",
+          "published": "2026-12-25T17:09:40+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "[올댓차이나] 미중 무역휴전 연장에 위안화 강세…1달러=6.67위안대 급등",
+      "category": "market",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "newsis",
+          "source": "뉴시스",
+          "tier": "B",
+          "source_score": 65,
+          "official": false,
+          "title": "[올댓차이나] 미중 무역휴전 연장에 위안화 강세…1달러=6.67위안대 급등",
+          "summary": "[올댓차이나] 미중 무역휴전 연장에 위안화 강세…1달러=6.67위안대 급등 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vLXY4aXEySGdVQjFsVzFzaFpJZU52a181LVpfTGFYYUJ5Zlp2YW1wUnREYzZSUTZzQ2tjVTJuS2pJemNCTWhHUFhJUm1PZnB5OEdSMWxIX0pnZmVVOUdWaNIBeEFVX3lxTE1ua3lHTXVmbzNxVGpnNVYycV8wOWVyVV9Id1FRTmxlLU9qOFczNGRKckY3dV9uWXN4d0pEbjFrTTM0SVVha3M5d1VYRHNwZWhPWGhqTDEyR210c1BSc2ItYmpJYmpFT3hrX1loOE9LSzZPV19ad0F6SQ?oc=5",
+          "published": "2026-12-25T18:09:18+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "전남 장흥 주택서 불...화마가 삼킨 어린이 3명",
+      "category": "estate",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 10,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "fnnews",
+          "source": "파이낸셜뉴스",
+          "tier": "B",
+          "source_score": 64,
+          "official": false,
+          "title": "전남 장흥 주택서 불...화마가 삼킨 어린이 3명",
+          "summary": "전남 장흥 주택서 불...화마가 삼킨 어린이 3명 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iS2Z0VlZPRXBaSHBwQUxFcWtSOEgwc3p6b1VlWTVFTWtWMFZZNDVzeUIwYUtWVDNEU3lMa2FuNW4xNG9WN0F5LWpZQWlsVjZNeWxROFpHWUJZQQ?oc=5",
+          "published": "2026-12-25T15:44:36+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "5594달러 찍고 35% 급락…안전자산 금의 배신인가, 숨 고르기인가 [2026년 金테크 어땠나]",
+      "category": "market",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 6,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "5594달러 찍고 35% 급락…안전자산 금의 배신인가, 숨 고르기인가 [2026년 金테크 어땠나]",
+          "summary": "5594달러 찍고 35% 급락…안전자산 금의 배신인가, 숨 고르기인가 [2026년 金테크 어땠나] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OZzJNSjJVcGdxX1pHaHp0ZkNUUzRtMzVVanl6XzFtRllVdi1rQUktTldvOE5uVTRYNlBad1NwOXhxbFVFWXMxQVJDSkgzNXdJdlZjdlJB?oc=5",
+          "published": "2026-12-25T16:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "비트코인 4만5000달러대· ETF 80억달러 이탈…‘크립토 윈터’ 끝이 안 보인다[2026년 코인테크 어땠나]",
+      "category": "market",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 6,
+        "감점": 0
+      },
+      "quality_reasons": [
+        "구체적 수치"
+      ],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "비트코인 4만5000달러대· ETF 80억달러 이탈…‘크립토 윈터’ 끝이 안 보인다[2026년 코인테크 어땠나]",
+          "summary": "비트코인 4만5000달러대· ETF 80억달러 이탈…‘크립토 윈터’ 끝이 안 보인다[2026년 코인테크 어땠나] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzajgzREdrdWJYRkZxOHpYbFZSYk9XY1YxWmxQSmNtY2JXcU4zWml0V21hNDVrM2NjcnZLc1pjTTBzVTdxcG91ZHhXbGtWM0FFNkQwU0lB?oc=5",
+          "published": "2026-12-25T17:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“산타할아버지, 코스피 말고 코스닥 오셨네요”…성탄절 이후 10년 중 8번 상승 [투자360]",
+      "category": "market",
+      "score": 23,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 6,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 0,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "“산타할아버지, 코스피 말고 코스닥 오셨네요”…성탄절 이후 10년 중 8번 상승 [투자360]",
+          "summary": "“산타할아버지, 코스피 말고 코스닥 오셨네요”…성탄절 이후 10년 중 8번 상승 [투자360] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KbUxhMUtDVlBJbkk0M2VZcUNXQkM4TW5PcFBOMk5RVzZGX3ZHcU1tNTR1SzhfWE1FaFdXWDdDWGVzcE1oa3hiaW5jXzJRN3dXdElUMzhR?oc=5",
+          "published": "2026-12-25T19:40:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "조합도 없는데 해임 소송까지…속도 내던 서울 공공재개발에 무슨 일이 [부동산360]",
+      "category": "estate",
+      "score": 22,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "조합도 없는데 해임 소송까지…속도 내던 서울 공공재개발에 무슨 일이 [부동산360]",
+          "summary": "조합도 없는데 해임 소송까지…속도 내던 서울 공공재개발에 무슨 일이 [부동산360] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xZlhyZ3N6Z1ZKVnQ0OHpzelJxMEwzZk5ybGNOZUlfaEpSZjdDS2ZCUEszd19qT2w0X2JpQ1pXMnlIR2VGRHptNE5OMkdHZ2xDX3llb2lR?oc=5",
+          "published": "2026-12-25T13:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "美 경제가 너무 잘나가서 문제?…새해에도 금리가 더 오를 수밖에 없는 이유 [디브리핑]",
+      "category": "rate",
+      "score": 22,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "美 경제가 너무 잘나가서 문제?…새해에도 금리가 더 오를 수밖에 없는 이유 [디브리핑]",
+          "summary": "美 경제가 너무 잘나가서 문제?…새해에도 금리가 더 오를 수밖에 없는 이유 [디브리핑] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xcVltVGNERFZJM29KdnhybEZVZ1k0TXNhdzRweFNDaG5VcU1Da0RqX3VGbC1GZFkzS19LMHNZTURidTRTUnhQZ1dCNWhUd0tHMTBsZUdn?oc=5",
+          "published": "2026-12-25T16:34:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "“조용하다 했는데” 아파트 매수 후 층간소음 고통…연 3만여 건 상담",
+      "category": "estate",
+      "score": 22,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 5,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "“조용하다 했는데” 아파트 매수 후 층간소음 고통…연 3만여 건 상담",
+          "summary": "“조용하다 했는데” 아파트 매수 후 층간소음 고통…연 3만여 건 상담 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lQVAyM1N5U2gyYWZTcnBMTWRDSGtLNXVIVC1VRGtFMnZnX3BYUEJGc0F2WDBNcl8tSVZET1RhVThTZVRUeWlVUVVHSlpZOW84ck05eFdB?oc=5",
+          "published": "2026-12-25T14:16:13+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    },
+    {
+      "title": "손님 구함",
+      "category": "market",
+      "score": 19,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 11,
+        "신선도": 4,
+        "기사 품질": 0,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "mk",
+          "source": "매일경제",
+          "tier": "A",
+          "source_score": 72,
+          "official": false,
+          "title": "손님 구함",
+          "summary": "부동산, 증시 불안, 반도체 업황 불확실성 부각에 따라 소비심리가 냉각되면서 관련 지수가 석달 연속 하락한 가운데 성탄절인 25일 서울의 한 상권이 썰렁하기만 하다. 2026.12..",
+          "link": "https://www.mk.co.kr/news/economy/12242931",
+          "published": "2026-12-25T16:31:58+09:00",
+          "feed": "경제"
+        }
+      ]
+    },
+    {
+      "title": "공공이 맡으면 빨라진다더니…공공재개발도 주민 갈등에 몸살 [부동산360] [부동산360]",
+      "category": "estate",
+      "score": 17,
+      "detail": {
+        "보도량": 4,
+        "기관 연결": 0,
+        "키워드": 0,
+        "출처 품질": 9,
+        "신선도": 4,
+        "기사 품질": 0,
+        "감점": 0
+      },
+      "quality_reasons": [],
+      "flags": [],
+      "outlet_count": 1,
+      "official": false,
+      "articles": [
+        {
+          "source_id": "heraldcorp",
+          "source": "헤럴드경제",
+          "tier": "C",
+          "source_score": 62,
+          "official": false,
+          "title": "공공이 맡으면 빨라진다더니…공공재개발도 주민 갈등에 몸살 [부동산360] [부동산360]",
+          "summary": "공공이 맡으면 빨라진다더니…공공재개발도 주민 갈등에 몸살 [부동산360] [부동산360] 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3b1ZQeHgyVEtsNFltdHdBZ1ZCdElncm14WFVlTXM0X2RzdE84VmFzcmVjUTY1YmQ3dmE1ZFU1TTMwLVVHSWZpX0U3TVpTUzhLNFY4TmFQYTVKVDR4NVc2VUppQQ?oc=5",
+          "published": "2026-12-25T13:00:00+09:00",
+          "feed": "구글뉴스"
+        }
+      ]
+    }
+  ]
+}
