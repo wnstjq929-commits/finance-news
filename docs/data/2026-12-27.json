@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-27",
+  "one_liner": null,
+  "issues": [
+    {
+      "rank": 1,
+      "category": "금리·정책",
+      "score": 64,
+      "title": "李대통령, 국힘에 \"청년고용법 등 일몰법 필버 철회 간절히 요청\"",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5idExhZTZZSWQ0MGpyU3M4VTlfMXQ0SjZmaFpCVTlxZWdjN0EybWp6T2tETkZhczl3a0ZKNFQxX2w0dGg5X2F1VEoyWUtUOUlZMUNGdFByd0VRT1HSAWBBVV95cUxQLUlmbjdXZFBsUEJXLXMyVzBzTHBWbnpUQmNUTnJpWVlua1BQRzlLSXNfSHJHR0R4bGJNMy1KODQ4U0dsTUVFMVJhd0s4eFlXYnlQREpBSTJzWnhwY3VjS2Y?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZTlKTXRQU3d0UFplQWZ2Y0wyQUFYZ0FrYkxvNlE4RmxHeU1vbEx5Nm9YWml6eENYUk5CU1hBbkRyX2FCWWZ4cy1fTnVzX0JuNUpfeE9wNGFQbmPSAWBBVV95cUxPUHZWRlRVSDJLc3M4V0VmSkdVM2lxSTF1Sk9wSlBoX0hlQU10eEFHSWo5SFlGYkdSSWFfZVVDb0kteXZHalN3eXRPMmdMT3ZiemF6YmhzdFlwWXRiTkdTZTE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LQncwYXhEMGI5QkZpNEllTG1CMzE5S2hTUThmcEdMQXVValY5ZkFaRFBvclRkakhfYnplSFZzWEdra2Q4R2JXZmQ3NFRNNkoySE5TMVVKQUxIYWvSAWBBVV95cUxNZlNuSXJKcUs0QlRKWUMyTWZhT3dpNWhEMHhXa0lEOXNJNGZ0YVByMFdqcVBGODdEYWs0Nm9nbzdxay1lalpxV09USWgyUWJZMkVEeU9uZGdxVlZqT2JQWFo?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96bEU1UU5uRVBBd3pXVWZ1RHBVSXRSVXR2Uk1RMXZTU0NBLUcxQjlsNnUtTHdsYTB4NWtCZGFlcmZ3TURISm1Vem9LMVJvZlBRekNxOW5hR1lHcWfSAWBBVV95cUxObzRrOTdQd0hlY0k4Z1QzZDJfS045bzZMUUQ2Y0pqUnM5UHFuNjY5RW1ZYXQtN0pQUTZjY3NfTU5WaXJJeWhXNTBKX3ZES3pKWGdCeHFpdlVadk9zTXF3ZTU?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnMnJYUjZzblZXRXVGZ0I4N0JvTVNKV1pUWG1JZU1LejRhYlVlZlNmTmNPMHpYMlk1Szdqc0RUUFVXS0ZFN19QcTdKVUdJMWhHSGFkOHVtakpiQ0XSAWBBVV95cUxQMzM3Sm4zS1IwQ3Q5emZVcldnTlRnYnhrV3A2ZWpzNnp2SFhNSm1sRl8wNmFmeVlNeU9QM2VmTVJtZFlzaUozYTJ0SXd0MFJHM0djTDFScnQ5TXpQZVpTME0?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "서울경제",
+          "tier": "A",
+          "link": "https://www.sedaily.com/article/20131179",
+          "reuse": "비상업 한정 · AI 학습 금지 · 법적조치 경고 명시",
+          "restricted": true
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://www.mk.co.kr/news/economy/12243196",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "매일경제",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tYUFoMmwtOGFBWXlpNFdXRHNmLUpWV25pRTRkYWpPVEJMdEVYTE16Q0tWMlR0YmV2bXoxWFdZY2NQS2pYb3JvQlN3VXdoX1FmNUE?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "머니투데이",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fVVMxTC1DcnRQTHVOellqNkl6U241cVlqUnFQM3ZpNjNaSDhZanUtNDhfRGp3MU5hakNVSFllaTdULUNFRkhuSno2S1JCekdCUnprQ08xT2Q2MkFfNzlZaThQV29YMktqc0h1TNIBckFVX3lxTE9TVUJnWmpSM1lFT29HVUc3YXJ4WWVxdnI2Q0swRDE4UEZYNS1KTkVWaEY3eFEyYWFoT3V0UGVCeXJQZm84S0l1MVFkZDEwXy1MbWcybzIzLXJZbGNVUE9GU09MTGJ0ay1WY3pqQjlXb1dLQQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "머니투데이",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Hc0pYR0NCTlg0aEN1aEdCMXY1a2VfQXFXZTZqQU80UFRJd1dhdm9WR3pYUTk4ckJIQkFKOGJhakFBQnlwN3ZvaGpVMzBxbE0zaEY4QXBkclBUUTdVRjNGX3B6RU1tX2t3Xy1xdNIBckFVX3lxTE1Ga1l1X0J2UjE4eDdBR3hheWE5TXJ5UTFHZjNmcFJrQkx0RjJYd3hMUDEzSU02R0NBN2M4NUxwRm01ZlFrQmtESjNYQnZzTllOTG9UaGdYQzlQQ29EMzhXTllaOGtrdDhtT0NoZ3FxVERIdw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "머니투데이",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BVktEQ0k4RzBFUzF5WC1hNTY2MVFxWGdRQV93b24yQ2Rkd1ZiNDRKTXdxdzBkZS1yUmZHMWNjcDllVUJnY1E0S0pDZFVkSFFtY3lHa1kwNmpZRUVBSUhjNHhVaE5pRW9fVHlCRNIBckFVX3lxTFAzRU5vYkpaSVU2c3BDNEdya0lLa1h6elJ1dDUxUnJMUWpRd2x3Q2FzdnloYW5uRERCeDBIN2E1UmpYU0J2WHRsM2k3UXBkUFRTaDE3dENGdHJiTXBkdk1hYV90cXVGSlAwdS11QlJobDk2QQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rdFlQbXlKNVNlbVNmOFBuWDhQUWNwOG9TaXNzeDBSbkNWc01VNlJPdkxaYkVxREk3cklWWUpFNnNxcUdCQ0ptbXV0ZUJIbGU0SFhuenhkVHdfRnQ1MC0tT09idVRqSHZPRXVTYzB3LTlyX1VDRFpFeHVLRQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXBoQnlSTDZLdEFmRkp6VElHMExRV29IU09CR0xQWC1zbmx4WTdfTHhMa0stZ0JRd1U2VTNRbGVZYnVvWHN1RUpzb2tEb0YzWllLWWlTRkZMRHV1M1hxYjJ5S0l6MkJkaEJlZTYwaFNDQTlGV1RSTXNQVkFmX24yVA?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCUU1LOGl1YnhLdVl4ZTU1a2RMTEVGSnh4eS1SQkZneE11VGozeGlGWmtFTGhaQnpBbFZmcVNMWUV1UFVqM0xtMlo5eElyOUxvcER5cTRBaWJ5dXNFMmpTNHJmWl9wdkFBeDRPc0RMVzZnel9CQjd3LW92Zw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "이데일리",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VVDEyMkpEMjJ4U2VYVWo1bHptRGpyN2toLUM2R011UXhrdWRkbG1CUWJ6eENnYU5PNm5YVEQ0b3daM1RYR1RTRXY3TlZiSmJTal9yeVBSUndUakZGNk5BdkFqRnNGZlRhUlhaWXZ0UG1zbndzdDQ3LWNTSQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "뉴스1",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uSEFEN3ZSbHBobC1ad3RzXzFvRDhzZjlVZmpvMmlvaEZ2SUZyTzZqREtSSkI5aVBKQzlGTW1NbWZHT0s1cjVDREdqR2tXQUhaR2duZFJmX3ZQOU0?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "뉴스1",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SOFZqREF5Yi1IVkQzSElBeVV5OHZnSHZxVnpfbmRvUzNFMlpjUUpnVkZKSXFJM1hjNC04X1NzN1hnamM2cjQyeXRGMWFPcURwbVMyZEhpeXpwS1E?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "뉴스1",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nbk01aks2a1NaMVBpZ1FPTVJPSjAwdEpJaXRZdkUxZm1vbkNDQTE0NktfalJkR3RjcnBtYzNXWkZfaHlCZ2s2T2ZHemRzX09KZ3pKU0EwLVFvdw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "뉴시스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DLWs5Qy1yWEFhdmtBYTRpN21WdXVvNkg2ODJfVjhNaFJ1eVdpX0dJenV5N0pHOGczZjVRQXUyazFYSXpqZmFzQkFiZkR1RzVmdUFlVHBtTXhFa3h0eVc0edIBeEFVX3lxTE4zT3JIN19lR21XTWNsc1pWaktXQkxidm0wQWJ2ZDNSLUkxb2Q3V1UyYWFtOERBVzhLWkZrWGxkQUdiQ3R4OHBHLUFMcnE1OXdOT2dqZ3ItbEstSWNOdllFZ2FOYWtRME04RURrQzZhd2VMTzhOYnJLSg?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "뉴시스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kMkV3SDFOSUJ1WUhSN2lJYkpjNGVlRklNWDdMWjgzTncteU9UVEZEMXlyLUR3RFlQM1dLbVZNRE00eDJDVnZGOHVrSDdHMHpNQWtzME5uNzRiak1DOXZDUtIBeEFVX3lxTFBBa0owTnZkLVFrQ19kZFdnNXdmUEFiYnBoQXlYUW5Ib2J0SlV4Qi0yVFRVd0s2RmtZRTB1akNkVF9kbkJZbm9zbGR3TzdIYnhEcXZlcmdnajhQeF9aYmRQdDBzNHBwZjFJN2RTYkdTN0xFQnhsZklxeQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rNUp4anpTblBXNk90dnRuMVJ2WWg4Q0RqY1hPT2RtOXU4R0EzZV9SOEZCTHFYcVNkTGt0Y05DU3dpMmRvVDFrbTBTc3ZoQmJXRXZ5TkNqSjZqUQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42YXB2Y3RibU9NSEYzS01TcHFsYlFfNWxpUHpZNktHMGg1TzNBdmpEc3NOaU0tZFpXNXF6MlhpcmRRdkhlUUtUTDRCVTZ0d1NBMTJJb0w0dVNQQQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5RHFpdDJGaDcxWUoybmh0UlB3S3J3NHhHcEgxdHVCWUh6RkNMT1F6MUdHalFQcGNsWEc2bHZscmtuT2haZk12ZEdGcEt2d3RCeW9JcF9nUjlkZlp6SkNlYUk3QWN3QQ?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwZFJWa0laeU5FU0U0X1FicXFDUUVUZUowWGlKakhJV0Uzb2pETDktbW5uT0V0ZWl4UVBsT3pfMmtmNXpGeXdxU05xdnpObWhTUkxpQWoxem1yZw?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "헤럴드경제",
+          "tier": "C",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPNF9ackR4QmxzZHpHUnBsWU5GaGMxWHFjQVNSSTh5azJzT2NVMUExQW9pWW0xeG1VTEtsOGJMSVdWWUdHLTlZbjNGejBDRGt6NVBnZmdR?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "category": "금리·정책",
+      "score": 63,
+      "title": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수",
+      "card_title": null,
+      "summary": null,
+      "points": [],
+      "numbers": [],
+      "why": null,
+      "interview": null,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://www.yna.co.kr/view/AKR20261226045300002",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "A",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qY2NTWmR2QlpOVlkxYU9pS3FFT2ZCNm85RmVLWG1OOF9iWDBGSC1jcTJ1dUhlOFFXRGFtYTBPaUYxRFRaX1kxSlJWUGdEbmZDZ0o1RTBvZWlsYjTSAWBBVV95cUxNYVg2VFdoank1OGNLNFdUdmluelFYVGxwVXJlLVoxeGV4OEJUWllwaE1mdmRWdnQ1eXV0RmNFaVVKUGx3RVlpOXFPdzQ0MDdKR1FfWjhxbDFnZWE0dUUxSHY?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "조선비즈",
+          "tier": "B",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOXdWQVFpTmJJSzI2UUlzMWxpNlc1SVZweUQyRHRRWG1iQXFGUmRmQlNXV19VR1g2T3lXRDVfZXM4Q0JoOFd4dThBQW5qTExEQjlTVVozVGZsZ2lpRlBTNFJxZ3kxaGsyTXU1bmNLQ1RRazJPOVdNbjZNc1o1dC1lbHk5TmUyUdIBmgFBVV95cUxNVzNydUNxQzVSN2V6N1hDa052ZGZrSFF0TUJ6SmY1cVNyVkRQcjVZbjZKSGFtSXlJbTdPcWlRR0FMcTBwSHA3RzJrem1EbUlVN0M4QVBaaEFZZlhwUFJ5T2VQamdyTm9RQVpVYUpQakRjVm9BZl9xWXl2ZTBRX1dreXRsM21BYWQ3ZU1aY09TZnNDT0JqeEZJTlNn?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        },
+        {
+          "name": "헤럴드경제",
+          "tier": "C",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OEFBLUVKUktQN2VZTjhoQ3lpczJFajZlVFhScGJXZlZtVVFnM3daM1hjcVNQU3JucVktLWNBaDBjMEJnaXVFZVllNjhNQ1VfMDJZN3Rn?oc=5",
+          "reuse": "확인 필요",
+          "restricted": false
+        }
+      ]
+    }
+  ]
+}
